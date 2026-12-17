@@ -1,0 +1,2040 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[    109943,       2032]
+NotebookOptionsPosition[    102787,       1876]
+NotebookOutlinePosition[    103579,       1902]
+CellTagsIndexPosition[    103498,       1897]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["ArXivTeXFormulae", "ObjectName",
+ CellID->160370975,ExpressionUUID->"135f25df-deca-4d6a-aafd-9ca64f27598a"],
+
+Cell[TextData[{
+ Cell["   ", "ModInfo",ExpressionUUID->"716da83e-7538-4710-b80d-9eed3310e2ea"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivTeXFormulae",
+    BaseStyle->"Link",
+    ButtonData->"paclet:DanieleGregoriArXivExplore/ref/ArXivTeXFormulae"], 
+   "[", 
+   StyleBox["id", "TI"], "]"}]], "InlineFormula",ExpressionUUID->
+  "ebf9ac38-7c4c-4f08-b633-e4e700109ad5"],
+ "\[LineSeparator]scrapes from the ",
+ Cell[BoxData[
+  FormBox[
+   StyleBox[
+    RowBox[{"T", 
+     AdjustmentBox["E",
+      BoxBaselineShift->0.5,
+      BoxMargins->{{-0.3, 0}, {0, 0}}], "X"}],
+    SingleLetterItalics->False], TraditionalForm]],ExpressionUUID->
+  "6420d4e8-9008-4201-a938-c617304b6a5f"],
+ " source of a given article id  all formulae and returns an association with \
+each type; \n",
+ Cell["   ", "ModInfo",ExpressionUUID->"ff2f66b5-afc4-4cec-b753-84209a9ad967"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivTeXFormulae",
+    BaseStyle->"Link",
+    ButtonData->"paclet:DanieleGregoriArXivExplore/ref/ArXivTeXFormulae"], 
+   "[", 
+   RowBox[{
+    StyleBox["tex", "TI"], ",", 
+    StyleBox["wordeq", "TI"]}], "]"}]], "InlineFormula",ExpressionUUID->
+  "ad0b5d5a-1dbb-407c-b1dd-682656ad6366"],
+ "\[LineSeparator]scrapes from the ",
+ Cell[BoxData[
+  FormBox[
+   StyleBox[
+    RowBox[{"T", 
+     AdjustmentBox["E",
+      BoxBaselineShift->0.5,
+      BoxMargins->{{-0.3, 0}, {0, 0}}], "X"}],
+    SingleLetterItalics->False], TraditionalForm]],ExpressionUUID->
+  "0afcddd8-7c12-490a-9879-0f0d70a49671"],
+ " source of a given article id the formulae only of a given type 'wordeq'."
+}], "Usage",
+ CellChangeTimes->{{3.9311486476096983`*^9, 3.931148647658087*^9}, {
+  3.931148882026219*^9, 3.931148914224478*^9}},
+ CellID->262999840,ExpressionUUID->"9f594606-45a1-43bc-a498-d5999287b224"],
+
+Cell["\<\
+Notice: to improve in later paclet versions, because it does not always work.\
+\
+\>", "Notes",
+ CellChangeTimes->{3.931148877847219*^9},
+ CellID->716965354,ExpressionUUID->"fbcc5772-f927-46ee-b514-1374a3ee596c"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "See Also",
+ Cell[BoxData[
+  TemplateBox[{"SeeAlso", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related reference (function) pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "e4f07392-c8e0-4ea7-9bdb-9f029f4a22f4"]
+}], "SeeAlsoSection",
+ CellID->505961361,ExpressionUUID->"3347e7c7-6c1a-4641-96f3-51b81a0e911b"],
+
+Cell[TextData[{
+ Cell[BoxData[
+  TagBox[
+   FrameBox["\<\"XXXX\"\>"],
+   "FunctionPlaceholder"]], "InlineSeeAlsoFunction",
+  TaggingRules->{"PageType" -> "Function"},ExpressionUUID->
+  "e11c3393-44a3-44a1-8fdf-2233b4eef4c0"],
+ Cell[BoxData[
+  RowBox[{
+  Cell[TextData[StyleBox[
+   " \[FilledVerySmallSquare] ", "InlineSeparator"]],ExpressionUUID->
+    "7b838d59-b091-425d-8e3f-b02aa241bd7e"], 
+   DynamicModuleBox[{$CellContext`nbobj$$ = NotebookObject[
+    "49bc229f-2a47-493b-9e00-2a2fa7b64e51", 
+     "d29086f2-b32e-4585-988d-6cbed70d03bd"], $CellContext`cellobj$$ = 
+    CellObject[
+    "c08f36e7-667d-4048-af78-64e85c241586", 
+     "85493e85-61a7-4325-b640-4149cd58f1bd"]}, 
+    TemplateBox[{
+      GraphicsBox[{{
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         CircleBox[{0, 0}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{0, 0.62}, {0, -0.62}}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{-0.62, 0}, {0.62, 0}}]}}, 
+       ImagePadding -> {{1., 1.}, {2.4, 1.}}, ImageSize -> 16, 
+       PlotRange -> {{-1.06, 1.06}, {-1.06, 1.06}}, 
+       BaselinePosition -> (Center -> 
+        Center)], $CellContext`nbobj$$, $CellContext`cellobj$$},
+     "InlineListingAddButton"],
+    Initialization:>($CellContext`nbobj$$ = 
+      EvaluationNotebook[]; $CellContext`cellobj$$ = EvaluationCell[])]}]], 
+  "InlineListingAddButton",ExpressionUUID->
+  "c08f36e7-667d-4048-af78-64e85c241586"]
+}], "SeeAlso",
+ CellID->1804835854,ExpressionUUID->"5faf38ef-5eac-4df5-a5e1-0e0a9aa1c986"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Tech Notes",
+ Cell[BoxData[
+  TemplateBox[{"TechNotes", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Insert links to related tech notes.", "MoreInfoText"], BaseStyle -> 
+       "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "66975f52-bee4-4ed5-91e9-1b602edcbc27"]
+}], "TechNotesSection",
+ CellID->669684303,ExpressionUUID->"09cd9944-e5fe-4326-812d-641d0abc7054"],
+
+Cell["XXXX", "Tutorials",
+ CellID->422286594,ExpressionUUID->"9ea14ae2-1005-4baf-bd7b-67c41106e3c8"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Related Guides", "MoreAboutSection",
+ CellID->2084815670,ExpressionUUID->"c316e1b4-6c6a-4bb9-a183-7a46095b7cdd"],
+
+Cell["XXXX", "MoreAbout",
+ CellID->1153781238,ExpressionUUID->"4907e433-6b99-49af-8de7-127325dd1bd0"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Related Links",
+ Cell[BoxData[
+  TemplateBox[{"RelatedLinks", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related page, including web pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "35b95006-2330-4e39-a0a3-ebe12fe64ee3"]
+}], "RelatedLinksSection",
+ CellID->1971418303,ExpressionUUID->"88d97218-4e9a-48db-934a-3316e956eaff"],
+
+Cell["XXXX", "RelatedLinks",
+ CellID->102228958,ExpressionUUID->"c57cb92b-01ba-458f-85ce-11b99ae46eb0"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Examples Initialization",
+ Cell[BoxData[
+  TemplateBox[{"ExamplesInitialization", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Input that is to be evaluated before any examples are run, e.g. \
+Needs[\[Ellipsis]].", "MoreInfoText"], BaseStyle -> "IFrameBox"]], 
+     "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "ea193160-254e-446f-b527-6420840c5a26"]
+}], "ExamplesInitializationSection",
+ CellID->175179506,ExpressionUUID->"97136e51-208d-4ff1-bea2-f5261faa4f39"],
+
+Cell[BoxData[
+ RowBox[{"Needs", "[", "\"\<DanieleGregori`ArXivExplore`\>\"", 
+  "]"}]], "ExampleInitialization",
+ CellID->41877305,ExpressionUUID->"10767136-e79e-4693-87e1-0f44a64ab107"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[GridBox[{
+    {
+     StyleBox[
+      RowBox[{"Basic", " ", "Examples"}], "PrimaryExamplesSection"], 
+     ButtonBox[
+      RowBox[{
+       RowBox[{"More", " ", "Examples"}], " ", "\[RightTriangle]"}],
+      BaseStyle->"ExtendedExamplesLink",
+      ButtonData:>"ExtendedExamples"]}
+   }],
+  $Line = 0; Null]], "PrimaryExamplesSection",
+ CellID->1604712566,ExpressionUUID->"35c1aa3f-6273-4a94-a5ab-64f530b5b0bd"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"ArXivTeXFormulae", "[", 
+   RowBox[{
+    RowBox[{"Echo", "@", 
+     RowBox[{"RandomChoice", "[", 
+      RowBox[{"ArXivIDs", "[", "\"\<hep-th\>\"", "]"}], "]"}]}], ",", 
+    "\"\<equation\>\""}], "]"}], "//", "TabView"}]], "Input",
+ CellChangeTimes->{{3.9311486528752317`*^9, 3.931148711405981*^9}, {
+  3.931149099151269*^9, 3.9311491014490643`*^9}},
+ CellLabel->"In[4]:=",
+ CellID->2023512899,ExpressionUUID->"4aa2d723-3b44-43b7-893a-2074dbba6463"],
+
+Cell[BoxData["\<\"hep-th/0510081\"\>"], "Echo",
+ CellChangeTimes->{3.931149101815577*^9},
+ CellID->510352258,ExpressionUUID->"a2fbde03-5e65-4748-88b0-b7f98cb36cb8"],
+
+Cell[BoxData[
+ TabViewBox[{{1,
+  "1"->"\<\"\\\\begin{equation}}\\n\\\\newcommand{\\\\ee}{\\\\end{equation}\"\
+\>"}, {2,"2"->"\<\"\\\\begin{equation}\\nd\\\\bar{s}^2=-\\\\frac{\\\\Delta_{\\\
+\\theta}}{\\\\Xi_{a}\\\\Xi_{b}}dt^2+\\n\\\\frac{1}{g^2\\\\Delta_{\\\\theta}}d\
+\\\\theta^2+\\\\frac{1}{g^2\\\\Xi_{a}}\\n\\\\sin^2{\\\\theta}d\\\\phi^2+\\\\\
+frac{1}{g^2\\\\Xi_{b}}\\\\cos^2{\\\\theta}d\\\\psi^2\\n\\\\label{confmet51}\\\
+n\\\\end{equation}\"\>"}, {3,
+  "3"->"\<\"\\\\begin{equation}\\nd\\\\bar{s}^2=-\\\\frac{\\\\Delta_{\\\\\
+theta}}{\\\\Xi}dt^2+\\n\\\\frac{1}{g^2\\\\Delta_{\\\\theta}}d\\\\theta^2+\\\\\
+frac{1}{g^2\\\\Xi}\\n\\\\sin^2{\\\\theta}d\\\\phi^2+\\\\frac{1}{g^2}\\\\cos^2{\
+\\\\theta}d\\\\psi^2\\n\\\\label{confmet52}\\n\\\\end{equation}\"\>"}, {4,
+  "4"->"\<\"\\\\begin{equation}\\n\\\\bar{\\\\cal E}^{t}{}_{t}  =  \
+\\\\frac{1}{g^2\\\\Omega}\\\\bar{g}^{\\\\alpha r}\\n\\\\bar{g}^{\\\\beta r}\\\
+\\bar n_r \\\\bar n_r C^{t}{}_{\\\\alpha t \\\\beta}\\n = \\\\frac{1}{g^4 r^4\
+\\\\Omega^5}(g^{rr})^2C^{t}{}_{r t r}\\\\,,\\n\\\\end{equation}\"\>"}, {5,
+  "5"->"\<\"\\\\begin{equation}\\n\\\\frac{1}{g^2\\\\Xi}\\\\int_{0}^{2\\\\pi}\
+d\\\\phi'\\\\int_{0}^{\\\\pi}d\\\\theta\\n\\\\sin\\\\theta\\\\,,\\n\\\\end{\
+equation}\"\>"}, {6,
+  "6"->"\<\"\\\\begin{equation}\\nE=\\\\frac{m(1+s_1^2+s_2^2)}{\\\\Xi^2}\\\\,.\
+\\\\label{d4mass}\\n\\\\end{equation}\"\>"}, {7,
+  "7"->"\<\"\\\\begin{equation}\\n\\\\bar{\\\\cal E}^{t}{}_{t} = \
+\\\\frac{1}{g^2\\\\Omega^4}\\\\bar{g}^{\\\\alpha r}\\n\\\\bar{g}^{\\\\beta r}\
+\\\\bar n_r \\\\bar n_r C^{t}{}_{\\\\alpha t \
+\\\\beta}\\n=\\\\frac{1}{g^2\\\\Omega^8}g^{rr}g^{rr}(-\\\\frac{1}{g\\\\,r^2})^\
+2C^{t}{}_{r t r}\\n\\\\end{equation}\"\>"}}, 1]], "Output",
+ CellChangeTimes->{{3.9311486875491667`*^9, 3.931148715069397*^9}, {
+  3.9311490946896563`*^9, 3.931149102723526*^9}},
+ CellLabel->"Out[4]=",
+ CellID->440714088,ExpressionUUID->"4c026eb3-4a56-4495-a230-2909b378a247"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "More Examples",
+ Cell[BoxData[
+  TemplateBox[{"MoreExamples", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Extended examples in standardized sections.", "MoreInfoText"], 
+       BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "5482e9e2-dbcc-4f3f-9aa7-2858cb5413a1"]
+}], "ExtendedExamplesSection",
+ CellTags->"ExtendedExamples",
+ CellID->156974089,ExpressionUUID->"bd25946e-aecc-4893-bde1-665afa954720"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Scope", "ExampleSection",ExpressionUUID->
+   "5478c82a-9967-484f-96c3-8e35d6ec672a"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1153595307,ExpressionUUID->"0885d435-df75-4e43-b91c-6bf155514a73"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   RowBox[{"ArXivDataset", "[", "\"\<math\>\"", "]"}], "=", 
+   RowBox[{
+    RowBox[{"ArXivDatasetAggregate", "[", "\"\<math\>\"", "]"}], "//", 
+    RowBox[{"EchoFunction", "[", "Dimensions", "]"}]}]}], ";"}]], "Input",
+ TaggingRules->{},
+ CellChangeTimes->{{3.931243032828186*^9, 3.9312430605708437`*^9}},
+ CellLabel->"In[14]:=",
+ CellID->716755077,ExpressionUUID->"7e676892-a0f0-40e1-b5d2-9c7cf16d609f"],
+
+Cell[BoxData[
+ RowBox[{"{", "533149", "}"}]], "Echo",
+ TaggingRules->{},
+ CellChangeTimes->{3.931243189563629*^9},
+ CellID->1750991338,ExpressionUUID->"8041202f-4e8a-43cd-9fe4-4b8c99ff9cb1"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   RowBox[{"Manipulate", "[", 
+    RowBox[{
+     RowBox[{"Take", "[", 
+      RowBox[{
+       RowBox[{"Lookup", "[", 
+        RowBox[{"#", ",", "i"}], "]"}], ",", 
+       RowBox[{"UpTo", "[", "100", "]"}]}], "]"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"i", ",", 
+       RowBox[{"Keys", "[", "#", "]"}]}], "}"}]}], "]"}], "&"}], "@", 
+  RowBox[{"ArXivTeXFormulae", "[", 
+   RowBox[{"Echo", "@", 
+    RowBox[{"RandomChoice", "[", 
+     RowBox[{"ArXivIDs", "[", "\"\<math\>\"", "]"}], "]"}]}], 
+   "]"}]}]], "Input",
+ CellChangeTimes->{{3.931244497863364*^9, 3.931244498147668*^9}, {
+  3.931244538062129*^9, 3.931244538940325*^9}, {3.931244911768918*^9, 
+  3.9312449177894287`*^9}},
+ CellLabel->"In[191]:=",
+ CellID->881620670,ExpressionUUID->"9c039ef4-c41c-4231-a446-efacfe6a4d7e"],
+
+Cell[BoxData["\<\"2403.15515\"\>"], "Echo",
+ CellChangeTimes->{3.931244918269663*^9},
+ CellID->1417076283,ExpressionUUID->"f4e9c763-f300-4b02-bfca-95c2378e37bc"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{DanieleGregori`Private`i$$ = "$", Typeset`show$$ = True, 
+    Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{
+      Hold[DanieleGregori`Private`i$$], {
+      "$", "equation", "align", "equation*", "align*"}, ControlType -> 
+      SetterBar}}, Typeset`size$$ = {
+    473.5, {649.2759399414062, 11.80792236328125}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, "Variables" :> {DanieleGregori`Private`i$$ = "$"}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$}, "Body" :> Take[
+        Lookup[<|
+         "$" -> {"$(X^n,\\check{X}^n)$", "$n$", "$X^n$", "$\\check{X}^n$", 
+            "$\\check{X}^n\\to \\mathbb{R}^n/\\mathbb{Z}^n$", "$DG_{X^n}$", 
+            "$X^n$", "$X_{\\mathcal{G}}^n$", "$X^n$", "$\\mathcal{G}$", 
+            "$DG_{X^n}$", "$X^n$", "$X_{\\mathcal{G}}^n$", 
+            "$X_{\\mathcal{G}}^n$", "$X^n$", "$n$", "$\\check{X}^n$", 
+            "$X_{\\mathcal{G}}^n$", "$X^n$", "$\\mathcal{G}$", 
+            "$\\check{X}_{\\mathcal{G}}^n$", "$\\check{X}^n$", 
+            "$(X_{\\mathcal{G}}^n, \\check{X}_{\\mathcal{G}}^n)$", "$M$", 
+            "$\\check{M}$", "$D^b(Coh(M))$", "$M$", "$Tr(Fuk(\\check{M}))$", 
+            "$Fuk(\\check{M})$", "$\\check{M}$", "$(X^n, \\check{X}^n)$", 
+            "$X^n\\to \\mathbb{R}^n/\\mathbb{Z}^n$", 
+            "$\\check{X}^n\\to \\mathbb{R}^n/\\mathbb{Z}^n$", 
+            "$\\mathbb{R}^n/\\mathbb{Z}^n$", 
+            "$E(s,\\mathcal{L}^{\\nabla})\\to X^n$", 
+            "$(s,\\mathcal{L}^{\\nabla})$", "$s$", 
+            "$\\check{X}^n\\to \\mathbb{R}^n/\\mathbb{Z}^n$", 
+            "$\\mathcal{L}^{\\nabla}$", "$E(s,\\mathcal{L}^{\\nabla})$", 
+            "$DG_{X^n}$", "$DG_{X^n}$", "$D^b(Coh(X^n))$", "$X^n$", 
+            "$D^b(Coh(X^n))$", "$X^n$", "$DG_{X^n}$", "$(X^n, \\check{X}^n)$",
+             "$X^n$", "$X^n$", "$n$", 
+            "$X^n=\\mathbb{C}^n/\\mathbb{Z}^n\\oplus T\\mathbb{Z}^n$", 
+            "$X^n$", "$T\\in M(n;\\mathbb{C})$", "$T$", 
+            "$X^n=\\mathbb{C}^n/\\mathbb{Z}^n\\oplus T\\mathbb{Z}^n$", 
+            "$M(n;\\mathbb{C})$", "$n$", "$M(n;\\mathbb{R})$", 
+            "$M(n;\\mathbb{Z})$", "$T$", "$X\\in M(n;\\mathbb{R})$", 
+            "$Y\\in M(n;\\mathbb{R})$", "$T=X+\\mathbf{i}Y$", 
+            "$\\mathbf{i}:=\\sqrt{-1}$", "$X^n$", "$\\{ O_i \\}_{i\\in I}$", 
+            "$O_i$", "$O_i$", "$i\\in I$", "$x+Ty$", 
+            "$\\mathcal{I}_T : \\Gamma(TX^n\\oplus T^*X^n)\\to \
+\\Gamma(TX^n\\oplus T^*X^n)$", "$X^n$", "$TX^n$", "$T^*X^n$", 
+            "$\\Gamma(TX^n\\oplus T^*X^n)$", "$X^n$", "$X^n$", 
+            "$TX^n\\oplus T^*X^n$", "$\\mathcal{I}_T$", 
+            "$\\mathcal{B}:=\\{ \\frac{\\partial}{\\partial x_1},\\cdots, \
+\\frac{\\partial}{\\partial x_n}, \\frac{\\partial}{\\partial y_1},\\cdots, \
+\\frac{\\partial}{\\partial y_n}, dx_1,\\cdots, dx_n, dy_1,\\cdots, dy_n \
+\\}$", "$\\Gamma(TX^n\\oplus T^*X^n)$", "$A^t$", "$A$", "$B_1$", 
+            "$B_3\\in M(n;\\mathbb{R})$", "$B_2\\in M(n;\\mathbb{R})$", 
+            "$B\\in M(2n;\\mathbb{R})$", "$\\mathcal{I}_T$", "$\\mathcal{B}$",
+             "$\\Gamma(TX^n \\oplus T^*X^n)$", "$I_{2n}$", "$2n$", "$X^n$", 
+            "$\\mathcal{I}_T$", "$O_i\\cap O_j$", "$i$", "$j\\in I$", 
+            "$O_i \\cap O_j$", "$i$", "$j\\in I$", "$B_2$", 
+            "$B_2=\\tau \\in M(n;\\mathbb{Z})$", "$B_2=\\tau^t$", 
+            "$B_1=B_3=O$", "$\\mathcal{I}_T$", "$B_2$", 
+            "$B_2=\\tau \\in M(n;\\mathbb{R})$", 
+            "$B_2=\\tau \\in M(n;\\mathbb{Z})$", "$SL(2;\\mathbb{Z})$", 
+            "$D^b(Coh(X^1))$", "$B_2=\\tau \\in M(n;\\mathbb{Z})$", 
+            "$\\mathcal{I}_T$", "$B_1$", "$B_1=\\tau \\in M(n;\\mathbb{R})$", 
+            "$B_2=B_3=O$", "$B_3$", "$B_3=\\tau \\in M(n;\\mathbb{R})$", 
+            "$B_1=B_2=O$", "$\\beta$", "$\\tau \\in M(n;\\mathbb{R})$", 
+            "$\\check{X}^n$", "$\\mathcal{I}_T$", "$X^n$", "$T$", 
+            "$\\mathbf{i}Y$", "$Y\\in M(n;\\mathbb{R})$", "$X^n$", 
+            "$\\mathcal{I}_T$", "$DG_{X^n}$", "$X^n$", 
+            "$\\tau \\in M(n;\\mathbb{R})$", "$n$", 
+            "$X_{\\mathcal{G}_{\\tau}}^n$", "$B_1$", 
+            "$B_1=\\tau \\in M(n;\\mathbb{R})$", "$\\mathcal{I}_T$", 
+            "$\\mathcal{G}_{\\tau}$", "$\\tau\\in M(n;\\mathbb{R})$", "$B_1$",
+             "$\\check{X}_{\\mathcal{G}_{\\tau}}^n$", 
+            "$E(s,\\mathcal{L}^{\\nabla})\\to X^n$", 
+            "$E(s,\\mathcal{L}^{\\nabla}(\\tau))\\to \
+X_{\\mathcal{G}_{\\tau}}^n$", "$E(s,\\mathcal{L}^{\\nabla})(\\tau)$", 
+            "$E(s,\\mathcal{L}^{\\nabla}(\\tau))$", 
+            "$E(s,\\mathcal{L}^{\\nabla}(\\tau))$", 
+            "$E(s,\\mathcal{L}^{\\nabla}(\\tau))$", 
+            "$DG_{X_{\\mathcal{G}_{\\tau}}^n}$", 
+            "$DG_{X_{\\mathcal{G}_{\\tau}}^n}$", "$DG_{X^n}$", 
+            "$E(s,\\mathcal{L})$", "$(s,\\mathcal{L}^{\\nabla})$", 
+            "$\\tau \\in M(n;\\mathbb{Z})$", 
+            "$\\tau \\not \\in M(n;\\mathbb{Z})$", "$s$", "$\\check{X}^n$", 
+            "$X^n$", "$X_{\\mathcal{G}_{\\tau}}^n$", "$\\tau$", 
+            "$\\tau_{\\mathbb{Z}}\\in M(n;\\mathbb{Z})$", 
+            "$\\tau_{\\rm frac}\\in M(n;\\mathbb{R})$", 
+            "$\\mathcal{L}^{\\nabla}$", "$\\mathcal{L}^{\\nabla}(\\tau)$", 
+            "$\\mathcal{L}^{\\nabla}$", "$\\tau_{\\rm frac}$", 
+            "$\\tau_{\\mathbb{Z}}$", "$\\mathcal{L}^{\\nabla}(\\tau)$", 
+            "$\\tau \\in M(n;\\mathbb{Z})$", "$\\tau_{\\rm frac}=O$", 
+            "$E(s,\\mathcal{L}^{\\nabla}(\\tau))$", 
+            "$(s,\\mathcal{L}^{\\nabla}(\\tau))$", 
+            "$(X_{\\mathcal{G}_{\\tau}}^n,\\check{X}_{\\mathcal{G}_{\\tau}}^n)\
+$", "$\\check{X}^n$", "$n$", "$X^n$", "$X_{\\mathcal{G}_{\\tau}}^n$", "$X^n$",
+             "$\\mathcal{G}_{\\tau}$", "$B_1$", 
+            "$B_1=\\tau \\in M(n;\\mathbb{R})$", "$\\mathcal{I}_T$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}}^n$", "$(X^n,\\check{X}^n)$", 
+            "$(X_{\\mathcal{G}_{\\tau}}^n,\\check{X}_{\\mathcal{G}_{\\tau}}^n)\
+$", "$E(s,\\mathcal{L}^{\\nabla})$", "$(s,\\mathcal{L}^{\\nabla})$", "$s$", 
+            "$\\check{X}^n\\to \\mathbb{R}^n/\\mathbb{Z}^n$", 
+            "$\\mathcal{L}^{\\nabla}$", 
+            "$E(s,\\mathcal{L}^{\\nabla}(\\tau))$", 
+            "$E(s,\\mathcal{L}^{\\nabla})$", 
+            "$E(s,\\mathcal{L}^{\\nabla}(\\tau))$", 
+            "$DG_{X_{\\mathcal{G}_{\\tau}}^n}$", 
+            "$(s,\\mathcal{L}^{\\nabla})$", 
+            "$\\tau =\\tau_{\\mathbb{Z}}+\\tau_{\\rm frac}$", 
+            "$E(s,\\mathcal{L}^{\\nabla})$", "$(s,\\mathcal{L}^{\\nabla})$", 
+            "$\\tau$", "$\\tau =O+\\tau$", "$\\mathcal{L}^{\\nabla}$", 
+            "$\\tau$", "$\\tau$", "$M$", "$M$", "$\\{ U_i \\}_{i\\in I}$", 
+            "$M$", "$H^2(M;\\mathcal{A}^*)$", "$\\mathcal{A}^*$", "$M$", 
+            "$U_{ijk}$", "$U_i$", "$U_j$", "$U_k$", "$U_{ij}:=U_i\\cap U_j$", 
+            "$U_{ijk}:=U_i\\cap U_j\\cap U_k$", "$U_{ij}$", 
+            "$\\mathcal{G}(I,L,\\theta)$", "$M$", "$\\{ U_i \\}_{i\\in I}$", 
+            "$M$", "$L:=\\{ L_{ij} \\}_{i,j\\in I}$", "$L_{ij}\\to U_{ij}$", 
+            "$L_{ji}\\cong L_{ij}^*$", "$U_{ij}$", 
+            "$L_{ijk}:=L_{ij}|_{U_{ijk}}\\otimes L_{jk}|_{U_{ijk}}\\otimes \
+L_{ki}|_{U_{ijk}}$", "$\\mathcal{O}_{ijk}$", "$U_{ijk}$", "$L_{ij}^*$", 
+            "$L_{ij}$", "$\\mathcal{O}_{ijk}$", "$U_{ijk}$", 
+            "$\\theta:=\\{ \\theta_{ijk} \\}_{i,j,k\\in I}$", 
+            "$\\theta_{ijk}\\in \\Gamma(U_{ijk};L_{ijk})$", 
+            "$\\theta_{ijk}=\\theta_{jik}^{-1}=\\theta_{ikj}^{-1}=\\theta_{\
+kji}^{-1}$", "$U_{ijk}$", "$U_{ijkl}$", "$\\Gamma(U_{ijk};L_{ijk})$", 
+            "$L_{ijk}$", "$U_{ijk}$", "$\\delta$", "$\\check{C}$", 
+            "$L_{ijk}\\cong \\mathcal{O}_{ijk}$", "$U_{ijkl}$", "$L_{ij}$", 
+            "$L_{ji}\\cong L_{ij}^*=L_{ij}^{-1}$", "$\\mathcal{O}_{ijkl}$", 
+            "$U_{ijkl}$", "$(\\delta \\theta)_{ijkl}$", "$1$", 
+            "$(\\delta^2 L)_{ijkl}=\\mathcal{O}_{ijkl}$", 
+            "$\\mathcal{G}(I,L,\\theta)$", "$\\mathcal{G}(I,L,\\theta)$", 
+            "$M$", "$\\nabla:=\\{ \\nabla_{ij} \\}_{i,j\\in I}$", 
+            "$\\nabla_{ij}$", "$L_{ij}\\to U_{ij}$", "$U_{ijk}$", 
+            "$\\mathcal{G}(I,L,\\theta)$", "$\\nabla_{ijk}$", "$L_{ijk}$", 
+            "$\\nabla_{ij}$", "$\\nabla_{jk}$", "$\\nabla_{ki}$", 
+            "$\\nabla_{ijk}$", "$\\nabla_{ijk}$", "$L_{ijk}$", 
+            "$\\mathcal{O}_{ijk}$", "$\\Omega_{ij}$", "$\\nabla_{ij}$", 
+            "$\\{ \\Omega_{ij} \\}_{i,j\\in I}$", "$H^1(M;\\mathcal{A}^2)$", 
+            "$\\mathcal{A}^2$", "$M$", 
+            "$\\beta_i\\in \\Gamma(U_i;\\mathcal{A}^2)$", "$\\Omega_{ij}$", 
+            "$\\mathcal{A}^2$", "$H^1(M;\\mathcal{A}^2)\\cong 0$", 
+            "$\\beta:=\\{ \\beta_i \\}_{i\\in I}$", "$\\beta_i$", 
+            "$\\mathcal{G}(I,L,\\theta)$", "$\\nabla$", "$L_{ij}\\to U_{ij}$",
+             "$\\theta_{ijk}$", "$L_{ij}\\to U_{ij}$", "$\\theta_{ijk}$", 
+            "$(X^n, \\check{X}^n)$", "$T$", "$n\\in \\mathbb{N}$", 
+            "$\\mathrm{Im}T$", "$\\mathrm{det}T\\not=0$", 
+            "$\\mathrm{det}T\\not=0$", "$n$", 
+            "$X^n=\\mathbb{C}^n/\\mathbb{Z}^n\\oplus T\\mathbb{Z}^n$", 
+            "$\\check{X}^n$", "$X^n$", "$\\mathrm{det}T=0$", 
+            "$\\mathrm{det}T=0$", "$X^n$", "$n$", 
+            "$\\mathbb{C}^n/\\mathbb{Z}^n\\oplus T\\mathbb{Z}^n$", "$X^n$", 
+            "$\\check{X}^n$", "$X^n$", "$M$", "$E$", "$TM$", "$T^*M$", 
+            "$\\Gamma(E)$", "$M$", "$M$", "$E$", "$X^n$", "$2n$", 
+            "$\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}$", "$\\epsilon>0$", "$X^n$", 
+            "$l_j$", "$m_k=1,2,3$", "$x_i\\sim x_i+1$", "$y_i\\sim y_i+1$", 
+            "$i=1$", "$\\cdots$", "$n$", 
+            "$O_{m_1\\cdots m_n}^{l_1\\cdots l_n}$", "$l_j=l$", "$m_k=m$", 
+            "$\\{ O_{m_1\\cdots m_n}^{l_1\\cdots l_n} \\}_{l_j, m_k=1,2,3}$", 
+            "$X^n$", "$O_{m_1\\cdots m_n}^{l_1\\cdots l_n}$", "$X^n$", 
+            "$z=x+Ty$", "$A$", "$A^t$", "$\\mathcal{I}_T$", "$X^n$", 
+            "$\\check{X}^n$", "$n$", "$X^n$", "$2n$", "$T^{2n}$", 
+            "$\\mathcal{I}$", "$T^{2n}$", "$\\check{\\mathcal{I}}$", 
+            "$T^{2n}$", "$I_n$", "$n$", "$\\check{\\mathcal{I}}_T$", 
+            "$\\mathcal{I}_T$", "$2n$", 
+            "$\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}\\approx \
+(\\mathbb{R}^n/\\mathbb{Z}^n)\\times (\\mathbb{R}^n/\\mathbb{Z}^n)$", 
+            "$\\mathrm{det}T\\not=0$", "$\\mathrm{det}(Y+XY^{-1}X)\\not=0$", 
+            "$n$", "$X^n$", "$2n$", "$\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}$", 
+            "$\\mathbf{i}:=\\sqrt{-1}$", "$\\tilde{\\omega}^{\\vee}$", 
+            "$\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}$", "$2$", 
+            "$\\omega_{\\rm mat}^{\\vee}$", "$B_{\\rm mat}^{\\vee}$", 
+            "$X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", "$X^n$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", "$n$", 
+            "$M(n;\\mathbb{R})$", "$M(n;\\mathbb{Z})$", 
+            "$\\tau \\in M(n;\\mathbb{R})$", "$\\tau^t =-\\tau$", "$B_1$", 
+            "$B_1=\\tau \\in M(n;\\mathbb{R})$", "$B_2=B_3=O$", 
+            "$\\mathcal{I}_T$", "$X^n$", 
+            "$X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", "$X^n$", 
+            "$\\mathcal{G}_{\\tau}^{\\nabla}$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$O_{m_1\\cdots m_n}^{l_1\\cdots l_n}$", "$X^n$", 
+            "$O_{m_1\\cdots m_n}^{l_1\\cdots l_n}$", "$O_m^l$", 
+            "$\\{ O_m^l \\}_{(l;m)\\in I}$", "$O_m^l$", "$X^n$", "$(l;m)$", 
+            "$(l';m')$", "$(l'';m'')\\in I$", 
+            "$L_{mm'm''}^{ll'l''}\\rightarrow O_{mm'm''}^{ll'l''}$", 
+            "$L_{mm'}^{ll'}\\rightarrow O_{mm'}^{ll'}$", 
+            "$L_{m'm''}^{l'l''}\\rightarrow O_{m'm''}^{l'l''}$", 
+            "$L_{m''m}^{l''l}\\rightarrow O_{m''m}^{l''l}$", 
+            "$^{\\tau}\\!B_m^l$", "$O_m^l$", "$(l;m)\\in I$", 
+            "$\\tau \\in M(n;\\mathbb{R})$", "$^{\\tau}\\!B_m^l$", 
+            "$\\{ ^{\\tau}\\!B_m^l \\}_{(l;m)\\in I}$", "$\\mathcal{I}_T$", 
+            "$X^n$", "$\\{ ^{\\tau}\\!B_m^l \\}_{(l;m)\\in I}$", 
+            "$\\Gamma(TX^n)\\to \\Gamma(T^*X^n)$", 
+            "$\\{ ^{\\tau}\\!B_m^l \\}_{(l;m)\\in I}$", 
+            "$X\\mapsto ^{\\tau}\\!B_m^l(X, \\ \\cdot \\ )$", 
+            "$X\\in \\Gamma(TX^n)$", "$\\Gamma(TX^n)$", "$\\Gamma(T^*X^n)$", 
+            "$X^n$", 
+            "$\\mathcal{I}_T(\\{ ^{\\tau}\\!B_m^l \\}_{(l;m)\\in \
+I})=\\mathcal{I}_T$", "$\\tau =O$", 
+            "$\\mathcal{I}_T(\\{ ^{\\tau}\\!B_m^l \\}_{(l;m)\\in I})$", 
+            "$\\mathcal{I}_T$", "$X^n$", "$O_m^l$", 
+            "$\\{ O_m^l \\}_{(l;m)\\in I}$", 
+            "$\\mathcal{G}(I,\\mathcal{O},\\xi)$", "$X^n$", 
+            "$\\mathcal{G}(I,\\mathcal{O},\\xi)$", 
+            "$\\tau \\in M(n;\\mathbb{R})$", 
+            "$\\{ ^{\\tau}\\!B_m^l \\}_{(l;m)\\in I}$", "$(l;m)$", 
+            "$(l';m')\\in I$", "$^{\\tau}\\!\\omega_{mm'}^{ll'}$", 
+            "$O_{mm'}^{ll'}$", "$j$", "$k=1$", "$\\cdots$", "$n$", 
+            "$^{\\tau}\\!\\omega_{m'm}^{l'l}=-^{\\tau}\\!\\omega_{mm'}^{ll'}$\
+", "$^{\\tau}\\!\\nabla_{mm'}^{ll'}$", 
+            "$\\mathcal{O}_{mm'}^{ll'}\\rightarrow O_{mm'}^{ll'}$", "$(l;m)$",
+             "$(l';m')\\in I$", "$d$", "$^{\\tau}\\!\\nabla_{mm'}^{ll'}$", 
+            "$\\mathcal{G}(I,\\mathcal{O},\\xi)$", 
+            "$-\\mathbf{i}^{\\tau}\\!B_m^l$", 
+            "$\\mathcal{G}(I,\\mathcal{O},\\xi)$", "$\\nabla_{\\tau}$", 
+            "$\\mathcal{G}(I,\\mathcal{O},\\xi)$", 
+            "$(\\nabla_{\\tau}, B_{\\tau})$", 
+            "$\\mathcal{G}_{\\tau }^{\\nabla}$", 
+            "$\\{ ^{\\tau}\\!B_m^l \\}_{(l;m)\\in I}$", "$B_{\\tau}$", 
+            "$\\mathcal{G}(I, \\mathcal{O}, \\xi)$", 
+            "$\\mathcal{I}_T(B_{\\tau})$", 
+            "$\\mathcal{I}_T(\\{ ^{\\tau}\\!B_m^l \\}_{(l;m)\\in I})$", 
+            "$\\mathcal{I}_T(B_{\\tau})$", "$X^n$", 
+            "$\\mathcal{G}_{\\tau}^{\\nabla}$", 
+            "$\\check{\\mathcal{I}}_T(B_{\\tau})$", 
+            "$\\mathcal{I}_T(B_{\\tau})$", 
+            "$X_{\\mathcal{G}_{\\tau }^{\\nabla}}^n$", "$2n$", 
+            "$\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}$", "$\\check{X}^n$", 
+            "$\\tilde{\\omega}_{\\tau }^{\\vee}$", "$\\omega^{\\vee}$", 
+            "$\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}$", "$X^n$", 
+            "$\\mathcal{G}_{\\tau }^{\\nabla}$", "$\\omega^{\\vee}$", 
+            "$B^{\\vee}$", "$\\check{X}^n$", 
+            "$\\pi d\\check{x}^t \\tau d\\check{x}$", 
+            "$X_{\\mathcal{G}_{\\tau }}^n$", "$(X^n,\\check{X}^n)$", 
+            "$X^n\\rightarrow \\mathbb{R}^n/\\mathbb{Z}^n$", 
+            "$\\check{X}^n\\rightarrow \\mathbb{R}^n/\\mathbb{Z}^n$", 
+            "$\\mathbb{R}^n/\\mathbb{Z}^n$", "$X^n$", 
+            "$\\check{X}^n\\rightarrow \\mathbb{R}^n/\\mathbb{Z}^n$", 
+            "$(X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n,\\check{X}_{\\mathcal{G}_{\
+\\tau}^{\\nabla}}^n)$", "$\\check{X}^n$", "$X^n$", "$E_{(s,a,q)}\\to X^n$", 
+            "$\\nabla_{(s,a,q)}$", "$E_{(s,a,q)}\\to X^n$", 
+            "$\\nabla_{(s,a,q)}$", "$E_{(s,a,q)}^{\\nabla}$", 
+            "$E_{(s,a,q)}^{\\nabla}:=(E_{(s,a,q)}, \\nabla_{(s,a,q)})$", 
+            "$X^n$", "$E_{(s,a,q)}^{\\nabla}$", "$E_{(s,a,q)}$", 
+            "$\\check{X}^n$", "$E_{(s,a,q)}^{\\nabla}$", 
+            "$s^1(\\check{x}),\\cdots ,s^n(\\check{x})$", "$E_{(s,a,q)}$", 
+            "$a\\in M(n;\\mathbb{Z})$", "$E_{(s,a,q)}$", 
+            "$E_{(s,a,q)}|_{O^{l_1 \\cdots l_n}_{m_1 \\cdots m_n}}$", "$j=1$",
+             "$\\cdots$", "$n$", "$k=1$", "$\\cdots$", "$n$", "$E_{(s,a,q)}$",
+             "$j=1$", "$\\cdots$", "$n$", "$k=1$", "$\\cdots$", "$n$", 
+            "$\\nabla_{(s,a,q)}$", "$E_{(s,a,q)}$", "$a_j\\in \\mathbb{Z}^n$",
+             "$j=1$", "$\\cdots$", "$n$", "$\\nabla_{(s,a,q)}$", 
+            "$E_{(s,a,q)}$", "$s$", "$X$", "$\\ddot{\\mathrm{a}}$", "$E$", 
+            "$D$", "$X$", "$D^{(0,1)}$", "$D$", "$D$", "$(D^{(0,1)})^2=0$", 
+            "$(E,D)$", "$X$", "$D$", "$\\alpha$", "$\\alpha$", "$\\alpha$", 
+            "$s$", "$q\\in \\mathbb{R}^n$", "$\\nabla_{(s,a,q)}$", 
+            "$E_{(s,a,q)}\\to X^n$", "$E_{(s,a,q)}^{\\nabla}$", "$DG_{X^n}$", 
+            "$A_{\\infty}$", "$\\mathscr{A}$", "$Tr(\\mathscr{A})$", 
+            "$DG_{X^n}$", "$D^b(Coh(X^n))$", "$X^n$", "$D^b(Coh(X^n))$", 
+            "$X^n$", "$E_{(s,a,q)}^{\\nabla}$", 
+            "$M_{\\omega, B}:=(M, 2\\pi \\omega-2\\pi \\mathbf{i}B)$", "$M$", 
+            "$2\\pi \\omega$", "$M$", "$2\\pi B$", "$M$", "$M_{\\omega, B}$", 
+            "$M_{\\omega, B}$", "$L$", "$M_{\\omega, B}$", "$L$", 
+            "$M_{\\omega, B}$", "$\\mathcal{L}\\to L$", 
+            "$\\nabla_{\\mathcal{L}}$", "$\\Omega_{\\nabla_{\\mathcal{L}}}$", 
+            "$\\nabla_{\\mathcal{L}}$", "$n$", "$\\check{X}^n$", "$a$", 
+            "$\\mathcal{L}_{(s,a,q)}:=\\mathcal{O}_{L_{(s,a)}}\\to \
+L_{(s,a)}$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\nabla}:=(\\mathcal{L}_{(s,a,q)}, \
+\\nabla_{\\mathcal{L}_{(s,a,q)}})$", "$n$", "$L_{(s,a)}$", "$\\check{X}^n$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\nabla}$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}:=(L_{(s,a)}, \
+\\mathcal{L}_{(s,a,q)}^{\\nabla})$", "$s$", "$q\\in \\mathbb{R}^n$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}$", "$\\check{X}^n$", 
+            "$\\check{X}^n$", "$\\mathscr{L}_{(s,a,q)}^{\\nabla}$", 
+            "$\\frac{\\partial s}{\\partial \\check{x}}(\\check{x})T=\\left( \
+\\frac{\\partial s}{\\partial \\check{x}}(\\check{x})T \\right)^t$", 
+            "$Fuk_{\\rm sub}(\\check{X}^n)$", "$\\check{X}^n$", 
+            "$\\check{X}^n\\rightarrow \\mathbb{R}^n/\\mathbb{Z}^n$", 
+            "$\\check{x}$", "$\\mathbb{R}^n/\\mathbb{Z}^n$", "$\\check{y}$", 
+            "$\\check{X}^n\\rightarrow \\mathbb{R}^n/\\mathbb{Z}^n$", 
+            "$L_{(s,a)}$", "$\\check{X}^n$", 
+            "$s : \\mathbb{R}^n/\\mathbb{Z}^n\\rightarrow \\check{X}^n$", 
+            "$\\check{X}^n\\rightarrow \\mathbb{R}^n/\\mathbb{Z}^n$", "$s$", 
+            "$q\\in \\mathbb{R}^n$", "$\\nabla_{(s,a,q)}$", 
+            "$E_{(s,a,q)}\\to X^n$", "$\\mathscr{L}_{(s,a,q)}^{\\nabla}$", 
+            "$\\check{X}^n$", "$DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}$", 
+            "$DG_{X^n}$", "$E_{(s,a,q)}^{\\nabla}$", "$X^n$", 
+            "$X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", "$M_{\\mathcal{G}}$", 
+            "$M$", "$\\mathcal{G}$", "$L\\to M$", "$\\nabla$", 
+            "$L^{\\mathcal{G}}\\to M_{\\mathcal{G}}$", 
+            "$\\nabla^{\\mathcal{G}}$", "$M$", "$\\{ U_i \\}_{i\\in I}$", 
+            "$M$", "$L\\to M$", "$\\{ \\nabla_i \\}_{i\\in I}$", 
+            "$\\{ \\varphi_{ij} \\}_{i,j\\in I}$", "$\\nabla_i$", 
+            "$\\varphi_{ij}$", "$U_i\\cap U_j$", "$i,j\\in I$", 
+            "$\\mathcal{G}$", 
+            "$\\{ \\nabla_{ij}=d+\\omega_{ij} \\}_{i,j\\in I}$", 
+            "$M_{\\mathcal{G}}$", "$M$", "$\\mathcal{G}$", 
+            "$\\mathcal{G}_{\\tau }^{\\nabla}$", 
+            "$\\{ \\varphi_{ij} \\}_{i,j\\in I}$", "$\\mathcal{G}$", 
+            "$L^{\\mathcal{G}}\\to M_{\\mathcal{G}}$", "$L\\to M$", 
+            "$\\mathcal{G}$", 
+            "$\\{ \\varphi_{ij}^{\\mathcal{G}}:=\\varphi_{ij} \\}_{i,j\\in \
+I}$", "$L^{\\mathcal{G}}$", "$id$", "$M_{\\mathcal{G}}$", "$L$", 
+            "$\\mathcal{G}$", "$\\mathcal{G}$", "$L^{\\mathcal{G}}$", "$L$", 
+            "$id$", "$L$", 
+            "$(\\mathcal{G}, \\{ \\nabla_{ij} \\}_{i,j\\in I})$", 
+            "$\\{ \\nabla_i^{\\mathcal{G}} \\}_{i\\in I}$", 
+            "$L^{\\mathcal{G}}\\to M_{\\mathcal{G}}$", "$U_i\\cap U_j$", 
+            "$i,j\\in I$", "$\\{ \\nabla_i^{\\mathcal{G}} \\}_{i\\in I}$", 
+            "$\\{ \\omega_i^{\\mathcal{G}} \\}_{i\\in I}$", 
+            "$\\{ \\nabla_i^{\\mathcal{G}} \\}_{i\\in I}$", "$i\\in I$", 
+            "$\\tilde{\\Omega}_i^{\\mathcal{G}}$", 
+            "$\\{ \\nabla_i^{\\mathcal{G}} \\}_{i\\in I}$", "$U_i\\cap U_j$", 
+            "$\\{ \\tilde{\\Omega}_i^{\\mathcal{G}} \\}_{i\\in I}$", "$U_i$", 
+            "$\\{ B_i \\}_{i\\in I}$", "$\\mathcal{G}$", 
+            "$\\{ \\nabla_i^{\\mathcal{G}} \\}_{i\\in I}$", 
+            "$\\Omega^{\\mathcal{G}}$", "$M_{\\mathcal{G}}$", 
+            "$\\mathrm{End}(L^{\\mathcal{G}})$", 
+            "$\\Omega^{\\mathcal{G}}|_{U_i}=\\Omega_i^{\\mathcal{G}}$", 
+            "$i\\in I$", "$\\Omega^{\\mathcal{G}}$", 
+            "$\\{ \\nabla_i^{\\mathcal{G}} \\}_{i\\in I}$", 
+            "$E_{(s,a,q)}^{\\nabla}\\to X^n$", "$id$", 
+            "$E_{(s,a,q)}^{\\tau}\\to X_{\\mathcal{G}_{\\tau }^{\\nabla}}^n$",
+             "$\\nabla_{(s,a,q)}^{\\tau}$", "$E_{(s,a,q)}^{\\nabla}\\to X^n$",
+             "$\\mathcal{G}_{\\tau }^{\\nabla}$", "$E_{(s,a,q)}^{\\tau}$", 
+            "$E_{(s,a,q)}$", "$\\mathcal{G}(I,\\mathcal{O},\\xi)$", 
+            "$\\nabla_{(s,a,q)}$", "$E_{(s,a,q)}$", 
+            "$\\nabla_{(s,a,q)}^{\\tau}$", "$\\nabla_{(s,a,q)}^{\\tau}$", 
+            "$E_{(s,a,q)}^{\\tau}$", "$E_{(s,a,q)}^{\\nabla}$", 
+            "$\\omega_{(s,a,q)}$", "$\\mathcal{G}(I,\\mathcal{O},\\xi)$", 
+            "$\\nabla_{\\tau}$", "$E_{(s,a,q)}^{\\nabla}(\\tau)$", "$s$", 
+            "$q\\in \\mathbb{R}^n$", "$\\nabla_{(s,a,q)}^{\\tau}$", 
+            "$E_{(s,a,q)}^{\\tau}\\rightarrow X_{\\mathcal{G}_{\\tau \
+}^{\\nabla}}^n$", "$\\tilde{\\Omega}_{(s,a,q)}^{\\tau}$", 
+            "$\\tilde{\\Omega}_{(s,a,q)}^{\\tau}$", 
+            "$\\Omega_{(s,a,q)}^{\\tau}$", "$\\nabla_{(s,a,q)}^{\\tau}$", 
+            "$\\mathcal{G}(I,\\mathcal{O},\\xi)$", "$\\nabla_{\\tau}$", 
+            "$\\alpha$", "$\\alpha$", "$\\alpha$", 
+            "$\\Omega_{(s,a,q)}^{\\tau}$", 
+            "$\\left( \\Omega_{(s,a,q)}^{\\tau} \\right)^{(0,2)}=0$", 
+            "$((T-\\bar{T})^{-1})^t \\left( \\frac{\\partial s}{\\partial \
+x}(x)T \\right)^t (T-\\bar{T})^{-1}$", "$\\tilde{\\Omega}_{(s,a,q)}^{\\tau}$",
+             "$DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}$", 
+            "$E_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau)$", 
+            "$E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau)$", 
+            "$\\Gamma(E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), E_{(s^2,a^2,q^2)}^{\
+\\nabla}(\\tau))$", "$E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau)$", 
+            "$E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau)$", 
+            "$\\Omega^{(0,r)}(X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n)$", "$r$", 
+            "$X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", "$\\mathbb{Z}$", 
+            "$\\mathbb{C}$", "$r\\in \\mathbb{N}\\cup \\{ 0 \\}$", 
+            "$\\nabla_{(s,a,q)}^{\\tau}$", 
+            "$\\nabla_{(s,a,q)}^{\\tau}=(\\nabla_{(s,a,q)}^{\\tau})^{(1,0)}+(\
+\\nabla_{(s,a,q)}^{\\tau})^{(0,1)}$", "$O_m^l$", 
+            "$r\\in \\mathbb{N}\\cup \\{ 0 \\}$", 
+            "$(r_1,r_2)\\in (\\mathbb{N}\\cup \\{ 0 \\})\\times \
+(\\mathbb{N}\\cup \\{ 0 \\})$", "$E_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}$", "$d_{12}^r$", 
+            "$r\\in \\mathbb{N}\\cup \\{ 0 \\}$", "$(l;m)\\in I$", 
+            "$\\{ \\phi_{(l;m)}^{12} \\}_{(l;m)\\in I}\\in \
+\\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}^r( \
+E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau))$", 
+            "$d_{12}^r(\\{ \\phi_{(l;m)}^{12} \\}_{(l;m)\\in I})$", 
+            "$E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau)$", 
+            "$E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau)$", "$(l;m)\\in I$", 
+            "$(d_{12}^r)^2 (\\phi_{(l;m)}^{12})$", 
+            "$\\nabla_{(s^1,a^1,q^1)}^{\\tau}$", 
+            "$\\nabla_{(s^2,a^2,q^2)}^{\\tau}$", "$d_{12}^r$", 
+            "$r\\in \\mathbb{N}\\cup \\{ 0 \\}$", "$m$", 
+            "$m(\\{ \\phi_{(l;m)}^{23} \\}_{(l;m)\\in I}, \\{ \
+\\phi_{(l;m)}^{12} \\}_{(l;m)\\in I})$", 
+            "$E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau)$", 
+            "$E_{(s^3,a^3,q^3)}^{\\nabla}(\\tau)$", "$m$", "$O_m^l$", "$m$", 
+            "$DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}$", 
+            "$E_{(s,a,q)}^{\\nabla}$", "$X^n$", 
+            "$DG_{X^n}:=DG_{X_{\\mathcal{G}_O^{\\nabla}}^n}$", 
+            "$\\mathcal{G}_{\\tau}^{\\nabla}$", "$\\tau=O$", 
+            "$DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}$", "$DG_{X^n}$", 
+            "$X^n$", "$X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\mathcal{G}_{\\tau}^{\\nabla}$", "$X$", "$\\mathbb{C}$", 
+            "$\\alpha$", "$X$", "$\\alpha$", "$\\mathcal{E}_{\\alpha}\\to X$",
+             "$\\mathcal{A}:=\\mathrm{End}(\\mathcal{E}_{\\alpha})$", 
+            "$Coh(X,\\alpha)$", "$\\alpha$", "$X$", "$Coh(X,\\mathcal{A})$", 
+            "$\\mathcal{A}$", "$X$", "$X^n$", "$X^n$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}\\in Fuk_{\\rm \
+sub}(\\check{X}^n)$", "$\\check{X}^n$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\nabla}$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}\\in Fuk_{\\rm \
+sub}(\\check{X}^n)$", "$\\tau \\in M(n;\\mathbb{R})$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\nabla}$", "$M$", "$2\\pi B$", "$L$", 
+            "$M$", "$\\mathcal{L}\\to L$", "$\\nabla_{\\mathcal{L}}$", 
+            "$\\Omega_{\\nabla_{\\mathcal{L}}}$", "$\\nabla_{\\mathcal{L}}$", 
+            "$\\nabla_{\\mathcal{L}}$", "$[B]\\in H^2(L;\\mathbb{Z})$", 
+            "$\\nabla_{\\mathcal{L}}$", "$L$", 
+            "$[B]\\not \\in H^2(L;\\mathbb{Z})$", 
+            "$\\tau \\in M(n;\\mathbb{R})$", "$\\tau_{ij}$", 
+            "$\\tau \\in M(n;\\mathbb{R})$", "$1\\leq i<j\\leq n$", 
+            "$\\tau_{\\mathbb{Z}}\\in M(n;\\mathbb{Z})$", 
+            "$\\tau_{\\rm frac}\\in M(n;\\mathbb{R})$", "$B_{\\tau}^{\\vee}$",
+             "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\tau \\in M(n;\\mathbb{Z})$", "$\\tau_{\\rm frac}=O$", 
+            "$B^{\\vee}+\\pi d\\check{x}^t \\tau_{\\mathbb{Z}} d\\check{x}$", 
+            "$L_{(s,a)}$", 
+            "$(\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}, \\omega^{\\vee})$", "$s$", 
+            "$L_{(s,a)}$", "$\\omega^{\\vee}$", "$\\check{X}^n$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", "$L_{(s,a)}$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}\\in Fuk_{\\rm \
+sub}(\\check{X}^n)$", "$\\tau \\not \\in M(n;\\mathbb{Z})$", 
+            "$\\tau_{\\rm frac}\\not=O$", 
+            "$B^{\\vee}+\\pi d\\check{x}^t \\tau d\\check{x}$", "$L_{(s,a)}$",
+             "$(\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}, \\omega^{\\vee})$", 
+            "$E_{(s,a,q)}^{\\nabla}(\\tau)$", "$E_{(s,a,q)}^{\\nabla}$", 
+            "$\\tau \\not \\in M(n;\\mathbb{Z})$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}\\in Fuk_{\\rm \
+sub}(\\check{X}^n)$", "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\tau \\not \\in M(n;\\mathbb{Z})$", 
+            "$(\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}, \
+\\omega^{\\vee}-\\mathbf{i}(B^{\\vee}+\\pi d\\check{x}^t \\tau_{\\mathbb{Z}} \
+d\\check{x}))$", "$\\check{\\mathcal{G}}_{\\tau_{\\rm frac}}^{\\nabla}$", 
+            "$\\tau_{\\rm frac}\\in M(n;\\mathbb{R})$", 
+            "$\\check{\\mathcal{G}}_{\\tau_{\\rm frac}}^{\\nabla}$", 
+            "$\\check{X}_{\\check{\\mathcal{G}}_{\\tau}^{\\nabla}}^n$", 
+            "$Fuk_{\\rm sub}(\\check{X}^n)$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}\\in Fuk_{\\rm \
+sub}(\\check{X}^n)$", "$\\check{\\mathcal{G}}_{\\tau_{\\rm frac}}^{\\nabla}$",
+             "$\\tau_{\\rm frac}\\in M(n;\\mathbb{R})$", "$\\epsilon >0$", 
+            "$\\{ \\check{O}_m^l:=\\check{O}_{m_1\\cdots m_n}^{l_1\\cdots \
+l_n} \\}_{(l;m)\\in I}$", "$\\check{X}^n$", 
+            "$\\left( \\begin{array}{cc} x \\\\ y \\end{array} \\right)$", 
+            "$\\left( \\begin{array}{cc} \\check{x} \\\\ \\check{y} \
+\\end{array} \\right)$", "$\\{ \\check{O}_m^l \\}_{(l;m)\\in I}$", 
+            "$\\check{X}^n(\\tau_{\\mathbb{Z}})$", 
+            "$\\check{\\mathcal{G}}(I,\\mathcal{O},\\xi)$", 
+            "$\\check{X}^n(\\tau_{\\mathbb{Z}})$", 
+            "$\\mathcal{G}(I,\\mathcal{O},\\xi)$", "$\\mathcal{O}$", "$\\xi$",
+             "$\\check{\\nabla}_{\\tau_{\\rm frac}}:=\\{ ^{\\tau_{\\rm frac}}\
+\\!\\check{\\nabla}_{mm'}^{ll'}:=d-\\mathbf{i}^{\\tau_{\\rm frac}}\\!\\check{\
+\\omega}_{mm'}^{ll'} \\}_{(l;m),(l';m')\\in I}$", 
+            "$\\check{\\mathcal{G}}(I,\\mathcal{O},\\xi)$", "$\\tau$", "$x$", 
+            "$\\tau_{\\rm frac}$", "$\\check{x}$", 
+            "$^{\\tau_{\\rm frac}}\\!\\check{\\omega}_{mm'}^{ll'}$", 
+            "$\\check{O}_{mm'}^{ll'}$", "$j$", "$k=1$", "$\\cdots$", "$n$", 
+            "$^{\\tau_{\\rm \
+frac}}\\!\\check{\\omega}_{m'm}^{l'l}=-^{\\tau_{\\rm \
+frac}}\\!\\check{\\omega}_{mm'}^{ll'}$", "$(l;m)\\in I$", 
+            "$\\check{\\mathcal{G}}(I,\\mathcal{O},\\xi)$", 
+            "$\\check{\\nabla}_{\\tau_{\\rm frac}}$", 
+            "$\\check{\\mathcal{G}}(I,\\mathcal{O},\\xi)$", 
+            "$(\\check{\\nabla}_{\\tau_{\\rm frac}},\\{ -\\pi \
+\\mathbf{i}d\\check{x}^t \\tau_{\\rm frac} d\\check{x} \\}_{(l;m)\\in I})$", 
+            "$\\check{\\mathcal{G}}_{\\tau_{\\rm frac}}^{\\nabla}$", 
+            "$\\check{\\mathcal{G}}_{\\tau_{\\rm frac}}^{\\nabla}$", 
+            "$X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", "$X^n$", 
+            "$\\mathcal{G}_{\\tau}^{\\nabla}$", 
+            "$\\check{X}^n(\\tau_{\\mathbb{Z}})_{\\check{\\mathcal{G}}_{\\tau_\
+{\\rm frac}}^{\\nabla}}$", "$\\check{X}^n(\\tau_{\\mathbb{Z}})$", 
+            "$\\check{\\mathcal{G}}_{\\tau_{\\rm frac}}^{\\nabla}$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\check{X}^n(\\tau_{\\mathbb{Z}})_{\\check{\\mathcal{G}}_{\\tau_\
+{\\rm frac}}^{\\nabla}}$", 
+            "$\\check{X}^n(\\tau_{\\mathbb{Z}})_{\\check{\\mathcal{G}}_{\\tau_\
+{\\rm frac}}^{\\nabla}}$", "$X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}\\in Fuk_{\\rm \
+sub}(\\check{X}^n)$", "$\\check{X}^n$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", "$L_{(s,a)}$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\nabla}$", "$\\tau$", 
+            "$\\omega^{\\vee}$", "$B^{\\vee}$", "$\\tau$", "$\\check{X}^n$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", "$n$", 
+            "$L_{(s,a)}$", "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$Fuk_{\\rm sub}(\\check{X}^n)$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\nabla}$", "$id$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\tau}\\to L_{(s,a)}$", "$i=1$", 
+            "$\\cdots$", "$n$", "$\\psi$", "$\\mathcal{L}_{(s,a,q)}^{\\tau}$",
+             "$\\mathcal{L}_{(s,a,q)}^{\\tau}$", 
+            "$-\\pi \\mathbf{i}\\check{x}^t \\tau_{\\rm frac} d\\check{x}$", 
+            "$\\check{X}^n(\\tau_{\\mathbb{Z}})$", 
+            "$\\mathcal{G}_{\\tau_{\\rm frac}}^{\\nabla}$", 
+            "$\\Omega_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}}:=\\nabla_{\\\
+mathcal{L}_{(s,a,q)}^{\\tau}}\\circ \
+\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}$", 
+            "$\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}$", 
+            "$\\tau_{\\mathbb{Z}} \\in M(n;\\mathbb{Z})$", 
+            "$ch_1(\\mathcal{L}_{(s,a,q)}^{\\tau})$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\tau}$", 
+            "$\\tau\\in M(n;\\mathbb{Z})$", "$\\tau_{\\rm frac}=O$", "$id$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\tau}$", 
+            "$\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\tau}$", "$n$", "$L_{(s,a)}$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", "$id$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}(\\tau)$", "$s$", 
+            "$q\\in \\mathbb{R}^n$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$\\tilde{\\Omega}_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}}$", 
+            "$\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}$", "$L_{(s,a)}$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\omega^{\\vee}|_{L_{(s,a)}}=0$", 
+            "$\\tilde{\\Omega}_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}}$", 
+            "$-\\mathbf{i}B_{\\tau}^{\\vee}$", "$L_{(s,a)}$", 
+            "$\\tilde{\\Omega}_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}}=-\\\
+mathbf{i}B_{\\tau}^{\\vee}|_{L_{(s,a)}}$", "$\\tau \\in M(n;\\mathbb{Z})$", 
+            "$\\tau_{\\rm frac}=O$", 
+            "$\\tilde{\\Omega}_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}}$", 
+            "$\\Omega_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}}$", 
+            "$\\check{\\mathcal{G}}_{\\tau_{\\rm frac}}^{\\nabla}$", "$s$", 
+            "$q\\in \\mathbb{R}^n$", "$\\nabla_{(s,a,q)}^{\\tau}$", 
+            "$E_{(s,a,q)}^{\\tau}\\to X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$E_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$\\tilde{\\Omega}_{(s,a,q)}^{\\tau}$", 
+            "$\\nabla_{(s,a,q)}^{\\tau}$", 
+            "$\\tilde{\\Omega}_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}}$", 
+            "$\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\nabla}}$", 
+            "$\\tau \\in M(n;\\mathbb{R})$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\mathscr{L}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$(X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n,\\check{X}_{\\mathcal{G}_{\
+\\tau}^{\\nabla}}^n)$", "$\\tau =\\tau_{\\mathbb{Z}}+\\tau_{\\rm frac}$", 
+            "$\\tau$", "$\\tau =O+\\tau$", 
+            "$\\tau =\\tau_{\\mathbb{Z}}+\\tau_{\\rm frac}$", 
+            "$\\tau =\\tau_{\\mathbb{Z}}+\\tau_{\\rm frac}$", "$\\tau$", 
+            "$\\tau_{\\mathbb{Z}}=O$", "$\\tau$", "$\\check{X}^n$", 
+            "$\\check{\\mathcal{G}}_{\\tau}^{\\nabla}$", 
+            "$\\tau_{\\rm frac}$", 
+            "$\\check{\\mathcal{G}}_{\\tau_{\\rm frac}}^{\\nabla}$", 
+            "$\\tau$", "$\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\check{X}^n$", "$\\check{\\mathcal{G}}_{\\tau}^{\\nabla}$", 
+            "$\\tau$", "$\\tau =O+\\tau$", "$\\tau$", 
+            "$\\tau =\\tau_{\\mathbb{Z}}+\\tau_{\\rm frac}$", 
+            "$\\check{X}^n$", "$\\check{\\mathcal{G}}_{\\tau}^{\\nabla}$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\nabla}$", "$id$", 
+            "$\\mathcal{F}_{(s,a,q)}^{\\tau}$", "$L_{(s,a)}$", "$L_{(s,a)}$", 
+            "$\\mathcal{F}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$\\mathscr{F}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$\\mathscr{F}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$\\mathscr{F}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$E_{(s,a,q)}^{\\nabla}(\\tau)$", "$id$", 
+            "$\\mathcal{E}_{\\tau}^{\\nabla}$", 
+            "$\\mathcal{O}_{\\tau}^{\\nabla}\\to \
+\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n$", 
+            "$\\mathcal{E}_{\\tau}^{\\nabla}\\to \
+\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n=\\check{X}^n(\\tau_{\\mathbb{Z}}\
+)_{\\check{\\mathcal{G}}_{\\tau_{\\rm frac}}^{\\nabla}}$", "$id$", "$j$", 
+            "$k=1$", "$\\cdots$", "$n$", "$\\psi$", 
+            "$\\mathcal{E}_{\\tau}^{\\nabla}$", 
+            "$\\mathcal{E}_{\\tau}^{\\nabla}$", 
+            "$\\mathcal{O}_{\\tau}^{\\nabla}\\to \
+\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}=\\check{X}_{\\check{\\mathcal{G}}_\
+{\\tau}^{\\nabla}}^n$", "$id$", "$\\mathcal{E}_{\\tau}^{\\nabla}$", 
+            "$\\mathcal{O}_{\\tau}^{\\nabla}$", 
+            "$\\mathcal{L}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$\\mathcal{F}_{(s,a,q)}^{\\nabla}(\\tau)$", "$L_{(s^1,a^1)}$", 
+            "$L_{(s^2,a^2)}$", "$Fuk_{\\rm sub}(\\check{X}^n)$", 
+            "$\\mathscr{L}_{(s^1,a^1,q^1)}^{\\nabla}$", 
+            "$\\mathscr{L}_{(s^2,a^2,q^2)}^{\\nabla}$", "$\\mathbb{C}$", 
+            "$A_{\\infty}$", 
+            "$Fuk^{\\rm \
+tw}(\\check{X}^n(\\tau_{\\mathbb{Z}})_{\\check{\\mathcal{G}}_{\\tau_{\\rm \
+frac}}^{\\nabla}})$", "$\\mathscr{L}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$Fuk^{\\rm \
+tw}(\\check{X}_{\\check{\\mathcal{G}}_{\\tau}^{\\nabla}}^n)$", 
+            "$\\mathscr{F}_{(s,a,q)}^{\\nabla}(\\tau)$", 
+            "$Fuk_{\\rm sub}(\\check{X}^n)$", "$A_{\\infty}$", 
+            "$\\tau=\\tau_{\\mathbb{Z}}+\\tau_{\\rm frac}=O+\\tau$", 
+            "$Fuk^{\\rm \
+tw}(\\check{X}^n(\\tau_{\\mathbb{Z}})_{\\check{\\mathcal{G}}_{\\tau_{\\rm \
+frac}}^{\\nabla}})$", 
+            "$Fuk^{\\rm \
+tw}(\\check{X}_{\\check{\\mathcal{G}}_{\\tau}^{\\nabla}}^n)$", 
+            "$Fuk_{\\rm sub}(\\check{X}^n)$", "$A^{\\infty }$", "$\\beta$", 
+            "$D(X)$", "$D(\\hat{X})$", "$A_{\\infty }$"}, 
+          "equation" -> {
+           "\\begin{equation}\n\\pi \\sum_{i,j=1}^n \\Bigl( \
+(B_1)_{ij}dx_i\\wedge dx_j +2(B_2)_{ij}dx_i\\wedge dy_j \
++(B_3)_{ij}dy_i\\wedge dy_j \\Bigr) \\label{B-field}\n\\end{equation}", 
+            "\\begin{equation}\n\\check{\\mathcal{I}}=\\left( \
+\\begin{array}{cccc} I_n & O & O & O \\\\ O & O & O & I_n \\\\ O & O & I_n & \
+O \\\\ O & I_n & O & O \\end{array} \\right) \\mathcal{I} \\left( \
+\\begin{array}{cccc} I_n & O & O & O \\\\ O & O & O & I_n \\\\ O & O & I_n & \
+O \\\\ O & I_n & O & O \\end{array} \\right), \\label{mirrordef}\n\
+\\end{equation}", 
+            "\\begin{equation}\nB^{\\vee}:=2\\pi d\\check{x}^t \
+\\mathrm{Re}(-(T^{-1})^t) d\\check{y} \\label{bfield}\n\\end{equation}", 
+            "\\begin{equation}\n^{\\tau}\\!B_m^l:=\\pi dx^t \\tau dx \
+\\label{btau}\n\\end{equation}", 
+            "\\begin{equation}\nB_{\\tau}:=\\Bigl\\{ \
+-\\mathbf{i}^{\\tau}\\!B_m^l \\Bigr\\}_{(l;m)\\in I} \\label{B}\n\
+\\end{equation}", 
+            "\\begin{equation}\ns\\left( \\begin{array}{cccc} x_1+1 \\\\ x_2 \
+\\\\ \\vdots \\\\ x_n \\end{array} \\right)=s\\left( \\begin{array}{cccc} x_1 \
+\\\\ x_2 \\\\ \\vdots \\\\ x_n \\end{array} \\right)+a_1, \\ \\cdots, \\ \
+s\\left( \\begin{array}{cccc} x_1 \\\\ \\vdots \\\\ x_{n-1} \\\\ x_n+1 \
+\\end{array} \\right)=s\\left( \\begin{array}{cccc} x_1 \\\\ \\vdots \\\\ \
+x_{n-1} \\\\ x_n \\end{array} \\right)+a_n \\label{section}\n\\end{equation}",
+             "\\begin{equation}\n\\nabla_{(s,a,q)}=d+\\omega_{(s,a,q)}, \\ \\ \
+\\ \\omega_{(s,a,q)}=-2\\pi \\mathbf{i} \\Bigl( s(x)^t+q^t T \\Bigr)dy. \
+\\label{connection}\n\\end{equation}", 
+            "\\begin{equation}\ns\\left( \\begin{array}{cccc} x^1+1 \\\\ x^2 \
+\\\\ \\vdots \\\\ x^n \\end{array} \\right)=s\\left( \\begin{array}{cccc} x^1 \
+\\\\ x^2 \\\\ \\vdots \\\\ x^n \\end{array} \\right)+a_1, \\ \\cdots, \\ \
+s\\left( \\begin{array}{cccc} x^1 \\\\ \\vdots \\\\ x^{n-1} \\\\ x^n+1 \
+\\end{array} \\right)=s\\left( \\begin{array}{cccc} x^1 \\\\ \\vdots \\\\ \
+x^{n-1} \\\\ x^n \\end{array} \\right)+a_n. \\label{lagsection}\n\
+\\end{equation}", 
+            "\\begin{equation}\n\\nabla_j^{\\mathcal{G}}-\\left( \
+\\varphi_{ij}^{\\mathcal{G}} \\right)^{-1} \\nabla_i^{\\mathcal{G}} \\left( \
+\\varphi_{ij}^{\\mathcal{G}} \\right)=\\omega_{ij} \\label{twconn}\n\
+\\end{equation}", 
+            "\\begin{equation}\n-\\pi \\mathbf{i}x^t \\tau dx \\label{1form}\n\
+\\end{equation}", 
+            "\\begin{equation}\n-\\pi \\mathbf{i}dx^t \\tau dx \\label{2form}\
+\n\\end{equation}", 
+            "\\begin{equation}\n\\frac{\\partial s}{\\partial x}(x)T=\\left( \
+\\frac{\\partial s}{\\partial x}(x)T \\right)^t \\label{symm_comp}\n\
+\\end{equation}", 
+            "\\begin{equation}\n\\tilde{\\Omega}_{(s,a,q)}^{\\tau}=-2\\pi \
+\\mathbf{i}dx^t \\left( \\frac{\\partial s}{\\partial x}(x) \\right)^t \
+dy-\\pi \\mathbf{i} dx^t \\tau dx \\label{loccurv}\n\\end{equation}", 
+            "\\begin{equation}\nE_{(0,0,0)}^{\\nabla}(\\tau)\\otimes - : \
+DG_{X^n}\\stackrel{\\sim}{\\to} DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}. \
+\\label{dgequiv}\n\\end{equation}", 
+            "\\begin{equation}\n\\mathrm{Hom}(\\mathcal{E}_{\\alpha},-) : \
+Coh(X,\\alpha)\\stackrel{\\sim}{\\to} Coh(X,\\mathcal{A}). \\label{azumaya}\n\
+\\end{equation}", 
+            "\\begin{equation}\n\\Omega_{\\nabla_{\\mathcal{L}}}=\\Bigl. \
+-2\\pi \\mathbf{i}B \\Bigr|_L, \\label{usualdef}\n\\end{equation}", 
+            "\\begin{equation}\nL_{(s,a)} \\ \\mathrm{becomes} \\ \\mathrm{a} \
+\\ \\mathrm{Lagrangian} \\ \\mathrm{submanifold} \\ \\mathrm{in} \\ \
+\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n \\label{general1} \n\
+\\end{equation}", 
+            "\\begin{equation}\n\\mathcal{L}_{(s,a,q)}^{\\tau}\\to L_{(s,a)} \
+\\ \\mathrm{with} \\ \\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}} \\ \
+\\mathrm{satisfies} \\ \
+\\tilde{\\Omega}_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}}=\\Bigl. \
+-\\mathbf{i}B_{\\tau}^{\\vee}\\Bigr |_{L_{(s,a)}} \\label{general2} \n\
+\\end{equation}", 
+            "\\begin{equation}\n\\frac{\\partial s}{\\partial \
+\\check{x}}(\\check{x})T=\\left( \\frac{\\partial s}{\\partial \
+\\check{x}}(\\check{x})T \\right)^t. \\label{symm_symp}\n\\end{equation}", 
+            "\\begin{equation}\n\\omega_{\\rm mat}^{\\vee}\\frac{\\partial \
+s}{\\partial \\check{x}}(\\check{x})=\\left( \\omega_{\\rm \
+mat}^{\\vee}\\frac{\\partial s}{\\partial \\check{x}}(\\check{x}) \\right)^t \
+\\label{twistedlag}\n\\end{equation}", 
+            "\\begin{equation}\nB_{\\rm mat}^{\\vee}\\frac{\\partial \
+s}{\\partial \\check{x}}(\\check{x})=\\left( B_{\\rm \
+mat}^{\\vee}\\frac{\\partial s}{\\partial \\check{x}}(\\check{x}) \\right)^t \
+\\label{twistedb'}\n\\end{equation}"}, 
+          "align" -> {
+           "\\begin{align}\n&\\mathcal{I}_T \\left( \
+\\frac{\\partial}{\\partial x}^t, \\frac{\\partial}{\\partial y}^t, dx^t, \
+dy^t \\right) \\notag \\\\\n&=\\left( \\frac{\\partial}{\\partial x}^t, \
+\\frac{\\partial}{\\partial y}^t, dx^t, dy^t \\right) \\notag \\\\\n\
+&\\hspace{3.5mm} \\left( \\begin{array}{cccc} -XY^{-1} & -Y-XY^{-1}X & O & O \
+\\\\ Y^{-1} & Y^{-1}X & O & O \\\\ O & O & (Y^{-1})^tX^t & -(Y^{-1})^t \\\\ O \
+& O & Y^t+X^t(Y^{-1})^tX^t & -X^t(Y^{-1})^t \\end{array} \\right), \
+\\label{comp}\n\\end{align}", 
+            "\\begin{align}\n&\\check{\\mathcal{I}}_T \\left( \
+\\frac{\\partial}{\\partial \\check{x}}^t, \\frac{\\partial}{\\partial \
+\\check{y}}^t, d\\check{x}^t, d\\check{y}^t \\right) \\notag \\\\\n&=\\left( \
+\\frac{\\partial}{\\partial \\check{x}}^t, \\frac{\\partial}{\\partial \
+\\check{y}}^t, d\\check{x}^t, d\\check{y}^t \\right) \\notag \\\\\n\
+&\\hspace{3.5mm} \\left( \\begin{array}{cccc} -XY^{-1} & O & O & -Y-XY^{-1}X \
+\\\\ O & -X^t(Y^{-1})^t & Y^t+X^t(Y^{-1})^tX^t & O \\\\ O & -(Y^{-1})^t & \
+(Y^{-1})^tX^t & O \\\\ Y^{-1} & O & O & Y^{-1}X \\end{array} \\right), \
+\\label{symp}\n\\end{align}", 
+            "\\begin{align}\n&\\left( d_{12}^r \\right)^2 \\left( \
+\\phi_{(l;m)}^{12} \\right) \\notag \\\\ \n&=d_{12}^r \\left( \
+\\bar{\\partial}\\phi_{(l;m)}^{12}+\\left( \\omega_{(s^2,a^2,q^2)}^{\\tau} \
+\\right)^{(0,1)}\\wedge \\phi_{(l;m)}^{12}-(-1)^r \\phi_{(l;m)}^{12}\\wedge \
+\\left( \\omega_{(s^1,a^1,q^1)}^{\\tau} \\right)^{(0,1)} \\right) \\notag \
+\\\\\n&=\\left( \\Omega_{(s^2,a^2,q^2)}^{\\tau} \\right)^{(0,2)}\\wedge \
+\\phi_{(l;m)}^{12}-\\phi_{(l;m)}^{12}\\wedge \\left( \
+\\Omega_{(s^1,a^1,q^1)}^{\\tau} \\right)^{(0,2)}, \\label{dg1}\n\\end{align}",
+             "\\begin{align}\n&\\mathcal{L}_{(s,a,q)}^{\\nabla}(\\tau)\\cong \
+\\Bigl. \\mathcal{E}_{\\tau}^{\\nabla} \\Bigr|_{L_{(s,a)}}\\otimes \
+\\mathcal{L}_{(s,a,q)}^{\\nabla}, \\label{isomL} \\\\\n\
+&\\mathcal{F}_{(s,a,q)}^{\\nabla}(\\tau)\\cong \\Bigl. \\mathcal{O}_{\\tau}^{\
+\\nabla} \\Bigr|_{L_{(s,a)}}\\otimes \\mathcal{L}_{(s,a,q)}^{\\nabla}, \
+\\label{isomF}\n\\end{align}"}, 
+          "equation*" -> {
+           "\\begin{equation*}\nD^b(Coh(M))\\cong Tr(Fuk(\\check{M}))\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nx:=\\left( \\begin{array}{ccc} x_1 \\\\ \
+\\vdots \\\\ x_n \\end{array} \\right), \\ y:=\\left( \\begin{array}{ccc} y_1 \
+\\\\ \\vdots \\\\ y_n \\end{array} \\right)\\in \\mathbb{R}^n.\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\left( \\begin{array}{cc} I_T & O \\\\ O & \
+-I_T^t \\end{array} \\right), \\ \\ \\ I_T:=\\left( \\begin{array}{cc} \
+-XY^{-1} & -Y-XY^{-1}X \\\\ Y^{-1} & Y^{-1}X \\end{array} \\right),\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nB=\\left( \\begin{array}{cc} B_1 & B_2 \\\\ \
+-B_2^t & B_3 \\end{array} \\right).\n\\end{equation*}", 
+            "\\begin{equation*}\n\\left( \\begin{array}{cc} I_{2n} & O \\\\ \
+-B & I_{2n} \\end{array} \\right) \\left( \\begin{array}{cc} I_T & O \\\\ O & \
+-I_T^t \\end{array} \\right) \\left( \\begin{array}{cc} I_{2n} & O \\\\ B & \
+I_{2n} \\end{array} \\right),\n\\end{equation*}", 
+            "\\begin{equation*}\n\\tau =\\tau_{\\mathbb{Z}}+\\tau_{\\rm \
+frac}.\n\\end{equation*}", 
+            "\\begin{equation*}\n(\\delta \
+\\theta)_{ijkl}=\\theta_{jkl}\\otimes \\theta_{ikl}^{-1}\\otimes \
+\\theta_{ijl}\\otimes \\theta_{ijk}^{-1}=1 \n\\end{equation*}", 
+            "\\begin{equation*}\n\\nabla_{ijk}\\theta_{ijk}=0\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\nabla_{ijk}:=\\nabla_{ij}+\\nabla_{jk}+\\nabla_{ki}.\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\Omega_{ij}+\\Omega_{jk}+\\Omega_{ki}=(\\delta \\Omega)_{ijk}=0,\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n(\\delta \\beta)_{ij}=\\Omega_{ij}\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nX^n:=\\mathbb{C}^n/\\mathbb{Z}^n\\oplus \
+T\\mathbb{Z}^n.\n\\end{equation*}", 
+            "\\begin{equation*}\nx:=\\left( \\begin{array}{ccc} x_1 \\\\ \
+\\vdots \\\\ x_n \\end{array} \\right), \\ y:=\\left( \\begin{array}{ccc} y_1 \
+\\\\ \\vdots \\\\ y_n \\end{array} \\right), \n\\end{equation*}", 
+            "\\begin{equation*}\nO_{m_1\\cdots (m_k=m)\\cdots \
+m_n}^{l_1\\cdots (l_j=l)\\cdots l_n}\n\\end{equation*}", 
+            "\\begin{equation*}\n\\left( \\begin{array}{cccccc} x_1 \\\\ \
+\\vdots \\\\ x_n \\\\ y_1 \\\\ \\vdots \\\\ y_n \\end{array} \\right)\\in \
+\\mathbb{R}^{2n}.\n\\end{equation*}", 
+            "\\begin{equation*}\nz:=\\left( \\begin{array}{ccc} z_1 \\\\ \
+\\vdots \\\\ z_n \\end{array} \\right)\n\\end{equation*}", 
+            "\\begin{equation*}\n\\mathcal{I}_T : \\Gamma(TX^n\\oplus T^*X^n)\
+\\rightarrow \\Gamma(TX^n\\oplus T^*X^n)\n\\end{equation*}", 
+            "\\begin{equation*}\nX:=\\mathrm{Re}T, \\ Y:=\\mathrm{Im}T,\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\frac{\\partial}{\\partial x}:=\\left( \
+\\begin{array}{ccc} \\frac{\\partial}{\\partial x_1} \\\\ \\vdots \\\\ \
+\\frac{\\partial}{\\partial x_n} \\end{array} \\right), \\ \\frac{\\partial}{\
+\\partial y}:=\\left( \\begin{array}{ccc} \\frac{\\partial}{\\partial y_1} \\\
+\\ \\vdots \\\\ \\frac{\\partial}{\\partial y_n} \\end{array} \\right), \\\n\
+dx:=\\left( \\begin{array}{ccc} dx_1 \\\\ \\vdots \\\\ dx_n \\end{array} \
+\\right), \\ dy:=\\left( \\begin{array}{ccc} dy_1 \\\\ \\vdots \\\\ dy_n \
+\\end{array} \\right).\n\\end{equation*}", 
+            "\\begin{equation*}\n\\check{x}:=\\left( \\begin{array}{ccc} x^1 \
+\\\\ \\vdots \\\\ x^n \\end{array} \\right), \\ \\check{y}:=\\left( \
+\\begin{array}{ccc} y^1 \\\\ \\vdots \\\\ y^n \\end{array} \\right) \n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\frac{\\partial}{\\partial \
+\\check{x}}:=\\left( \\begin{array}{ccc} \\frac{\\partial}{\\partial x^1} \
+\\\\ \\vdots \\\\ \\frac{\\partial}{\\partial x^n} \\end{array} \\right), \\ \
+\\frac{\\partial}{\\partial \\check{y}}:=\\left( \\begin{array}{ccc} \
+\\frac{\\partial}{\\partial y^1} \\\\ \\vdots \\\\ \
+\\frac{\\partial}{\\partial y^n} \\end{array} \\right), \\ \
+d\\check{x}:=\\left( \\begin{array}{ccc} dx^1 \\\\ \\vdots \\\\ dx^n \
+\\end{array} \\right), \\ d\\check{y}:=\\left( \\begin{array}{ccc} dy^1 \\\\ \
+\\vdots \\\\ dy^n \\end{array} \\right).\n\\end{equation*}", 
+            "\\begin{equation*}\n\\tilde{\\omega}^{\\vee}:=2\\pi \\mathbf{i}d\
+\\check{x}^t (T^{-1})^t d\\check{y}.\n\\end{equation*}", 
+            "\\begin{equation*}\n\\tilde{\\omega}^{\\vee}=2\\pi d\\check{x}^t \
+\\mathrm{Im}(-(T^{-1})^t) d\\check{y}-\\mathbf{i} \\Bigl\\{ 2\\pi \
+d\\check{x}^t \\mathrm{Re}(-(T^{-1})^t) d\\check{y} \\Bigr\\},\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\omega^{\\vee}:=2\\pi d\\check{x}^t \
+\\mathrm{Im}(-(T^{-1})^t) d\\check{y} \n\\end{equation*}", 
+            "\\begin{equation*}\n\\omega_{\\rm \
+mat}^{\\vee}=\\mathrm{Im}(-(T^{-1})^t)\n\\end{equation*}", 
+            "\\begin{equation*}\nB_{\\rm \
+mat}^{\\vee}=\\mathrm{Re}(-(T^{-1})^t),\n\\end{equation*}", 
+            "\\begin{equation*}\n\\omega^{\\vee}=2\\pi d\\check{x}^t \
+\\omega_{\\rm mat}^{\\vee} d\\check{y}, \\ B^{\\vee}=2\\pi d\\check{x}^t \
+B_{\\rm mat}^{\\vee} d\\check{y}.\n\\end{equation*}", 
+            "\\begin{equation*}\n\\check{X}^n:=\\Bigl( \
+\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}, \\ \\tilde{\\omega}^{\\vee}=2\\pi \
+\\mathbf{i}d\\check{x}^t (T^{-1})^t d\\check{y} \\Bigr).\n\\end{equation*}", 
+            "\\begin{equation*}\nl:=(l_1\\cdots l_n), \\ m:=(m_1\\cdots m_n),\
+\n\\end{equation*}", 
+            "\\begin{equation*}\nO_m^l:=O_{m_1\\cdots m_n}^{l_1\\cdots l_n}.\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nX^n=\\bigcup_{(l;m)\\in I}O_m^l,\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nI:=\\Bigl\\{ (l;m)=(l_1\\cdots l_n ; \
+m_1\\cdots m_n) \\ | \\ l_1,\\cdots, l_n, m_1,\\cdots, m_n=1,2,3 \\Bigr\\}.\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nO_{mm'}^{ll'}:=O_m^l \\cap O_{m'}^{l'}, \\ \
+O_{mm'm''}^{ll'l''}:=O_m^l \\cap O_{m'}^{l'} \\cap O_{m''}^{l''}\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nL_{mm'm''}^{ll'l''}=\\left. L_{mm'}^{ll'} \
+\\right|_{O_{mm'm''}^{ll'l''}}\\otimes \\left. L_{m'm''}^{l'l''} \
+\\right|_{O_{mm'm''}^{ll'l''}}\\otimes \\left.L_{m''m}^{l''l} \
+\\right|_{O_{mm'm''}^{ll'l''}}\n\\end{equation*}", 
+            "\\begin{equation*}\n\\left( \\begin{array}{cc} -\\tau & O \\\\ O \
+& O \\end{array} \\right)\n\\end{equation*}", 
+            "\\begin{equation*}\n\\left\\{ \\frac{\\partial}{\\partial \
+x_1},\\cdots, \\frac{\\partial}{\\partial x_n}, \\frac{\\partial}{\\partial \
+y_1},\\cdots, \\frac{\\partial}{\\partial y_n} \\right\\}\n\\end{equation*}", 
+            "\\begin{equation*}\n\\Bigl\\{ dx_1,\\cdots, dx_n, dy_1,\\cdots, \
+dy_n \\Bigr\\}\n\\end{equation*}", 
+            "\\begin{equation*}\n^{\\tau}\\!\\omega_{mm'}^{ll'}:=\n\
+\\begin{cases}\n\\pi \\tau_j^t dx & (l_j=1, l_j'=3, l_h=l_h' (h\\not=j), \
+m=m') \\\\ \n\\pi \\tau_j^t dx & (l_j=1, l_j'=3, l_h=l_h' (h\\not=j), m_k=1, \
+m_k'=3, m_i=m_i' (i\\not=k)) \\\\ \n\\pi \\tau_j^t dx & (l_j=1, l_j'=3, \
+l_h=l_h' (h\\not=j), m_k=3, m_k'=1, m_i=m_i' (i\\not=k)) \\\\ \n0 & \
+(\\mathrm{otherwise}),\n\\end{cases}\n\\end{equation*}", 
+            "\\begin{equation*}\n\\tau_j :=\\left( \\begin{array}{ccc} \
+\\tau_{j1} \\\\ \\vdots \\\\ \\tau_{jn} \\end{array} \\right)\\in \
+\\mathbb{R}^n,\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+^{\\tau}\\!\\nabla_{mm'}^{ll'}=d-\\mathbf{i}^{\\tau}\\!\\omega_{mm'}^{ll'}\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\nabla_{\\tau}:=\\Bigl\\{ \
+^{\\tau}\\!\\nabla_{mm'}^{ll'} \\Bigr\\}_{(l;m),(l';m')\\in I}\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\mathcal{G}_{\\tau }^{\\nabla}:=\\Bigl( \
+\\mathcal{G}(I,\\mathcal{O},\\xi), \\ \\nabla_{\\tau}, \\ B_{\\tau} \\Bigr).\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\
+X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n:=\\Bigl( X^n, \\ \
+\\mathcal{I}_T(B_{\\tau}) \\Bigr).\n\\end{equation*}", 
+            "\\begin{equation*}\n\\tilde{\\omega}_{\\tau }^{\\vee}:=2\\pi \
+\\mathbf{i}d\\check{x}^t (T^{-1})^t d\\check{y}-\\pi \\mathbf{i}d\\check{x}^t \
+\\tau d\\check{x}.\n\\end{equation*}", 
+            "\\begin{equation*}\nB_{\\tau }^{\\vee}:=B^{\\vee}+\\pi \
+d\\check{x}^t \\tau d\\check{x} \n\\end{equation*}", 
+            "\\begin{equation*}\n\\check{X}_{\\mathcal{G}_{\\tau \
+}^{\\nabla}}^n:=\\Bigl( \\mathbb{R}^{2n}/\\mathbb{Z}^{2n}, \\ \
+\\tilde{\\omega}_{\\tau }^{\\vee}=2\\pi \\mathbf{i}d\\check{x}^t (T^{-1})^t d\
+\\check{y}-\\pi \\mathbf{i}d\\check{x}^t \\tau d\\check{x} \\Bigr).\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\left\\{ \\left( \\begin{array}{cc} \
+\\check{x} \\\\ s(\\check{x}) \\end{array} \\right)\\in \\check{X}^n \\approx \
+(\\mathbb{R}^n/\\mathbb{Z}^n)\\times (\\mathbb{R}^n/\\mathbb{Z}^n) \
+\\right\\},\n\\end{equation*}", 
+            "\\begin{equation*}\ns(\\check{x}):=\\left( \\begin{array}{ccc} \
+s^1(\\check{x}) \\\\ \\vdots \\\\ s^n(\\check{x}) \\end{array} \\right)\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\begin{array}{ccc} s^1\\left( \
+\\begin{array}{cccc} x^1+1 \\\\ x^2 \\\\ \\vdots \\\\ x^n \\end{array} \
+\\right)=s^1\\left( \\begin{array}{cccc} x^1 \\\\ x^2 \\\\ \\vdots \\\\ x^n \
+\\end{array} \\right)+a_{11}, & \\cdots & s^1\\left( \\begin{array}{cccc} x^1 \
+\\\\ \\vdots \\\\ x^{n-1} \\\\ x^n+1 \\end{array} \\right)=s^1\\left( \
+\\begin{array}{cccc} x^1 \\\\ \\vdots \\\\ x^{n-1} \\\\ x^n \\end{array} \
+\\right)+a_{1n}, \\\\\n\\vdots & & \\vdots \\\\\ns^n\\left( \
+\\begin{array}{cccc} x^1+1 \\\\ x^2 \\\\ \\vdots \\\\ x^n \\end{array} \
+\\right)=s^n\\left( \\begin{array}{cccc} x^1 \\\\ x^2 \\\\ \\vdots \\\\ x^n \
+\\end{array} \\right)+a_{n1}, & \\cdots & s^n\\left( \\begin{array}{cccc} x^1 \
+\\\\ \\vdots \\\\ x^{n-1} \\\\ x^n+1 \\end{array} \\right)=s^n\\left( \
+\\begin{array}{cccc} x^1 \\\\ \\vdots \\\\ x^{n-1} \\\\ x^n \\end{array} \
+\\right)+a_{nn} \\end{array}\n\\end{equation*}", 
+            "\\begin{equation*}\na:=\\left( \\begin{array}{ccc} a_{11} & \
+\\cdots & a_{1n} \\\\ \\vdots & \\ddots & \\vdots \\\\ a_{n1} & \\cdots & \
+a_{nn} \\end{array} \\right)\\in M(n;\\mathbb{Z}).\n\\end{equation*}", 
+            "\\begin{equation*}\n\\psi ^{l_1 \\cdots l_n}_{m_1 \\cdots m_n} : \
+O^{l_1 \\cdots l_n}_{m_1 \\cdots m_n}\\to O^{l_1 \\cdots l_n}_{m_1 \\cdots \
+m_n} \\times \\mathbb{C} \\hspace{5mm} (l_j, m_k =1,2,3)\n\\end{equation*}", 
+            "\\begin{equation*}\nO^{l_1 \\cdots (l_j=3) \\cdots l_n}_{m_1 \
+\\cdots m_n}\\cap O^{l_1 \\cdots (l_j=1) \\cdots l_n}_{m_1 \\cdots m_n}, \\ \
+O^{l_1 \\cdots (l_j=3) \\cdots l_n}_{m_1 \\cdots (m_k=3) \\cdots m_n}\\cap \
+O^{l_1 \\cdots (l_j=1) \\cdots l_n}_{m_1 \\cdots (m_k=1) \\cdots m_n}, \\ \
+O^{l_1 \\cdots (l_j=3) \\cdots l_n}_{m_1 \\cdots (m_k=1) \\cdots m_n}\\cap \
+O^{l_1 \\cdots (l_j=1) \\cdots l_n}_{m_1 \\cdots (m_k=3) \\cdots m_n},\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nO^{l_1 \\cdots (l_j =3) \\cdots l_n}_{m_1 \
+\\cdots m_n}\\cap O^{l_1 \\cdots (l_j =1) \\cdots l_n}_{m_1 \\cdots m_n}, \\ \
+O^{l_1 \\cdots (l_j=3) \\cdots l_n}_{m_1 \\cdots (m_k=3) \\cdots m_n}\\cap \
+O^{l_1 \\cdots (l_j=1) \\cdots l_n}_{m_1 \\cdots (m_k=1) \\cdots m_n}\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nO^{l_1 \\cdots (l_j=3) \\cdots l_n}_{m_1 \
+\\cdots (m_k=1) \\cdots m_n}\\cap O^{l_1 \\cdots (l_j=1) \\cdots l_n}_{m_1 \
+\\cdots (m_k=3) \\cdots m_n}\n\\end{equation*}", 
+            "\\begin{equation*}\na_j:=\\left( \\begin{array}{ccc} a_{1j} \\\\ \
+\\vdots \\\\ a_{nj} \\end{array} \\right)\\in \\mathbb{Z}^n. \n\
+\\end{equation*}", 
+            "\\begin{equation*}\ns(x):=\\left( \\begin{array}{ccc} s^1(x) \
+\\\\ \\vdots \\\\ s^n(x) \\end{array} \\right)\n\\end{equation*}", 
+            "\\begin{equation*}\nq:=\\left( \\begin{array}{ccc} q_1 \\\\ \
+\\vdots \\\\ q_n \\end{array} \\right)\\in \\mathbb{R}^n,\n\\end{equation*}", 
+            "\\begin{equation*}\na:=(a_1,\\cdots, a_n)\\in M(n;\\mathbb{Z}).\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\frac{\\partial s}{\\partial x}(x):=\\left( \
+\\begin{array}{ccc} \\frac{\\partial s^1}{\\partial x_1}(x) & \\cdots & \
+\\frac{\\partial s^1}{\\partial x_n}(x) \\\\ \\vdots & \\ddots & \\vdots \\\\ \
+\\frac{\\partial s^n}{\\partial x_1}(x) & \\cdots & \\frac{\\partial \
+s^n}{\\partial x_n}(x) \\end{array} \\right).\n\\end{equation*}", 
+            "\\begin{equation*}\n\\frac{\\partial s}{\\partial x}(x)T=\\left( \
+\\frac{\\partial s}{\\partial x}(x)T \\right)^t\n\\end{equation*}", 
+            "\\begin{equation*}\nTr(DG_{X^n})\\cong D^b(Coh(X^n)).\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\mathrm{dim}_{\\mathbb{R}}L=\\frac{1}{2}\\mathrm{dim}_{\\mathbb{R}}M, \\ \
+\\Bigl. 2\\pi \\omega \\Bigr|_L=0,\n\\end{equation*}", 
+            "\\begin{equation*}\n\\Omega_{\\nabla_{\\mathcal{L}}}=\\Bigl. \
+-2\\pi \\mathbf{i}B \\Bigr|_L,\n\\end{equation*}", 
+            "\\begin{equation*}\nL_{(s,a)}:=\\left\\{ \\left( \
+\\begin{array}{cc} \\check{x} \\\\ s(\\check{x}) \\end{array} \\right)\\in \
+\\check{X}^n\\approx (\\mathbb{R}^n/\\mathbb{Z}^n)\\times \
+(\\mathbb{R}^n/\\mathbb{Z}^n) \\right\\}\n\\end{equation*}", 
+            "\\begin{equation*}\ns(\\check{x}):=\\left( \\begin{array}{ccc} \
+s^1(\\check{x}) \\\\ \\vdots \\\\ s^n(\\check{x}) \\end{array} \\right)\n\
+\\end{equation*}", 
+            "\\begin{equation*}\na:=(a_1,\\cdots, a_n)\\in M(n;\\mathbb{Z}),\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\frac{\\partial s}{\\partial \
+\\check{x}}(\\check{x}):=\\left( \\begin{array}{ccc} \\frac{\\partial \
+s^1}{\\partial x^1}(\\check{x}) & \\cdots & \\frac{\\partial s^1}{\\partial \
+x^n}(\\check{x}) \\\\ \\vdots & \\ddots & \\vdots \\\\ \\frac{\\partial s^n}{\
+\\partial x^1}(\\check{x}) & \\cdots & \\frac{\\partial s^n}{\\partial \
+x^n}(\\check{x}) \\end{array} \\right).\n\\end{equation*}", 
+            "\\begin{equation*}\n\\nabla_{\\mathcal{L}_{(s,a,q)}}:=d-2\\pi \
+\\mathbf{i} q^t d\\check{x} \n\\end{equation*}", 
+            "\\begin{equation*}\nq:=\\left( \\begin{array}{ccc} q_1 \\\\ \
+\\vdots \\\\ q_n \\end{array} \\right)\\in \\mathbb{R}^n.\n\\end{equation*}", 
+            "\\begin{equation*}\n\\frac{\\partial s}{\\partial \
+\\check{x}}(\\check{x})T=\\left( \\frac{\\partial s}{\\partial \
+\\check{x}}(\\check{x})T \\right)^t\n\\end{equation*}", 
+            "\\begin{equation*}\nE_{(s,a,q)}^{\\nabla}\\in DG_{X^n}\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\mathscr{L}_{(s,a,q)}^{\\nabla}\\in \
+Fuk_{\\rm sub}(\\check{X})\n\\end{equation*}", 
+            "\\begin{equation*}\n\\nabla_j-\\varphi_{ij}^{-1}\\nabla_i \
+\\varphi_{ij}=0\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\tilde{\\Omega}_i^{\\mathcal{G}}=d\\omega_i^{\\mathcal{G}}+\\omega_i^{\\\
+mathcal{G}}\\wedge \\omega_i^{\\mathcal{G}}=d\\omega_i^{\\mathcal{G}}.\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\tilde{\\Omega}_j^{\\mathcal{G}}=\\left( \
+\\varphi_{ij}^{\\mathcal{G}} \\right)^{-1} \\tilde{\\Omega}_i^{\\mathcal{G}} \
+\\left( \\varphi_{ij}^{\\mathcal{G}} \\right)+d\\omega_{ij}\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\Omega_i^{\\mathcal{G}}:=\\tilde{\\Omega}_i^{\\mathcal{G}}-B_i\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nE_{(s,a,q)}^{\\nabla}(\\tau):=\\Bigl( \
+E_{(s,a,q)}^{\\tau}, \\ \\nabla_{(s,a,q)}^{\\tau} \\Bigr). \n\
+\\end{equation*}", "\\begin{equation*}\n\\pi dx^t \\tau dx\n\\end{equation*}",
+             "\\begin{equation*}\n\\left( \\tilde{\\Omega}_{(s,a,q)}^{\\tau} \
+\\right)^{(0,2)}=-\\pi \\mathbf{i} d\\bar{z}^t ((T-\\bar{T})^{-1})^t T^t \
+\\tau T(T-\\bar{T})^{-1} d\\bar{z}.\n\\end{equation*}", 
+            "\\begin{equation*}\n\\Omega_{(s,a,q)}^{\\tau}=-2\\pi \
+\\mathbf{i}dx^t \\left( \\frac{\\partial s}{\\partial x}(x) \\right)^t dy,\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n-\\pi \\mathbf{i}dx^t \\tau dx\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\left( \\Omega_{(s,a,q)}^{\\tau} \
+\\right)^{(0,2)}=2\\pi \\mathbf{i} d\\bar{z}^t ((T-\\bar{T})^{-1})^t \\left( \
+\\frac{\\partial s}{\\partial x}(x)T \\right)^t (T-\\bar{T})^{-1} d\\bar{z}.\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\frac{\\partial s}{\\partial x}(x)T=\\left( \
+\\frac{\\partial s}{\\partial x}(x)T \\right)^t,\n\\end{equation*}", 
+            "\\begin{equation*}\n\\left( \\tilde{\\Omega}_{(s,a,q)}^{\\tau} \
+\\right)^{(0,2)}=-\\pi \\mathbf{i} d\\bar{z}^t ((T-\\bar{T})^{-1})^t T^t \
+\\tau T(T-\\bar{T})^{-1} d\\bar{z}.\n\\end{equation*}", 
+            "\\begin{equation*}\nd_{12}^r : \
+\\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}^r\\left( \
+E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau) \
+\\right) \\to \\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}^{r+1}\
+\\left( E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), \
+E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau) \\right)\n\\end{equation*}", 
+            "\\begin{equation*}\nd_{12}^r\\left( \\left\\{ \\phi_{(l;m)}^{12} \
+\\right\\}_{(l;m)\\in I} \\right)=\\left\\{ \\left( \\nabla_{(s^2,a^2,q^2)}^{\
+\\tau} \\right)^{(0,1)}\\phi_{(l;m)}^{12}-(-1)^r \\phi_{(l;m)}^{12}\\left( \
+\\nabla_{(s^1,a^1,q^1)}^{\\tau} \\right)^{(0,1)} \\right\\}_{(l;m)\\in I}\n\
+\\end{equation*}", 
+            "\\begin{equation*}\nm\\left( \\left\\{ \\phi_{(l;m)}^{23} \
+\\right\\}_{(l;m)\\in I}, \\left\\{ \\phi_{(l;m)}^{12} \\right\\}_{(l;m)\\in \
+I} \\right)=\\left\\{ \\phi_{(l;m)}^{23} \\wedge \\phi_{(l;m)}^{12} \
+\\right\\}_{(l;m)\\in I}.\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\bar{\\partial}\\phi_{(l;m)}^{12}+\\omega_{(s^2,a^2,q^2)}^{(0,1)}\\wedge \
+\\phi_{(l;m)}^{12}-(-1)^r \\phi_{(l;m)}^{12}\\wedge \
+\\omega_{(s^1,a^1,q^1)}^{(0,1)}\n\\end{equation*}", 
+            "\\begin{equation*}\n\\left( d_{12}^r \\right)^2 \\left( \
+\\left\\{ \\phi_{(l;m)}^{12} \\right\\}_{(l;m)\\in I} \\right)=0.\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\lfloor \\tau_{ij} \\rfloor :=\\mathrm{max}\
+\\Bigl\\{ m\\in \\mathbb{Z} \\ | \\ m\\leq \\tau_{ij} \\Bigr\\},\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\tau=\\tau_{\\mathbb{Z}}+\\tau_{\\rm frac}.\
+\n\\end{equation*}", 
+            "\\begin{equation*}\nB_{\\tau}^{\\vee}=B^{\\vee}+\\pi \
+d\\check{x}^t \\tau d\\check{x}=B^{\\vee}+\\pi d\\check{x}^t \
+\\tau_{\\mathbb{Z}} d\\check{x} +\\pi d\\check{x}^t \\tau_{\\rm frac} \
+d\\check{x}.\n\\end{equation*}", 
+            "\\begin{equation*}\n\\Bigl.B^{\\vee} \\Bigr|_{L_{(s,a)}}=2\\pi d\
+\\check{x}^t B_{\\rm mat}^{\\vee} \\frac{\\partial s}{\\partial \
+\\check{x}}(\\check{x}) d\\check{x},\n\\end{equation*}", 
+            "\\begin{equation*}\nB_{\\rm mat}^{\\vee} \\frac{\\partial \
+s}{\\partial \\check{x}}(\\check{x})=\\left( B_{\\rm mat}^{\\vee} \
+\\frac{\\partial s}{\\partial \\check{x}}(\\check{x}) \\right)^t,\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\left[ d\\check{x}^t B_{\\rm mat}^{\\vee} d\
+\\check{y}+\\frac{1}{2}d\\check{x}^t \\tau_{\\mathbb{Z}} d\\check{x} \
+\\right]=\\left[ \\frac{1}{2}d\\check{x}^t \\tau_{\\mathbb{Z}} d\\check{x} \
+\\right]\\in H^2(L_{(s,a)};\\mathbb{Z}).\n\\end{equation*}", 
+            "\\begin{equation*}\n\\left[ d\\check{x}^t B_{\\rm mat}^{\\vee} d\
+\\check{y}+\\frac{1}{2}d\\check{x}^t \\tau d\\check{x} \\right]\\not \\in \
+H^2(L_{(s,a)};\\mathbb{Z})\n\\end{equation*}", 
+            "\\begin{equation*}\n\\check{X}^n(\\tau_{\\mathbb{Z}}):=\\Bigl( \
+\\mathbb{R}^{2n}/\\mathbb{Z}^{2n}, \\ \
+\\omega^{\\vee}-\\mathbf{i}(B^{\\vee}+\\pi d\\check{x}^t \\tau_{\\mathbb{Z}} \
+d\\check{x}) \\Bigr)\n\\end{equation*}", 
+            "\\begin{equation*}\n^{\\tau_{\\rm \
+frac}}\\!\\check{\\omega}_{mm'}^{ll'}=\n\\begin{cases}\n\\pi (\\tau_{\\rm \
+frac})_j^t d\\check{x} & (l_j=1, l_j'=3, l_h=l_h' (h\\not=j), m=m') \\\\ \n\
+\\pi (\\tau_{\\rm frac})_j^t d\\check{x} & (l_j=1, l_j'=3, l_h=l_h' \
+(h\\not=j), m_k=1, m_k'=3, m_i=m_i' (i\\not=k)) \\\\ \n\\pi (\\tau_{\\rm \
+frac})_j^t d\\check{x} & (l_j=1, l_j'=3, l_h=l_h' (h\\not=j), m_k=3, m_k'=1, \
+m_i=m_i' (i\\not=k)) \\\\ \n0 & (\\mathrm{otherwise}),\n\\end{cases}\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n(\\tau_{\\rm frac})_j:=\\left( \
+\\begin{array}{ccc} (\\tau_{\\rm frac})_{j1} \\\\ \\vdots \\\\ (\\tau_{\\rm \
+frac})_{jn} \\end{array} \\right)\\in \\mathbb{R}^n,\n\\end{equation*}", 
+            "\\begin{equation*}\n\\Bigl\\{ -\\pi \\mathbf{i}d\\check{x}^t \
+\\tau_{\\rm frac} d\\check{x} \\Bigr\\}_{(l;m)\\in I}\n\\end{equation*}", 
+            "\\begin{equation*}\n\\check{\\mathcal{G}}_{\\tau_{\\rm \
+frac}}^{\\nabla}:=\\Bigl( \\check{\\mathcal{G}}(I,\\mathcal{O},\\xi), \\ \
+\\check{\\nabla}_{\\tau_{\\rm frac}}, \\ \\Bigl\\{ -\\pi \
+\\mathbf{i}d\\check{x}^t \\tau_{\\rm frac} d\\check{x} \\Bigr\\}_{(l;m)\\in \
+I} \\Bigr).\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n=\\check{X}^n(\\tau_{\\mathbb{Z}}\
+)_{\\check{\\mathcal{G}}_{\\tau_{\\rm frac}}^{\\nabla}}. \n\\end{equation*}", 
+            "\\begin{equation*}\n\\psi \\left( \\begin{array}{cccccccc} x^1 \
+\\\\ \\vdots \\\\ x^i+1 \\\\ \\vdots \\\\ x^n \\\\ s^1(\\check{x})+a_{1i} \
+\\\\ \\vdots \\\\ s^n(\\check{x})+a_{ni} \\end{array} \
+\\right)=\\mathrm{exp}\\left( \\pi \\mathbf{i} (\\tau_{\\mathbb{Z}})_i^t \
+\\check{x} \\right) \\cdot \\psi \\left( \\begin{array}{cccccccc} x^1 \\\\ \
+\\vdots \\\\ x^i \\\\ \\vdots \\\\ x^n \\\\ s^1(\\check{x}) \\\\ \\vdots \\\\ \
+s^n(\\check{x}) \\end{array} \\right)\n\\end{equation*}", 
+            "\\begin{equation*}\n(\\tau_{\\mathbb{Z}})_i:=\\left( \
+\\begin{array}{ccc} (\\tau_{\\mathbb{Z}})_{i1} \\\\ \\vdots \\\\ \
+(\\tau_{\\mathbb{Z}})_{in} \\end{array} \\right)\\in \\mathbb{Z}^n.\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}:=d-\
+\\pi \\mathbf{i} \\check{x}^t \\tau_{\\mathbb{Z}} d\\check{x}-2\\pi \
+\\mathbf{i} q^t d\\check{x}-\\pi \\mathbf{i}\\check{x}^t \\tau_{\\rm frac} \
+d\\check{x},\n\\end{equation*}", 
+            "\\begin{equation*}\nq:=\\left( \\begin{array}{ccc} q_1 \\\\ \
+\\vdots \\\\ q_n \\end{array} \\right)\\in \\mathbb{R}^n\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\Omega_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}}=-\\pi \\mathbf{i} \
+d\\check{x}^t \\tau_{\\mathbb{Z}} d\\check{x}.\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+ch_1(\\mathcal{L}_{(s,a,q)}^{\\tau})=\\frac{1}{2}d\\check{x}^t \
+\\tau_{\\mathbb{Z}} d\\check{x}.\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\mathcal{L}_{(s,a,q)}^{\\nabla}(\\tau):=\\Bigl( \
+\\mathcal{L}_{(s,a,q)}^{\\tau}, \\ \\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}} \
+\\Bigr),\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\mathscr{L}_{(s,a,q)}^{\\nabla}(\\tau):=\\Bigl( L_{(s,a)}, \\ \
+\\mathcal{L}_{(s,a,q)}^{\\nabla}(\\tau) \\Bigr).\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\tilde{\\Omega}_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}}=-\\pi \
+\\mathbf{i}d\\check{x}^t \\tau_{\\mathbb{Z}} d\\check{x}-\\pi \
+\\mathbf{i}d\\check{x}^t \\tau_{\\rm frac} d\\check{x}=-\\pi \\mathbf{i} \
+d\\check{x}^t \\tau d\\check{x}.\n\\end{equation*}", 
+            "\\begin{equation*}\nE_{(s,a,q)}^{\\nabla}(\\tau)\\in \
+DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}\n\\end{equation*}", 
+            "\\begin{equation*}\n\\mathscr{L}_{(s,a,q)}^{\\nabla}(\\tau)\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\check{X}_{\\mathcal{G}_{\\tau}^{\\nabla}}^n=\\check{X}_{\\check{\\mathcal{G}\
+}_{\\tau}^{\\nabla}}^n.\n\\end{equation*}", 
+            
+            "\\begin{equation*}\n\
+\\nabla_{\\mathcal{F}_{(s,a,q)}^{\\tau}}:=d-2\\pi \\mathbf{i}q^t d\\check{x}-\
+\\pi \\mathbf{i} \\check{x}^t \\tau d\\check{x}\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\mathcal{F}_{(s,a,q)}^{\\nabla}(\\tau):=\\Bigl( \
+\\mathcal{F}_{(s,a,q)}^{\\tau}, \\ \\nabla_{\\mathcal{F}_{(s,a,q)}^{\\tau}} \
+\\Bigr),\n\\end{equation*}", 
+            "\\begin{equation*}\n\
+\\mathscr{F}_{(s,a,q)}^{\\nabla}(\\tau):=\\Bigl( L_{(s,a)}, \\ \
+\\mathcal{F}_{(s,a,q)}^{\\nabla}(\\tau) \\Bigr).\n\\end{equation*}", 
+            "\\begin{equation*}\n\\psi \\left( \\begin{array}{cccccccc} x^1 \
+\\\\ \\vdots \\\\ x^j+1 \\\\ \\vdots \\\\ x^n \\\\ y^1 \\\\ \\vdots \\\\ y^n \
+\\end{array} \\right)=\\mathrm{exp}\\left( \\pi \\mathbf{i} \
+(\\tau_{\\mathbb{Z}})_j^t \\check{x} \\right) \\cdot \\psi \\left( \
+\\begin{array}{cccccccc} x^1 \\\\ \\vdots \\\\ x^j \\\\ \\vdots \\\\ x^n \\\\ \
+y^1 \\\\ \\vdots \\\\ y^n \\end{array} \\right), \\ \\ \\ \\psi \\left( \
+\\begin{array}{cccccccc} x^1 \\\\ \\vdots \\\\ x^n \\\\ y^1 \\\\ \\vdots \\\\ \
+y^k+1 \\\\ \\vdots \\\\ y^n \\end{array} \\right)=1 \\cdot \\psi \\left( \
+\\begin{array}{cccccccc} x^1 \\\\ \\vdots \\\\ x^n \\\\ y^1 \\\\ \\vdots \\\\ \
+y^k \\\\ \\vdots \\\\ y^n \\end{array} \\right),\n\\end{equation*}", 
+            "\\begin{equation*}\n-\\pi \\mathbf{i}\\check{x}^t \
+\\tau_{\\mathbb{Z}} d\\check{x}-\\pi \\mathbf{i}\\check{x}^t \\tau_{\\rm \
+frac} d\\check{x}\n\\end{equation*}", 
+            "\\begin{equation*}\n-\\pi \\mathbf{i}\\check{x}^t \\tau \
+d\\check{x}.\n\\end{equation*}", 
+            "\\begin{equation*}\n\\mathrm{Hom}_{Fuk_{\\rm sub}(\\check{X}^n)}\
+\\left( \\mathscr{L}_{(s^1,a^1,q^1)}^{\\nabla},\\mathscr{L}_{(s^2,a^2,q^2)}^{\
+\\nabla} \\right)=\\bigoplus_{p\\in L_{(s^1,a^1)}\\cap \
+L_{(s^2,a^2)}}\\mathrm{Hom}_{\\mathbb{C}}\\left( \\left. \
+\\mathcal{L}_{(s^1,a^1,q^1)}^{\\nabla} \\right|_p,\\left. \
+\\mathcal{L}_{(s^2,a^2,q^2)}^{\\nabla} \\right|_p \\right)\n\\end{equation*}",
+             "\\begin{equation*}\n\\mathrm{Hom}_{Fuk^{\\rm \
+tw}(\\check{X}^n(\\tau_{\\mathbb{Z}})_{\\check{\\mathcal{G}}_{\\tau_{\\rm \
+frac}}^{\\nabla}})}\\left( \
+\\mathscr{L}_{(s^1,a^1,q^1)}^{\\nabla}(\\tau),\\mathscr{L}_{(s^2,a^2,q^2)}^{\\\
+nabla}(\\tau) \\right)\\cong \\mathrm{Hom}_{Fuk^{\\rm \
+tw}(\\check{X}_{\\check{\\mathcal{G}}_{\\tau}^{\\nabla}}^n)}\\left( \
+\\mathscr{F}_{(s^1,a^1,q^1)}^{\\nabla}(\\tau),\\mathscr{F}_{(s^2,a^2,q^2)}^{\\\
+nabla}(\\tau) \\right).\n\\end{equation*}", 
+            "\\begin{equation*}\nFuk^{\\rm \
+tw}(\\check{X}^n(\\tau_{\\mathbb{Z}})_{\\check{\\mathcal{G}}_{\\tau_{\\rm \
+frac}}^{\\nabla}})\\cong Fuk^{\\rm \
+tw}(\\check{X}_{\\check{\\mathcal{G}}_{\\tau}^{\\nabla}}^n)\n\
+\\end{equation*}", 
+            "\\begin{equation*}\n\\mathscr{L}_{(s,a,q)}^{\\nabla}(\\tau) \
+\\longmapsto \\mathscr{F}_{(s,a,q)}^{\\nabla}(\\tau).\n\\end{equation*}", 
+            "\\begin{equation*}\nFuk_{\\rm \
+sub}(\\check{X}^n)\\stackrel{\\sim}{\\to} Fuk^{\\rm \
+tw}(\\check{X}^n(\\tau_{\\mathbb{Z}})_{\\check{\\mathcal{G}}_{\\tau_{\\rm \
+frac}}^{\\nabla}})\n\\end{equation*}", 
+            "\\begin{equation*}\n\\Bigl( L_{(s,a)}, \\ \
+\\mathcal{L}_{(s,a,q)}^{\\nabla} \\Bigr) \\longmapsto \\Bigl( L_{(s,a)}, \\ \
+\\Bigl. \\mathcal{E}_{\\tau}^{\\nabla} \\Bigr|_{L_{(s,a)}}\\otimes \
+\\mathcal{L}_{(s,a,q)}^{\\nabla} \\Bigr)\n\\end{equation*}"}, 
+          "align*" -> {
+           "\\begin{align*}\n&(\\delta^2 L)_{ijkl} \\\\\n&=(L_{jk}\\otimes \
+L_{kl}\\otimes L_{lj})\\otimes(L_{ik}\\otimes L_{kl}\\otimes \
+L_{li})^{-1}\\otimes (L_{ij}\\otimes L_{jl}\\otimes L_{li})\\otimes \
+(L_{ij}\\otimes L_{jk}\\otimes L_{ki})^{-1} \\\\ &=\\mathcal{O}_{ijkl}\n\
+\\end{align*}", 
+            "\\begin{align*}\nO_{m_1\\cdots m_n}^{l_1\\cdots l_n}:=\\biggl\\{ \
+\\left( \\begin{array}{ccc}x \\\\ y \\end{array} \\right)\\in X^n \\ \\Bigl. \
+\\Bigr| \\ &\\frac{l_j-1}{3}-\\epsilon <x_j <\\frac{l_j}{3}+\\epsilon, \\\\\n\
+&\\frac{m_k-1}{3}-\\epsilon <y_k <\\frac{m_k}{3}+\\epsilon, \\ j,k=1,\\cdots, \
+n \\biggr\\}\n\\end{align*}", 
+            "\\begin{align*}\n&\\left( \\begin{array}{cccc} I_n & O & O & O \
+\\\\ O & I_n & O & O \\\\ O & -\\mathrm{Re}(-(T^{-1})^t) & I_n & O \\\\ \
+(\\mathrm{Re}(-(T^{-1})^t))^t & O & O & I_n \\end{array} \\right) \\\\\n\
+&\\left( \\begin{array}{cccc} O & O & O & \
+-((\\mathrm{Im}(-(T^{-1})^t))^{-1})^t \\\\ O & O & \
+(\\mathrm{Im}(-(T^{-1})^t))^{-1} & O \\\\ O & -\\mathrm{Im}(-(T^{-1})^t) & O \
+& O \\\\ (\\mathrm{Im}(-(T^{-1})^t))^t & O & O & O \\end{array} \\right) \\\\\
+\n&\\left( \\begin{array}{cccc} I_n & O & O & O \\\\ O & I_n & O & O \\\\ O & \
+\\mathrm{Re}(-(T^{-1})^t) & I_n & O \\\\ -(\\mathrm{Re}(-(T^{-1})^t))^t & O & \
+O & I_n \\end{array} \\right).\n\\end{align*}", 
+            "\\begin{align*}\n\
+&\\mathrm{Re}(-(T^{-1})^t)=-((Y+XY^{-1}X)^{-1})^tX^t(Y^{-1})^t, \\\\ \n\
+&\\mathrm{Im}(-(T^{-1})^t)=((Y+XY^{-1}X)^{-1})^t.\n\\end{align*}", 
+            "\\begin{align*}\n&\\mathcal{I}_T\\left( \\{ ^{\\tau}\\!B_m^l \
+\\}_{(l;m)\\in I} \\right) \\left( \\frac{\\partial}{\\partial x}^t, \
+\\frac{\\partial}{\\partial y}^t, dx^t, dy^t \\right) \\\\\n&=\\left( \\frac{\
+\\partial}{\\partial x}^t, \\frac{\\partial}{\\partial y}^t, dx^t, dy^t \
+\\right) \\left( \\begin{array}{cccc} I_n & O & O & O \\\\ O & I_n & O & O \\\
+\\ -\\tau & O & I_n & O \\\\ O & O & O & I_n \\end{array} \\right) \
+\\mathcal{I}_T \\left( \\begin{array}{cccc} I_n & O & O & O \\\\ O & I_n & O \
+& O \\\\ \\tau & O & I_n & O \\\\ O & O & O & I_n \\end{array} \\right).\n\
+\\end{align*}", 
+            "\\begin{align*}\n&\\mathcal{O}:=\\Bigl\\{ \
+\\mathcal{O}_{mm'}^{ll'}\\to O_{mm'}^{ll'} \\Bigr\\}_{(l;m),(l';m')\\in I}, \
+\\\\ &\\xi:=\\Bigl\\{ \\xi_{mm'm''}^{ll'l''}=1\\in \
+\\Gamma(O_{mm'm''}^{ll'l''};\\mathcal{O}_{mm'm''}^{ll'l''}) \
+\\Bigr\\}_{(l;m),(l';m'),(l'';m'')\\in I}.\n\\end{align*}", 
+            "\\begin{align*}\n&\\check{\\mathcal{I}}_T(B_{\\tau}) \\left( \
+\\frac{\\partial}{\\partial \\check{x}}^t, \\frac{\\partial}{\\partial \
+\\check{y}}^t, d\\check{x}^t, d\\check{y}^t \\right) \\\\\n&=\\left( \
+\\frac{\\partial}{\\partial \\check{x}}^t, \\frac{\\partial}{\\partial \
+\\check{y}}^t, d\\check{x}^t, d\\check{y}^t \\right) \\left( \
+\\begin{array}{cccc} I_n & O & O & O \\\\ O & I_n & O & O \\\\ -\\tau & O & \
+I_n & O \\\\ O & O & O & I_n \\end{array} \\right) \\check{\\mathcal{I}}_T \
+\\left( \\begin{array}{cccc} I_n & O & O & O \\\\ O & I_n & O & O \\\\ \\tau \
+& O & I_n & O \\\\ O & O & O & I_n \\end{array} \\right),\n\\end{align*}", 
+            "\\begin{align*}\n\\tilde{\\omega}_{\\tau }^{\\vee}&=2\\pi \
+d\\check{x}^t \\omega_{\\rm mat}^{\\vee} d\\check{y}-\\mathbf{i} \\Bigl( \
+2\\pi d\\check{x}^t B_{\\rm mat}^{\\vee} d\\check{y}+\\pi d\\check{x}^t \\tau \
+d\\check{x} \\Bigr) \\\\\n&=\\omega^{\\vee}-\\mathbf{i}\\Bigl( B^{\\vee}+\\pi \
+d\\check{x}^t \\tau d\\check{x} \\Bigr),\n\\end{align*}", 
+            "\\begin{align*}\n&\\biggl.\\psi ^{l_1 \\cdots (l_j =3) \\cdots \
+l_n}_{m_1 \\cdots m_n} \\biggr|_{O^{l_1 \\cdots (l_j =3) \\cdots l_n}_{m_1 \
+\\cdots m_n}\\cap O^{l_1 \\cdots (l_j =1) \\cdots l_n}_{m_1 \\cdots m_n}} \
+\\\\\n&=\\mathrm{exp}\\left( 2\\pi \\mathbf{i}a_j^t y \\right) \\biggl.\\psi \
+^{l_1 \\cdots (l_j =1) \\cdots l_n}_{m_1 \\cdots m_n} \\biggr|_{O^{l_1 \
+\\cdots (l_j =3) \\cdots l_n}_{m_1 \\cdots m_n}\\cap O^{l_1 \\cdots (l_j =1) \
+\\cdots l_n}_{m_1 \\cdots m_n}}, \\\\\n&\\biggl.\\psi ^{l_1 \\cdots (l_j =3) \
+\\cdots l_n}_{m_1 \\cdots (m_k=3) \\cdots m_n} \\biggr|_{O^{l_1 \\cdots (l_j \
+=3) \\cdots l_n}_{m_1 \\cdots (m_k=3) \\cdots m_n}\\cap O^{l_1 \\cdots (l_j \
+=1) \\cdots l_n}_{m_1 \\cdots (m_k=1) \\cdots m_n}} \\\\\n\
+&=\\mathrm{exp}\\left( 2\\pi \\mathbf{i}a_j^t y \\right) \\biggl.\\psi ^{l_1 \
+\\cdots (l_j =1) \\cdots l_n}_{m_1 \\cdots (m_k=1) \\cdots m_n} \
+\\biggr|_{O^{l_1 \\cdots (l_j =3) \\cdots l_n}_{m_1 \\cdots (m_k=3) \\cdots \
+m_n}\\cap O^{l_1 \\cdots (l_j =1) \\cdots l_n}_{m_1 \\cdots (m_k=1) \\cdots \
+m_n}}\n\\end{align*}", 
+            "\\begin{align*}\n&\\biggl.\\psi ^{l_1 \\cdots (l_j =3) \\cdots \
+l_n}_{m_1 \\cdots (m_k=1) \\cdots m_n} \\biggr|_{O^{l_1 \\cdots (l_j =3) \
+\\cdots l_n}_{m_1 \\cdots (m_k=1) \\cdots m_n}\\cap O^{l_1 \\cdots (l_j =1) \
+\\cdots l_n}_{m_1 \\cdots (m_k=3) \\cdots m_n}} \\\\\n&=\\mathrm{exp}\\left( \
+2\\pi \\mathbf{i}a_j^t y \\right) \\biggl.\\psi ^{l_1 \\cdots (l_j =1) \
+\\cdots l_n}_{m_1 \\cdots (m_k=3) \\cdots m_n} \\biggr|_{O^{l_1 \\cdots (l_j \
+=3) \\cdots l_n}_{m_1 \\cdots (m_k=1) \\cdots m_n}\\cap O^{l_1 \\cdots (l_j \
+=1) \\cdots l_n}_{m_1 \\cdots (m_k=3) \\cdots m_n}},\n\\end{align*}", 
+            "\\begin{align*}\n\
+&\\nabla_{(s,a,q)}^{\\tau}=d+\\omega_{(s,a,q)}^{\\tau}, \\\\\n\
+&\\omega_{(s,a,q)}^{\\tau}:=\\omega_{(s,a,q)}-\\pi \\mathbf{i}x^t \\tau dx=-2\
+\\pi \\mathbf{i} \\Bigl( s(x)^t+q^tT \\Bigr)dy-\\pi \\mathbf{i}x^t\\tau dx. \n\
+\\end{align*}", 
+            "\\begin{align*}\n\
+&\\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}\\left( \
+E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau) \
+\\right)=\\bigoplus_{r\\in \\mathbb{N}\\cup \\{ 0 \
+\\}}\\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}^r\\left( \
+E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau) \
+\\right), \\\\\n\
+&\\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}^r\\left( \
+E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau) \
+\\right)=\\Gamma \\left( E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), \
+E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau) \\right)\\bigotimes_{C^{\\infty}\\left( \
+X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n \\right)} \\Omega^{(0,r)}\\left( \
+X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n \\right),\n\\end{align*}", 
+            "\\begin{align*}\nm : \\ \
+&\\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}^{r_2}\\left( \
+E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau), E_{(s^3,a^3,q^3)}^{\\nabla}(\\tau) \
+\\right)\\bigotimes \
+\\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}^{r_1}\\left( \
+E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau) \
+\\right) \\\\\n&\\to \
+\\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}^{r_1+r_2}\\left( \
+E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), E_{(s^3,a^3,q^3)}^{\\nabla}(\\tau) \
+\\right)\n\\end{align*}", 
+            "\\begin{align*}\nd_{12}^r\\left( \\phi_{(l;m)}^{12} \
+\\right)&=\\left( \\nabla_{(s^2,a^2,q^2)}^{\\tau} \
+\\right)^{(0,1)}\\phi_{(l;m)}^{12}-(-1)^r \\phi_{(l;m)}^{12}\\left( \
+\\nabla_{(s^1,a^1,q^1)}^{\\tau} \\right)^{(0,1)} \\\\\n\
+&=\\bar{\\partial}\\phi_{(l;m)}^{12}+\\left( \\omega_{(s^2,a^2,q^2)}^{\\tau} \
+\\right)^{(0,1)}\\wedge \\phi_{(l;m)}^{12}-(-1)^r \\phi_{(l;m)}^{12}\\wedge \
+\\left( \\omega_{(s^1,a^1,q^1)}^{\\tau} \\right)^{(0,1)},\n\\end{align*}", 
+            "\\begin{align*}\n&\\Bigl( -\\pi \\mathbf{i}x^t \\tau dx \
+\\Bigr)\\wedge \\phi_{(l;m)}^{12}-(-1)^r \\phi_{(l;m)}^{12}\\wedge \\Bigl( \
+-\\pi \\mathbf{i}x^t \\tau dx \\Bigr) \\\\\n&=\\Bigl( -\\pi \\mathbf{i}x^t \
+\\tau dx \\Bigr)\\wedge \\phi_{(l;m)}^{12}-(-1)^r (-1)^r \\Bigl( -\\pi \
+\\mathbf{i}x^t \\tau dx \\Bigr)\\wedge \\phi_{(l;m)}^{12} \\\\\n&=0,\n\
+\\end{align*}", 
+            "\\begin{align*}\n&\\left\\{ \\phi_{(l;m)}^{12} \\right\\}_{(l;m)\
+\\in I}\\in \
+\\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}^{r_1}\\left( \
+E_{(s^1,a^1,q^1)}^{\\nabla}(\\tau), E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau) \
+\\right), \\\\\n&\\left\\{ \\phi_{(l;m)}^{23} \\right\\}_{(l;m)\\in I}\\in \
+\\mathrm{Hom}_{DG_{X_{\\mathcal{G}_{\\tau}^{\\nabla}}^n}}^{r_2}\\left( \
+E_{(s^2,a^2,q^2)}^{\\nabla}(\\tau), E_{(s^3,a^3,q^3)}^{\\nabla}(\\tau) \
+\\right),\n\\end{align*}", 
+            "\\begin{align*}\n&d_{23}^{r_2}\\left( \\phi_{(l;m)}^{23} \
+\\right)\\wedge \\phi_{(l;m)}^{12}+(-1)^{r_2}\\phi_{(l;m)}^{23}\\wedge \
+d_{12}^{r_1}\\left( \\phi_{(l;m)}^{12} \\right) \\\\\n&=\\left( \
+\\bar{\\partial}\\phi_{(l;m)}^{23}\\wedge \\phi_{(l;m)}^{12}+\\left( \
+\\omega_{(s^3,a^3,q^3)}^{\\tau} \\right)^{(0,1)}\\wedge \
+\\phi_{(l;m)}^{23}\\wedge \
+\\phi_{(l;m)}^{12}-(-1)^{r_2}\\phi_{(l;m)}^{23}\\wedge \\left( \
+\\omega_{(s^2,a^2,q^2)}^{\\tau} \\right)^{(0,1)}\\wedge \\phi_{(l;m)}^{12} \
+\\right) \\\\\n&\\hspace{4mm} +(-1)^{r_2}\\left( \\phi_{(l;m)}^{23}\\wedge \
+\\bar{\\partial}\\phi_{(l;m)}^{12}+\\phi_{(l;m)}^{23}\\wedge \\biggl( \
+\\omega_{(s^2,a^2,q^2)}^{\\tau} \\right)^{(0,1)}\\wedge \\phi_{(l;m)}^{12} \\\
+\\\n&\\hspace{4mm} -(-1)^{r_1}\\phi_{(l;m)}^{23}\\wedge \
+\\phi_{(l;m)}^{12}\\wedge \\left( \\omega_{(s^1,a^1,q^1)}^{\\tau} \
+\\right)^{(0,1)} \\biggr) \\\\\n&=\\bar{\\partial}\\left( \
+\\phi_{(l;m)}^{23}\\wedge \\phi_{(l;m)}^{12} \\right)+\\left( \
+\\omega_{(s^3,a^3,q^3)}^{\\tau} \\right)^{(0,1)}\\wedge \\left( \
+\\phi_{(l;m)}^{23}\\wedge \\phi_{(l;m)}^{12} \\right) \\\\\n&\\hspace{4mm} \
+-(-1)^{r_1+r_2}\\left( \\phi_{(l;m)}^{23}\\wedge \\phi_{(l;m)}^{12} \
+\\right)\\wedge \\left( \\omega_{(s^1,a^1,q^1)}^{\\tau} \\right)^{(0,1)} \\\\\
+\n&=d_{13}^{r_1+r_2}\\left( \\phi_{(l;m)}^{23}\\wedge \\phi_{(l;m)}^{12} \
+\\right)\n\\end{align*}", 
+            "\\begin{align*}\n&(\\tau_{\\mathbb{Z}})_{ij}=\\lfloor \\tau_{ij} \
+\\rfloor, \\ (\\tau_{\\mathbb{Z}})_{ji}=-\\lfloor \\tau_{ij} \\rfloor, \\\\\n\
+&(\\tau_{\\rm frac})_{ij}=\\tau_{ij}-\\lfloor \\tau_{ij} \\rfloor, \\ \
+(\\tau_{\\rm frac})_{ji}=-\\tau_{ij}+\\lfloor \\tau_{ij} \\rfloor,\n\
+\\end{align*}", 
+            "\\begin{align*}\n\\check{O}_{m_1\\cdots m_n}^{l_1\\cdots \
+l_n}:=\\biggl\\{ \\left( \\begin{array}{ccc}\\check{x} \\\\ \\check{y} \
+\\end{array} \\right)\\in \\check{X}^n \\ \\Bigl. \\Bigr| \\ \
+&\\frac{l_j-1}{3}-\\epsilon <x^j <\\frac{l_j}{3}+\\epsilon, \\\\\n\
+&\\frac{m_k-1}{3}-\\epsilon <y^k <\\frac{m_k}{3}+\\epsilon, \\ j,k=1,\\cdots, \
+n \\biggr\\},\n\\end{align*}", 
+            "\\begin{align*}\n&\\mathcal{O}:=\\Bigl\\{ \
+\\mathcal{O}_{mm'}^{ll'}\\to \\check{O}_{mm'}^{ll'} \
+\\Bigr\\}_{(l;m),(l';m')\\in I}, \\\\ &\\xi:=\\Bigl\\{ \
+\\xi_{mm'm''}^{ll'l''}=1\\in \
+\\Gamma(\\check{O}_{mm'm''}^{ll'l''};\\mathcal{O}_{mm'm''}^{ll'l''}) \
+\\Bigr\\}_{(l;m),(l';m'),(l'';m'')\\in I}.\n\\end{align*}", 
+            "\\begin{align*}\n\\Bigl. \\omega^{\\vee} \\Bigr \
+|_{L_{(s,a)}}&=\\Bigl. 2\\pi d\\check{x}^t \\omega_{\\rm mat}^{\\vee} \
+d\\check{y} \\Bigr |_{L_{(s,a)}} \\\\\n&=2\\pi d\\check{x}^t \\omega_{\\rm \
+mat}^{\\vee} \\frac{\\partial s}{\\partial \\check{x}}(\\check{x}) \
+d\\check{x},\n\\end{align*}", 
+            "\\begin{align*}\n\\Bigl. -\\mathbf{i}B_{\\tau}^{\\vee} \\Bigr \
+|_{L_{(s,a)}}&=\\Bigl. -2\\pi \\mathbf{i}d\\check{x}^t B_{\\rm mat}^{\\vee} d\
+\\check{y}-\\pi \\mathbf{i}d\\check{x}^t \\tau d\\check{x} \\Bigr \
+|_{L_{(s,a)}} \\\\\n&=-2\\pi \\mathbf{i}d\\check{x}^t B_{\\rm mat}^{\\vee} \
+\\frac{\\partial s}{\\partial \\check{x}}(\\check{x}) d\\check{x}-\\pi \
+\\mathbf{i} d\\check{x}^t \\tau d\\check{x} \\\\\n&=-2\\pi \
+\\mathbf{i}d\\check{x}^t B_{\\rm mat}^{\\vee} \\frac{\\partial s}{\\partial \
+\\check{x}}(\\check{x}) \
+d\\check{x}+\\tilde{\\Omega}_{\\nabla_{\\mathcal{L}_{(s,a,q)}^{\\tau}}},\n\
+\\end{align*}", 
+            "\\begin{align*}\n&\\mathrm{Hom}_{Fuk^{\\rm \
+tw}(\\check{X}^n(\\tau_{\\mathbb{Z}})_{\\check{\\mathcal{G}}_{\\tau_{\\rm \
+frac}}^{\\nabla}})}\\left( \
+\\mathscr{L}_{(s^1,a^1,q^1)}^{\\nabla}(\\tau),\\mathscr{L}_{(s^2,a^2,q^2)}^{\\\
+nabla}(\\tau) \\right) \\\\\n&=\\bigoplus_{p\\in L_{(s^1,a^1)}\\cap \
+L_{(s^2,a^2)}}\\mathrm{Hom}_{\\mathbb{C}}\\left( \\left. \
+\\mathcal{L}_{(s^1,a^1,q^1)}^{\\nabla}(\\tau) \\right|_p,\\left. \
+\\mathcal{L}_{(s^2,a^2,q^2)}^{\\nabla}(\\tau) \\right|_p \\right), \\\\\n\
+&\\mathrm{Hom}_{Fuk^{\\rm \
+tw}(\\check{X}_{\\check{\\mathcal{G}}_{\\tau}^{\\nabla}}^n)}\\left( \
+\\mathscr{F}_{(s^1,a^1,q^1)}^{\\nabla}(\\tau),\\mathscr{F}_{(s^2,a^2,q^2)}^{\\\
+nabla}(\\tau) \\right) \\\\\n&=\\bigoplus_{p\\in L_{(s^1,a^1)}\\cap \
+L_{(s^2,a^2)}}\\mathrm{Hom}_{\\mathbb{C}}\\left( \\left. \
+\\mathcal{F}_{(s^1,a^1,q^1)}^{\\nabla}(\\tau) \\right|_p,\\left. \
+\\mathcal{F}_{(s^2,a^2,q^2)}^{\\nabla}(\\tau) \\right|_p \\right).\n\
+\\end{align*}", 
+            "\\begin{align*}\n&\\mathrm{Hom}_{Fuk^{\\rm \
+tw}(\\check{X}^n(\\tau_{\\mathbb{Z}})_{\\check{\\mathcal{G}}_{\\tau_{\\rm \
+frac}}^{\\nabla}})}\\left( \
+\\mathscr{L}_{(s^1,a^1,q^1)}^{\\nabla}(\\tau),\\mathscr{L}_{(s^2,a^2,q^2)}^{\\\
+nabla}(\\tau) \\right)\\cong \\mathrm{Hom}_{Fuk_{\\rm \
+sub}(\\check{X}^n)}\\left( \
+\\mathscr{L}_{(s^1,a^1,q^1)}^{\\nabla},\\mathscr{L}_{(s^2,a^2,q^2)}^{\\nabla} \
+\\right), \\\\\n&\\mathrm{Hom}_{Fuk^{\\rm \
+tw}(\\check{X}_{\\check{\\mathcal{G}}_{\\tau}^{\\nabla}}^n)}\\left( \
+\\mathscr{F}_{(s^1,a^1,q^1)}^{\\nabla}(\\tau),\\mathscr{F}_{(s^2,a^2,q^2)}^{\\\
+nabla}(\\tau) \\right)\\cong \\mathrm{Hom}_{Fuk_{\\rm \
+sub}(\\check{X}^n)}\\left( \
+\\mathscr{L}_{(s^1,a^1,q^1)}^{\\nabla},\\mathscr{L}_{(s^2,a^2,q^2)}^{\\nabla} \
+\\right),\n\\end{align*}"}|>, DanieleGregori`Private`i$$], 
+        UpTo[100]], 
+      "Specifications" :> {{
+        DanieleGregori`Private`i$$, {
+         "$", "equation", "align", "equation*", "align*"}}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{521., {371., 377.}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{{3.9312445040477*^9, 3.931244546353833*^9}, {
+   3.931244589796576*^9, 3.93124460078322*^9}, 3.931244631148942*^9, 
+   3.931244869020612*^9, 3.931244937752035*^9},
+ CellLabel->"Out[191]=",
+ CellID->1207443151,ExpressionUUID->"89f55ae9-87cd-40da-9028-5ad1433b5b67"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Generalizations & Extensions", "ExampleSection",ExpressionUUID->
+   "0cc33d7f-61a8-41fe-bf59-ed935c2e42ee"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->993959633,ExpressionUUID->"2cf1fd91-6798-4e2f-8ef7-1f9b36af9102"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Options", "ExampleSection",ExpressionUUID->
+   "034870b7-8135-46b7-9e30-c65de6d10dd5"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->204261818,ExpressionUUID->"a8a5639c-3c4b-48f5-be60-4359b3011b5b"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "XXXX", "ExampleSubsection",ExpressionUUID->
+   "1706a1d8-aa90-4d43-950d-f409746ce642"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->1349507220,ExpressionUUID->"f992477d-ce2c-4a53-bfba-f9ea65140b32"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "XXXX", "ExampleSubsection",ExpressionUUID->
+   "06ee9498-f9f9-40fc-a13b-9afbd8dd98ea"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->1593050573,ExpressionUUID->"9542df4f-1819-4d5b-8a22-7272850e03f9"]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Applications", "ExampleSection",ExpressionUUID->
+   "3e9364e2-e000-4f99-a4ea-3e68fc373909"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1722353262,ExpressionUUID->"5e709f0a-cdc5-4517-ab96-13eef7bef269"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Properties & Relations", "ExampleSection",ExpressionUUID->
+   "87f632a1-e54f-4ed8-b6d1-fac90c6d2f21"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1659196521,ExpressionUUID->"ae882b1f-0fc7-4260-9a24-05f6852c35d9"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Possible Issues", "ExampleSection",ExpressionUUID->
+   "bc0efb20-347d-45a6-bd85-6935313caabb"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1040772152,ExpressionUUID->"a09cf42d-263b-4312-ae2b-82b54e439cbc"],
+
+Cell["\<\
+This functionality is not always accurate. I plan to improve it in later \
+versions.\
+\>", "ExampleText",
+ CellChangeTimes->{{3.9312446774145393`*^9, 3.9312447054777117`*^9}},
+ CellID->789695479,ExpressionUUID->"0c91a935-8fa5-40df-94ef-bd4f3188ca61"]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Interactive Examples", "ExampleSection",ExpressionUUID->
+   "923363cb-4363-49d7-a323-7d140bc3c82a"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1003253849,ExpressionUUID->"9c5b34c6-79c5-4e6d-bca5-1657f5ea3e0f"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Neat Examples", "ExampleSection",ExpressionUUID->
+   "113b726d-6d6b-4a6a-99cf-ce53dd498e27"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1793327546,ExpressionUUID->"8321bf18-384c-4f9e-a619-fbdac419f398"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Metadata", "MetadataSection",
+ CellID->523079977,ExpressionUUID->"edff811a-5f5f-454e-95dc-5ba239bc4e58"],
+
+Cell[TextData[{
+ "New in: ",
+ Cell["XX", "HistoryData",
+  CellTags->"New",ExpressionUUID->"8a64ba41-0fb9-42b5-9688-3edb9b956d40"],
+ " | Modified in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Modified",ExpressionUUID->"090a5585-6008-4754-a432-834879c17abc"],
+ " | Obsolete in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Obsolete",ExpressionUUID->
+  "fd349638-a4a5-4c3d-8fff-75b3ba909e6f"]
+}], "History",
+ CellID->1754606268,ExpressionUUID->"5e6831e3-af39-48a2-aaf2-2b638b360ce2"],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Categorization",
+ Cell[BoxData[
+  TemplateBox[{"Metadata", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Metadata such as page URI, context, and type of documentation page.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "e00f878c-06f5-4aed-a420-f82c8a223779"]
+}], "CategorizationSection",
+ CellID->422105672,ExpressionUUID->"a8eeb999-9b50-4ab3-a860-61ad9a3631ef"],
+
+Cell["Symbol", "Categorization",
+ CellLabel->"Entity Type",
+ CellID->1191543263,ExpressionUUID->"85d599bd-aabf-4a3a-b77d-5301f5ae20d8"],
+
+Cell["DanieleGregori/ArXivExplore", "Categorization",
+ CellLabel->"Paclet Name",
+ CellID->1674062268,ExpressionUUID->"411808c6-a68c-48d6-97ca-1248ae20dfde"],
+
+Cell["DanieleGregori`ArXivExplore`", "Categorization",
+ CellLabel->"Context",
+ CellID->1781278929,ExpressionUUID->"fefadc08-df2f-4446-9bde-db167691fad2"],
+
+Cell["DanieleGregori/ArXivExplore/ref/ArXivTeXFormulae", "Categorization",
+ CellLabel->"URI",
+ CellID->2032920523,ExpressionUUID->"def1e059-1c69-4ab0-a628-f5629a6c5840"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Keywords", "KeywordsSection",
+ CellID->1648080376,ExpressionUUID->"202d21c1-d877-4765-9561-b37206c29a9c"],
+
+Cell["XXXX", "Keywords",
+ CellID->1042800426,ExpressionUUID->"b7c0e4a1-f7d4-49d9-95ad-2bc14d50c6b4"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Syntax Templates", "TemplatesSection",
+ CellID->732716615,ExpressionUUID->"dd42980f-9e47-4f3b-8327-10ca2406492f"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Additional Function Template",
+ CellID->1096916407,ExpressionUUID->"abbef124-2ffd-4bba-8c13-5b0ffc84291e"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Arguments Pattern",
+ CellID->1874426601,ExpressionUUID->"0d643bc7-b8d5-405f-92ec-68b6a3dececf"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Local Variables",
+ CellID->2050265164,ExpressionUUID->"e4f02896-5b67-481f-9e19-b6aed47817d3"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Color Equal Signs",
+ CellID->284011586,ExpressionUUID->"c173de2f-4cb2-4361-9354-9adab222085b"]
+}, Closed]]
+}, Open  ]]
+},
+WindowSize->{700, 770},
+WindowMargins->{{5, Automatic}, {Automatic, 0}},
+TaggingRules-><|"Paclet" -> "DanieleGregori/ArXivExplore"|>,
+CellContext->"Global`",
+FrontEndVersion->"14.0 for Mac OS X x86 (64-bit) (December 12, 2023)",
+StyleDefinitions->FrontEnd`FileName[{"Wolfram"}, "FunctionPageStylesExt.nb", 
+  CharacterEncoding -> "UTF-8"],
+ExpressionUUID->"855ca4c0-1c71-479e-a77a-8e4d83afcf24"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{
+ "ExtendedExamples"->{
+  Cell[10176, 288, 487, 13, 58, "ExtendedExamplesSection",ExpressionUUID->"bd25946e-aecc-4893-bde1-665afa954720",
+   CellTags->"ExtendedExamples",
+   CellID->156974089]}
+ }
+*)
+(*CellTagsIndex
+CellTagsIndex->{
+ {"ExtendedExamples", 103304, 1890}
+ }
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 113, 1, 74, "ObjectName",ExpressionUUID->"135f25df-deca-4d6a-aafd-9ca64f27598a",
+ CellID->160370975],
+Cell[696, 25, 1769, 47, 143, "Usage",ExpressionUUID->"9f594606-45a1-43bc-a498-d5999287b224",
+ CellID->262999840],
+Cell[2468, 74, 221, 5, 27, "Notes",ExpressionUUID->"fbcc5772-f927-46ee-b514-1374a3ee596c",
+ CellID->716965354]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2726, 84, 458, 13, 40, "SeeAlsoSection",ExpressionUUID->"3347e7c7-6c1a-4641-96f3-51b81a0e911b",
+ CellID->505961361],
+Cell[3187, 99, 1654, 42, 26, "SeeAlso",ExpressionUUID->"5faf38ef-5eac-4df5-a5e1-0e0a9aa1c986",
+ CellID->1804835854]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4878, 146, 435, 12, 41, "TechNotesSection",ExpressionUUID->"09cd9944-e5fe-4326-812d-641d0abc7054",
+ CellID->669684303],
+Cell[5316, 160, 100, 1, 19, "Tutorials",ExpressionUUID->"9ea14ae2-1005-4baf-bd7b-67c41106e3c8",
+ CellID->422286594]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5453, 166, 118, 1, 40, "MoreAboutSection",ExpressionUUID->"c316e1b4-6c6a-4bb9-a183-7a46095b7cdd",
+ CellID->2084815670],
+Cell[5574, 169, 101, 1, 19, "MoreAbout",ExpressionUUID->"4907e433-6b99-49af-8de7-127325dd1bd0",
+ CellID->1153781238]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5712, 175, 473, 13, 40, "RelatedLinksSection",ExpressionUUID->"88d97218-4e9a-48db-934a-3316e956eaff",
+ CellID->1971418303],
+Cell[6188, 190, 103, 1, 19, "RelatedLinks",ExpressionUUID->"c57cb92b-01ba-458f-85ce-11b99ae46eb0",
+ CellID->102228958]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6328, 196, 530, 14, 70, "ExamplesInitializationSection",ExpressionUUID->"97136e51-208d-4ff1-bea2-f5261faa4f39",
+ CellID->175179506],
+Cell[6861, 212, 186, 3, 47, "ExampleInitialization",ExpressionUUID->"10767136-e79e-4693-87e1-0f44a64ab107",
+ CellID->41877305]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[7084, 220, 443, 12, 73, "PrimaryExamplesSection",ExpressionUUID->"35c1aa3f-6273-4a94-a5ab-64f530b5b0bd",
+ CellID->1604712566],
+Cell[CellGroupData[{
+Cell[7552, 236, 483, 11, 47, "Input",ExpressionUUID->"4aa2d723-3b44-43b7-893a-2074dbba6463",
+ CellID->2023512899],
+Cell[8038, 249, 164, 2, 22, "Echo",ExpressionUUID->"a2fbde03-5e65-4748-88b0-b7f98cb36cb8",
+ CellID->510352258],
+Cell[8205, 253, 1922, 29, 165, "Output",ExpressionUUID->"4c026eb3-4a56-4495-a230-2909b378a247",
+ CellID->440714088]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[10176, 288, 487, 13, 58, "ExtendedExamplesSection",ExpressionUUID->"bd25946e-aecc-4893-bde1-665afa954720",
+ CellTags->"ExtendedExamples",
+ CellID->156974089],
+Cell[CellGroupData[{
+Cell[10688, 305, 242, 5, 35, "ExampleSection",ExpressionUUID->"0885d435-df75-4e43-b91c-6bf155514a73",
+ CellID->1153595307],
+Cell[CellGroupData[{
+Cell[10955, 314, 440, 10, 47, "Input",ExpressionUUID->"7e676892-a0f0-40e1-b5d2-9c7cf16d609f",
+ CellID->716755077],
+Cell[11398, 326, 190, 4, 22, "Echo",ExpressionUUID->"8041202f-4e8a-43cd-9fe4-4b8c99ff9cb1",
+ CellID->1750991338]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[11625, 335, 815, 22, 47, "Input",ExpressionUUID->"9c039ef4-c41c-4231-a446-efacfe6a4d7e",
+ CellID->881620670],
+Cell[12443, 359, 161, 2, 22, "Echo",ExpressionUUID->"f4e9c763-f300-4b02-bfca-95c2378e37bc",
+ CellID->1417076283],
+Cell[12607, 363, 84762, 1347, 760, "Output",ExpressionUUID->"89f55ae9-87cd-40da-9028-5ad1433b5b67",
+ CellID->1207443151]
+}, Open  ]]
+}, Open  ]],
+Cell[97396, 1714, 264, 5, 35, "ExampleSection",ExpressionUUID->"2cf1fd91-6798-4e2f-8ef7-1f9b36af9102",
+ CellID->993959633],
+Cell[CellGroupData[{
+Cell[97685, 1723, 243, 5, 23, "ExampleSection",ExpressionUUID->"a8a5639c-3c4b-48f5-be60-4359b3011b5b",
+ CellID->204261818],
+Cell[97931, 1730, 247, 5, 26, "ExampleSubsection",ExpressionUUID->"f992477d-ce2c-4a53-bfba-f9ea65140b32",
+ CellID->1349507220],
+Cell[98181, 1737, 247, 5, 22, "ExampleSubsection",ExpressionUUID->"9542df4f-1819-4d5b-8a22-7272850e03f9",
+ CellID->1593050573]
+}, Open  ]],
+Cell[98443, 1745, 249, 5, 35, "ExampleSection",ExpressionUUID->"5e709f0a-cdc5-4517-ab96-13eef7bef269",
+ CellID->1722353262],
+Cell[98695, 1752, 259, 5, 23, "ExampleSection",ExpressionUUID->"ae882b1f-0fc7-4260-9a24-05f6852c35d9",
+ CellID->1659196521],
+Cell[CellGroupData[{
+Cell[98979, 1761, 252, 5, 23, "ExampleSection",ExpressionUUID->"a09cf42d-263b-4312-ae2b-82b54e439cbc",
+ CellID->1040772152],
+Cell[99234, 1768, 260, 5, 24, "ExampleText",ExpressionUUID->"0c91a935-8fa5-40df-94ef-bd4f3188ca61",
+ CellID->789695479]
+}, Open  ]],
+Cell[99509, 1776, 257, 5, 35, "ExampleSection",ExpressionUUID->"9c5b34c6-79c5-4e6d-bca5-1657f5ea3e0f",
+ CellID->1003253849],
+Cell[99769, 1783, 250, 5, 23, "ExampleSection",ExpressionUUID->"8321bf18-384c-4f9e-a619-fbdac419f398",
+ CellID->1793327546]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[100056, 1793, 110, 1, 72, "MetadataSection",ExpressionUUID->"edff811a-5f5f-454e-95dc-5ba239bc4e58",
+ CellID->523079977],
+Cell[100169, 1796, 477, 12, 26, "History",ExpressionUUID->"5e6831e3-af39-48a2-aaf2-2b638b360ce2",
+ CellID->1754606268],
+Cell[CellGroupData[{
+Cell[100671, 1812, 484, 13, 21, "CategorizationSection",ExpressionUUID->"a8eeb999-9b50-4ab3-a860-61ad9a3631ef",
+ CellID->422105672],
+Cell[101158, 1827, 135, 2, 35, "Categorization",ExpressionUUID->"85d599bd-aabf-4a3a-b77d-5301f5ae20d8",
+ CellID->1191543263],
+Cell[101296, 1831, 156, 2, 35, "Categorization",ExpressionUUID->"411808c6-a68c-48d6-97ca-1248ae20dfde",
+ CellID->1674062268],
+Cell[101455, 1835, 153, 2, 35, "Categorization",ExpressionUUID->"fefadc08-df2f-4446-9bde-db167691fad2",
+ CellID->1781278929],
+Cell[101611, 1839, 169, 2, 35, "Categorization",ExpressionUUID->"def1e059-1c69-4ab0-a628-f5629a6c5840",
+ CellID->2032920523]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[101817, 1846, 111, 1, 21, "KeywordsSection",ExpressionUUID->"202d21c1-d877-4765-9561-b37206c29a9c",
+ CellID->1648080376],
+Cell[101931, 1849, 100, 1, 70, "Keywords",ExpressionUUID->"b7c0e4a1-f7d4-49d9-95ad-2bc14d50c6b4",
+ CellID->1042800426]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[102068, 1855, 119, 1, 21, "TemplatesSection",ExpressionUUID->"dd42980f-9e47-4f3b-8327-10ca2406492f",
+ CellID->732716615],
+Cell[102190, 1858, 149, 2, 70, "Template",ExpressionUUID->"abbef124-2ffd-4bba-8c13-5b0ffc84291e",
+ CellID->1096916407],
+Cell[102342, 1862, 138, 2, 70, "Template",ExpressionUUID->"0d643bc7-b8d5-405f-92ec-68b6a3dececf",
+ CellID->1874426601],
+Cell[102483, 1866, 136, 2, 70, "Template",ExpressionUUID->"e4f02896-5b67-481f-9e19-b6aed47817d3",
+ CellID->2050265164],
+Cell[102622, 1870, 137, 2, 70, "Template",ExpressionUUID->"c173de2f-4cb2-4361-9354-9adab222085b",
+ CellID->284011586]
+}, Closed]]
+}, Open  ]]
+}
+]
+*)
+

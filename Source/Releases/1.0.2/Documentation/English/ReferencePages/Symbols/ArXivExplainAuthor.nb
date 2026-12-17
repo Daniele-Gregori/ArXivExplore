@@ -1,0 +1,808 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     36980,        800]
+NotebookOptionsPosition[     30504,        656]
+NotebookOutlinePosition[     31292,        682]
+CellTagsIndexPosition[     31213,        677]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["ArXivExplainAuthor", "ObjectName",
+ CellID->862739249,ExpressionUUID->"af767f16-7b28-4627-8b2a-0a1793986c23"],
+
+Cell[TextData[{
+ Cell["   ", "ModInfo",ExpressionUUID->"ec4943fc-0435-4aae-b060-7152e1de5427"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivExplainAuthor",
+    BaseStyle->"Link",
+    ButtonData->"paclet:DanieleGregoriArXivExplore/ref/ArXivExplainAuthor"], 
+   "[", 
+   StyleBox["author_String", "TI"], "]"}]], "InlineFormula",ExpressionUUID->
+  "220a32c4-bd58-4cdb-bb29-d2ee3d06b56b"],
+ "\[LineSeparator]explains the work of an 'author'; \n",
+ Cell["   ", "ModInfo",ExpressionUUID->"2f75ed50-ee3c-4f48-a209-a86176659387"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivExplainAuthor",
+    BaseStyle->"Link",
+    ButtonData->"paclet:DanieleGregoriArXivExplore/ref/ArXivExplainAuthor"], 
+   "[", 
+   RowBox[{
+    StyleBox["author_String", "TI"], ",", 
+    StyleBox["cat_", "TI"]}], "]"}]], "InlineFormula",ExpressionUUID->
+  "8c65381c-4f34-4585-a751-99209b351cd1"],
+ "\[LineSeparator]explains the work of an 'author' in category 'cat'; \n",
+ Cell["   ", "ModInfo",ExpressionUUID->"c47b0582-5995-4879-8847-9c80fc45d9a3"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivExplainAuthor",
+    BaseStyle->"Link",
+    ButtonData->"paclet:DanieleGregoriArXivExplore/ref/ArXivExplainAuthor"], 
+   "[", 
+   StyleBox["authorL_List", "TI"], "]"}]], "InlineFormula",ExpressionUUID->
+  "55ff2ced-c73b-4817-94ed-8b02092c4c8d"],
+ "\[LineSeparator]explains the work of an author whose possible names are the \
+list 'authorL'.; \n",
+ Cell["   ", "ModInfo",ExpressionUUID->"e5e179ef-c913-40d5-9b2c-ad4ab4c227a0"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivExplainAuthor",
+    BaseStyle->"Link",
+    ButtonData->"paclet:DanieleGregoriArXivExplore/ref/ArXivExplainAuthor"], 
+   "[", 
+   RowBox[{
+    StyleBox["authorL_List", "TI"], ",", 
+    StyleBox["catL_List", "TI"]}], "]"}]], "InlineFormula",ExpressionUUID->
+  "fc3b13cc-2ba5-42d7-a7ad-f49c338890e0"],
+ "\[LineSeparator]the two lists 'doubleL' - the first made of author names \
+and the second of corresponding categories."
+}], "Usage",
+ CellChangeTimes->{{3.931175799537219*^9, 3.931175799658793*^9}},
+ CellID->248973399,ExpressionUUID->"969f11fe-009d-48e7-857f-83b3ab5ed424"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "See Also",
+ Cell[BoxData[
+  TemplateBox[{"SeeAlso", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related reference (function) pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "3d562d53-17cf-400c-84c3-1392a8ee207a"]
+}], "SeeAlsoSection",
+ CellID->793253752,ExpressionUUID->"a3ca9ca3-601a-46f0-a559-431b9454345c"],
+
+Cell[TextData[{
+ Cell[BoxData[
+  TagBox[
+   FrameBox["\<\"XXXX\"\>"],
+   "FunctionPlaceholder"]], "InlineSeeAlsoFunction",
+  TaggingRules->{"PageType" -> "Function"},ExpressionUUID->
+  "977f459c-4d32-42d4-b3fb-523a971e8716"],
+ Cell[BoxData[
+  RowBox[{
+  Cell[TextData[StyleBox[
+   " \[FilledVerySmallSquare] ", "InlineSeparator"]],ExpressionUUID->
+    "c4b4c8ba-6072-4a76-9d37-25f6419f4e50"], 
+   DynamicModuleBox[{$CellContext`nbobj$$ = NotebookObject[
+    "8e24a7de-2c58-45ea-8d8d-248be7bd30ec", 
+     "dd0e25cd-259c-44ab-8a6c-e68e337b6ca1"], $CellContext`cellobj$$ = 
+    CellObject[
+    "94d6b7d8-66ed-4e57-b6bb-aff29760816c", 
+     "677aa1c3-e993-46be-9227-c382998ebeb3"]}, 
+    TemplateBox[{
+      GraphicsBox[{{
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         CircleBox[{0, 0}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{0, 0.62}, {0, -0.62}}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{-0.62, 0}, {0.62, 0}}]}}, 
+       ImagePadding -> {{1., 1.}, {2.4, 1.}}, ImageSize -> 16, 
+       PlotRange -> {{-1.06, 1.06}, {-1.06, 1.06}}, 
+       BaselinePosition -> (Center -> 
+        Center)], $CellContext`nbobj$$, $CellContext`cellobj$$},
+     "InlineListingAddButton"],
+    Initialization:>($CellContext`nbobj$$ = 
+      EvaluationNotebook[]; $CellContext`cellobj$$ = EvaluationCell[])]}]], 
+  "InlineListingAddButton",ExpressionUUID->
+  "94d6b7d8-66ed-4e57-b6bb-aff29760816c"]
+}], "SeeAlso",
+ CellID->637329288,ExpressionUUID->"7626b2cf-169b-48e2-8858-d4bb5f7dbfa4"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Tech Notes",
+ Cell[BoxData[
+  TemplateBox[{"TechNotes", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Insert links to related tech notes.", "MoreInfoText"], BaseStyle -> 
+       "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "89251219-ba5c-4c8e-a2c6-d795d03c2519"]
+}], "TechNotesSection",
+ CellID->2092395827,ExpressionUUID->"03f7e1e7-1eb9-4cfa-b2eb-56b8893ba090"],
+
+Cell["XXXX", "Tutorials",
+ CellID->1851944764,ExpressionUUID->"2fa76369-4b62-4fcb-90f6-c68c3c299e5e"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Related Guides", "MoreAboutSection",
+ CellID->7668930,ExpressionUUID->"981fa8a1-2e0e-461b-9776-f449615febf4"],
+
+Cell["XXXX", "MoreAbout",
+ CellID->42687690,ExpressionUUID->"5c94fb47-72af-464c-9973-41958a716092"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Related Links",
+ Cell[BoxData[
+  TemplateBox[{"RelatedLinks", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related page, including web pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "5e541f35-97b9-41ef-b883-8045e3e55ba5"]
+}], "RelatedLinksSection",
+ CellID->192467732,ExpressionUUID->"84c284cc-6417-4689-8c30-c5b77e936b26"],
+
+Cell["XXXX", "RelatedLinks",
+ CellID->694799342,ExpressionUUID->"bdd8e6fd-398d-47fd-9cbb-2bf008082295"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Examples Initialization",
+ Cell[BoxData[
+  TemplateBox[{"ExamplesInitialization", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Input that is to be evaluated before any examples are run, e.g. \
+Needs[\[Ellipsis]].", "MoreInfoText"], BaseStyle -> "IFrameBox"]], 
+     "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "edf26d90-955d-440a-be91-517ce36c6723"]
+}], "ExamplesInitializationSection",
+ CellID->1623952255,ExpressionUUID->"ced6a45d-acf4-42f7-bff1-61fab09b08f6"],
+
+Cell[BoxData[
+ RowBox[{"Needs", "[", "\"\<DanieleGregori`ArXivExplore`\>\"", 
+  "]"}]], "ExampleInitialization",
+ CellID->1395880062,ExpressionUUID->"d33f70bf-d5f2-4985-b458-f2db5c710731"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[GridBox[{
+    {
+     StyleBox[
+      RowBox[{"Basic", " ", "Examples"}], "PrimaryExamplesSection"], 
+     ButtonBox[
+      RowBox[{
+       RowBox[{"More", " ", "Examples"}], " ", "\[RightTriangle]"}],
+      BaseStyle->"ExtendedExamplesLink",
+      ButtonData:>"ExtendedExamples"]}
+   }],
+  $Line = 0; Null]], "PrimaryExamplesSection",
+ CellID->1444842206,ExpressionUUID->"99f97794-64c4-4d2d-aeef-7d4984423243"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArXivExplainAuthor", "[", 
+  RowBox[{"\"\<Kevin Carlberg\>\"", ",", "\"\<cs.NA\>\""}], "]"}]], "Input",
+ CellLabel->"In[1066]:=",
+ CellID->708426954,ExpressionUUID->"82cf6fa4-2ccd-4731-b635-bf1c7c88d802"],
+
+Cell[BoxData["\<\"### Report on the Work of Kevin Carlberg\\n\\n#### Overview\
+\\nKevin Carlberg is a prominent researcher in the field of computational \
+science and engineering, with a particular focus on **reduced-order modeling \
+(ROM)**, **uncertainty quantification (UQ)**, and **high-performance \
+computing**. His work addresses the computational challenges posed by \
+large-scale simulations, especially in time-sensitive applications such as \
+real-time decision-making, design optimization, and uncertainty \
+quantification. Carlberg's contributions span a wide range of topics, \
+including the development of novel ROM techniques, error quantification \
+methods, and the integration of machine learning with physics-based \
+models.\\n\\n#### Key Contributions\\n\\n1. **Reduced-Order Modeling (ROM) \
+Techniques**\\n   - Carlberg has made significant advancements in \
+**projection-based ROMs**, particularly in the context of **Galerkin** and \
+**Least-Squares Petrov\[Dash]Galerkin (LSPG)** methods. His work compares \
+these two prominent ROM techniques, highlighting the limitations of Galerkin \
+ROMs in nonlinear systems and demonstrating the superior stability and \
+accuracy of LSPG ROMs, especially in challenging scenarios like turbulent \
+flows. His research provides both theoretical and computational analyses, \
+establishing conditions for the equivalence of these methods and offering \
+practical insights for their application in real-time and many-query \
+scenarios.\\n   \\n   - In addition to traditional ROMs, Carlberg has \
+explored **space-time ROMs**, which reduce both spatial and temporal \
+dimensions. His novel **space-time LSPG method** addresses the challenge of \
+high temporal dimensionality in long-time simulations, providing error bounds \
+with subquadratic growth in time. This method is particularly effective for \
+nonlinear systems and incorporates hyper-reduction techniques to handle \
+nonlinearities efficiently.\\n\\n2. **Error Quantification and Uncertainty \
+Quantification (UQ)**\\n   - A major focus of Carlberg's work is the \
+development of methods for **quantifying errors** in ROMs and surrogate \
+models. He has introduced several innovative approaches to address the \
+challenge of error growth in dynamical systems, where traditional error \
+quantification methods often fail. For instance, his **Error Modeling via \
+Machine Learning (EMML)** framework leverages machine learning techniques, \
+such as random forests, to predict time-instantaneous surrogate-model errors. \
+This approach automates feature selection and improves the accuracy of \
+surrogate model predictions, particularly in subsurface flow simulations.\\n  \
+ \\n   - Carlberg has also contributed to the field of **uncertainty \
+quantification (UQ)** by developing methods that combine **multifidelity \
+correction** and ROMs to efficiently quantify surrogate-model error. His \
+method, \\\\methodname{}, uses physics-based error indicators, such as \
+residual norms, to construct a low-dimensional mapping between these \
+indicators and the surrogate-model error via **Gaussian-process regression**. \
+This approach provides computational efficiency, non-intrusiveness, and \
+probabilistically rigorous error bounds, making it a robust solution for UQ \
+in complex systems.\\n\\n3. **Adaptive and Conservative ROMs**\\n   - \
+Recognizing the limitations of traditional ROMs in terms of accuracy, \
+Carlberg has proposed **adaptive refinement techniques** inspired by \
+mesh-adaptive $h$-refinement. His novel approach refines the ROM online \
+without resorting to large-scale operations, ensuring that the ROM can meet \
+any prescribed error tolerance. This method is particularly useful in \
+time-critical applications, as it avoids costly full-order model solves.\\n   \
+\\n   - In the context of **conservation laws**, Carlberg has developed \
+**conservative ROM techniques** that ensure the conservation of quantities \
+over subdomains of the computational mesh. These methods, formulated as \
+time-dependent saddle-point problems, incorporate hyper-reduction techniques \
+to address nonlinearities and maintain global conservation. His work advances \
+ROM applications in fluid dynamics by ensuring accurate conservation of \
+quantities, which is crucial for the reliability of simulations in this \
+field.\\n\\n4. **Integration of Machine Learning with ROMs**\\n   - Carlberg \
+has been at the forefront of integrating **machine learning** with \
+physics-based ROMs to enhance their performance. His work on **nonlinear \
+trial manifolds** combines minimum-residual formulations for optimal \
+projection with **deep convolutional autoencoders** to construct nonlinear \
+manifolds from snapshot data. This approach overcomes the limitations of \
+linear subspaces, particularly in advection-dominated systems, and addresses \
+kinematic inconsistencies in previous autoencoder-based ROMs. The result is a \
+scalable and expressive framework that is applicable to both linear and \
+nonlinear dynamical systems.\\n\\n5. **Time-Parallel Methods and Data-Driven \
+Forecasting**\\n   - Carlberg has also contributed to the development of \
+**time-parallel methods**, such as the **parareal technique**, which address \
+the scaling limitations of traditional time integration methods. His novel \
+approach leverages **data-driven forecasting techniques**, such as **gappy \
+proper orthogonal decomposition (POD)**, to define an efficient and stable \
+coarse propagator for the parareal method. This methodology improves the \
+initialization and coarse propagation in projection-based ROMs, enhancing \
+parallel performance and reducing wall-time in simulations of parameterized \
+dynamical systems.\\n\\n6. **Error Surrogates for Stationary Systems**\\n   - \
+In the context of **stationary systems**, Carlberg has addressed the \
+challenge of quantifying ROM errors relative to full-order models (FOMs). His \
+work on **Reduced-Order Model Error Surrogates (ROMES)** introduces a novel \
+approach that models the entire state error by decomposing it into in-plane \
+and out-of-plane components. This method enables efficient error \
+quantification for the full state and arbitrary quantities of interest \
+(QoIs), even when the QoI is not known a priori. His approach improves ROM \
+prediction accuracy and provides reliable a posteriori error estimates, \
+making it a cost-effective strategy for error reduction in nonlinear \
+stationary systems.\\n\\n#### Impact and Applications\\nCarlberg's work has \
+had a profound impact on the field of computational science, particularly in \
+the areas of **real-time simulations**, **many-query applications**, and \
+**uncertainty quantification**. His contributions have advanced the state of \
+the art in ROMs, making them more accurate, efficient, and applicable to a \
+wider range of problems, including fluid dynamics, subsurface flow \
+simulations, and structural health monitoring. By integrating machine \
+learning with physics-based models, Carlberg has opened new avenues for \
+improving the performance of ROMs and surrogate models, particularly in \
+time-sensitive and data-intensive applications.\\n\\n#### Conclusion\\nKevin \
+Carlberg's research has significantly advanced the field of reduced-order \
+modeling and uncertainty quantification, addressing key challenges in \
+computational efficiency, error quantification, and model accuracy. His \
+innovative approaches, which combine traditional ROM techniques with machine \
+learning, adaptive refinement, and data-driven forecasting, have made ROMs \
+more robust and applicable to a wide range of real-world problems. His work \
+continues to shape the future of computational science, particularly in the \
+context of high-performance computing and real-time decision-making \
+applications.\"\>"], "Output",
+ CellChangeTimes->{3.93117560639703*^9, 3.936172410354632*^9},
+ CellLabel->"Out[1066]=",
+ CellID->381349689,ExpressionUUID->"e06363d1-fbd9-467b-9f95-c90904fabca7"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "More Examples",
+ Cell[BoxData[
+  TemplateBox[{"MoreExamples", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Extended examples in standardized sections.", "MoreInfoText"], 
+       BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "6a70c7f1-69df-45b8-a48d-ed83e4ca40a4"]
+}], "ExtendedExamplesSection",
+ CellTags->"ExtendedExamples",
+ CellID->1865359613,ExpressionUUID->"fe7e6976-f594-4821-a4e5-a5a3e3d0536a"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Scope", "ExampleSection",ExpressionUUID->
+   "93251a2b-16a3-437e-bc85-23840f542655"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->2132736785,ExpressionUUID->"53d79fe5-9519-4d13-8dba-106c39ee5b71"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArXivExplainAuthor", "[", 
+  RowBox[{"{", 
+   RowBox[{"\"\<E. Vescovi\>\"", ",", "\"\<Edoardo Vescovi\>\""}], "}"}], 
+  "]"}]], "Input",
+ CellChangeTimes->{{3.93117593936779*^9, 3.931175962106818*^9}, {
+  3.931176024596888*^9, 3.931176032474564*^9}, {3.931176073037228*^9, 
+  3.931176113867502*^9}, {3.931176180032538*^9, 3.931176180165876*^9}},
+ CellLabel->"In[1068]:=",
+ CellID->1797649154,ExpressionUUID->"f41d320c-663e-47e6-93f8-c7f042ce79bf"],
+
+Cell[BoxData["\<\"### Report on the Work of Edoardo Vescovi\\n\\nEdoardo \
+Vescovi's research primarily focuses on theoretical physics, with a strong \
+emphasis on quantum field theory, string theory, and the AdS/CFT \
+correspondence. His work spans a variety of topics, including quantum \
+integrability, lattice field theory, supersymmetric gauge theories, and the \
+study of Wilson loops and determinant operators. Below is a summary of the \
+key themes and contributions from his body of work, based on the provided \
+article summaries.\\n\\n---\\n\\n#### 1. **Quantum Integrability and AdS/CFT \
+Correspondence**\\n   Vescovi has made significant contributions to the study \
+of quantum integrability within the AdS/CFT framework. His work often \
+involves the computation of quantum corrections to string configurations and \
+gauge theory observables, particularly in the context of the AdS/CFT duality. \
+For example:\\n   \\n   - **Quantum Corrections in String Theory**: Vescovi \
+has explored the fluctuation spectrum of folded strings spinning in \
+\\\\(S^5\\\\) and computed one-loop effective actions using integrability \
+techniques. His work on solving mixed-mode bosonic fluctuation problems and \
+addressing regularization ambiguities has enhanced the understanding of \
+quantum integrability in the AdS/CFT framework.\\n   \\n   - **Wilson Loops \
+and Strong Coupling**: He has revisited the computation of fluctuation \
+determinants for Wilson loops in planar \\\\(\\\\mathcal{N}=4\\\\) super \
+Yang-Mills (SYM) theory, resolving discrepancies between string theory \
+predictions and exact gauge theory results. His perturbative approach to \
+expanding heat kernels around Euclidean \\\\(AdS_2\\\\) geometry has provided \
+new insights into the strong-coupling behavior of Wilson loops.\\n\\n   - \
+**Cusp Anomaly in ABJM Theory**: Vescovi has extended the evaluation of the \
+cusp anomaly in the AdS\\\\(_4\\\\)/CFT\\\\(_3\\\\) framework, computing \
+two-loop corrections to the ABJM cusp anomalous dimension. His results have \
+contributed to the understanding of the interpolating function \
+\\\\(h(\\\\lambda)\\\\), which governs magnon dispersion relations in \
+integrable systems.\\n\\n---\\n\\n#### 2. **Lattice Field Theory and \
+Numerical Holography**\\n   Vescovi has also explored the application of \
+lattice field theory techniques to string sigma-models, particularly in the \
+context of the AdS/CFT correspondence. His work in this area includes:\\n   \
+\\n   - **Discretization of String Worldsheets**: He has investigated the \
+discretization of the two-dimensional worldsheet of strings in the AdS\\\\(_5 \
+\\\\times S^5\\\\) background, focusing on the cusp anomaly in \
+\\\\(\\\\mathcal{N}=4\\\\) SYM theory. His lattice simulations using the \
+Rational Hybrid Monte Carlo (RHMC) algorithm have shown good agreement with \
+perturbative expectations at large coupling, though challenges such as the \
+sign problem at lower couplings remain.\\n   \\n   - **Sign Problem and \
+Fermionic Determinants**: Vescovi has proposed new methods to address the \
+sign problem in lattice simulations, particularly by linearizing four-fermion \
+interactions to eliminate complex phases in the fermionic Pfaffian. This work \
+has reduced systematic errors and improved the reliability of measurements in \
+lattice simulations of string sigma-models.\\n\\n---\\n\\n#### 3. \
+**Supersymmetric Gauge Theories and Wilson Loops**\\n   A significant portion \
+of Vescovi's research is dedicated to the study of supersymmetric gauge \
+theories, particularly \\\\(\\\\mathcal{N}=4\\\\) SYM and ABJM theory. His \
+contributions include:\\n   \\n   - **Bremsstrahlung Functions in ABJM \
+Theory**: Vescovi has investigated the Bremsstrahlung function in \
+\\\\(\\\\mathcal{N}=6\\\\) ABJM theory, which measures the energy emitted by \
+a moving particle. He has explored the role of supersymmetric Wilson loops \
+and derived relations between different Bremsstrahlung functions using \
+supersymmetric Ward identities.\\n   \\n   - **Non-Supersymmetric \
+Deformations of Wilson Loops**: He has studied non-supersymmetric \
+deformations of the 1/2 BPS circular Wilson loop in \
+\\\\(\\\\mathcal{N}=4\\\\) SYM theory, focusing on higher-order corrections \
+to the Wilson loop's expectation value. His work has provided a systematic \
+framework for computing Wilson loop deformations and explored their \
+holographic duals.\\n\\n---\\n\\n#### 4. **Determinant Operators and \
+D-Branes**\\n   Vescovi has also contributed to the study of determinant \
+operators in \\\\(\\\\mathcal{N}=4\\\\) SYM theory, which serve as analogues \
+to baryons in large \\\\(N\\\\) QCD. His work in this area includes:\\n   \\n \
+  - **Nonperturbative Methods for Determinant Operators**: He has developed \
+nonperturbative methods to study the correlation functions of determinant \
+operators, using techniques such as the Thermodynamic Bethe Ansatz (TBA). His \
+work has revealed a simpler integrability structure for three-point functions \
+involving determinant operators, allowing for more tractable computations.\\n \
+  \\n   - **Fishnet Models and Determinant Operators**: Vescovi has extended \
+the study of determinant operators to the fishnet limit of \
+\\\\(\\\\gamma\\\\)-deformed \\\\(\\\\mathcal{N}=4\\\\) SYM theory, where \
+integrability techniques such as the separation of variables (SoV) method and \
+quantum spectral curve (QSC) equations are applicable. His work has provided \
+new insights into the role of determinant operators in large-\\\\(N\\\\) \
+quantum field theories.\\n\\n---\\n\\n#### 5. **Random Matrix Models and Loop \
+Equations**\\n   Vescovi has also explored random matrix models and their \
+applications to supersymmetric gauge theories. His work on loop equations for \
+random eigenvalue ensembles has provided a non-perturbative framework for \
+studying models such as the Hermitian matrix model and \
+\\\\(\\\\beta\\\\)-ensembles. He has applied these techniques to compute \
+Wilson loops in \\\\(\\\\mathcal{N}=2^*\\\\) super-Yang-Mills theory, using \
+topological recursion and Pad\[EAcute] resummation techniques to extrapolate \
+results to strong coupling.\\n\\n---\\n\\n### Conclusion\\n\\nEdoardo \
+Vescovi's work spans a wide range of topics in theoretical physics, with a \
+particular focus on quantum integrability, lattice field theory, and \
+supersymmetric gauge theories. His contributions to the study of Wilson \
+loops, determinant operators, and quantum corrections in the AdS/CFT \
+correspondence have advanced the understanding of both perturbative and \
+non-perturbative aspects of gauge theory and string theory. His innovative \
+approaches to addressing challenges such as the sign problem in lattice \
+simulations and the computation of quantum corrections in integrable systems \
+have made significant impacts in the field.\"\>"], "Output",
+ CellChangeTimes->{{3.931176018491289*^9, 3.9311760351068897`*^9}, {
+   3.931176093477852*^9, 3.931176133776228*^9}, 3.9311766256063023`*^9, 
+   3.936173766286914*^9},
+ CellLabel->"Out[1068]=",
+ CellID->1788345,ExpressionUUID->"e1b56e59-e3cc-4afe-9a3e-cff0443b40d8"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Generalizations & Extensions", "ExampleSection",ExpressionUUID->
+   "4eb5e18e-49ff-40cd-9e8f-ac13ddb6ec51"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1257593418,ExpressionUUID->"0a68f512-0c57-472c-9605-5dce6e6decf9"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Options", "ExampleSection",ExpressionUUID->
+   "4d4f9404-2034-4497-9786-7529bc358a2e"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->885804959,ExpressionUUID->"3ebeeeee-cae6-4b63-b697-d6e3dbbfc71e"],
+
+Cell["ArXivExplainAuthor inherits the options of LLMSynthesize", "Text",
+ CellChangeTimes->{{3.936171393541012*^9, 3.936171426547337*^9}, {
+  3.936171639521174*^9, 3.936171647692415*^9}, {3.936171729017839*^9, 
+  3.9361717301602488`*^9}},
+ CellID->1414998946,ExpressionUUID->"2a779c8d-98a8-4457-b464-3b37c32f6156"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArXivExplainAuthor", "[", 
+  RowBox[{"\"\<Kevin Carlberg\>\"", ",", "\"\<cs.NA\>\"", ",", 
+   RowBox[{"LLMEvaluator", "->", 
+    RowBox[{"<|", 
+     RowBox[{"\"\<MaxTokens\>\"", "->", "100"}], "|>"}]}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.936171810129148*^9, 3.9361718314282217`*^9}},
+ CellLabel->"In[1067]:=",
+ CellID->1765365784,ExpressionUUID->"548bdaf8-148b-49be-b30a-3cf70f0da8ca"],
+
+Cell[BoxData["\<\"### Report on the Work of Kevin \
+Carlberg\\n\\n**Introduction:**\\nKevin Carlberg is a prominent researcher in \
+the field of computational science and engineering, with a particular focus \
+on reduced-order modeling (ROM), uncertainty quantification (UQ), and \
+efficient simulation techniques for large-scale, parameterized systems. His \
+work addresses the computational challenges posed by high-fidelity models \
+(HFMs) in real-time and many-query applications, such as design optimization, \
+control, and decision-making under uncertainty. Carlberg's\"\>"], "Output",
+ CellChangeTimes->{3.936172681945075*^9},
+ CellLabel->"Out[1067]=",
+ CellID->584892121,ExpressionUUID->"586124d4-a3a7-4d3f-9c6b-76721f311bd6"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Applications", "ExampleSection",ExpressionUUID->
+   "f44baf64-7b1f-493c-a2ae-f021c862ba0e"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->154106655,ExpressionUUID->"76a15893-87f1-4c17-89db-34c17e1dd1f7"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Properties & Relations", "ExampleSection",ExpressionUUID->
+   "e68e1dba-b19f-4d28-95e9-07a0fa63c0e1"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->205272303,ExpressionUUID->"18ceae95-9f29-494e-a8dc-36f5222bf2b5"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Possible Issues", "ExampleSection",ExpressionUUID->
+   "ee4b7ec4-e18b-454e-bbe2-fe574394cdfb"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1152859439,ExpressionUUID->"dca1c03c-4a8a-4c2b-8ccb-666a6564ee26"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Interactive Examples", "ExampleSection",ExpressionUUID->
+   "1c9a1993-a1de-49d3-8048-d1fb0d4d49b1"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1511128039,ExpressionUUID->"c3aca398-dc2f-47eb-b563-b57f2e0891ce"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Neat Examples", "ExampleSection",ExpressionUUID->
+   "8ef68459-281f-4120-93e3-e29368521975"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1387342051,ExpressionUUID->"da1fba84-3942-4aaa-8ea2-d9f4cd51db73"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Metadata", "MetadataSection",
+ CellID->1827895678,ExpressionUUID->"d7c60bbc-4aad-4d86-9421-f4e52a423f77"],
+
+Cell[TextData[{
+ "New in: ",
+ Cell["XX", "HistoryData",
+  CellTags->"New",ExpressionUUID->"249bc54f-7599-43d8-bd4f-4dda9f95808b"],
+ " | Modified in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Modified",ExpressionUUID->"98f80b2a-1c13-4ee3-9341-501db0f6f08f"],
+ " | Obsolete in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Obsolete",ExpressionUUID->
+  "a3cf4386-b45a-4a15-be86-ce22a52b439d"]
+}], "History",
+ CellID->1689089811,ExpressionUUID->"3fd4298d-07c6-4a77-8acb-c36ebf671a29"],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Categorization",
+ Cell[BoxData[
+  TemplateBox[{"Metadata", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Metadata such as page URI, context, and type of documentation page.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "d11449f1-f91f-45e1-9fe8-4dbfeb7687fc"]
+}], "CategorizationSection",
+ CellID->946123784,ExpressionUUID->"fa27f2ff-f290-4f55-9dd5-60101554156f"],
+
+Cell["Symbol", "Categorization",
+ CellLabel->"Entity Type",
+ CellID->1533515300,ExpressionUUID->"8c3195d4-4b76-4c22-96c9-2c3691d54d5e"],
+
+Cell["DanieleGregori/ArXivExplore", "Categorization",
+ CellLabel->"Paclet Name",
+ CellID->71099016,ExpressionUUID->"9549b2b0-c4bd-4395-b46c-17389ebf0a51"],
+
+Cell["DanieleGregori`ArXivExplore`", "Categorization",
+ CellLabel->"Context",
+ CellID->960254180,ExpressionUUID->"d3996ab9-c751-4fb2-be35-a509d66289e7"],
+
+Cell["DanieleGregori/ArXivExplore/ref/ArXivExplainAuthor", "Categorization",
+ CellLabel->"URI",
+ CellID->652396055,ExpressionUUID->"350e655a-13b1-4909-83e3-55f8a6c0efd8"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Keywords", "KeywordsSection",
+ CellID->1399360282,ExpressionUUID->"fde2ca0d-e00b-41f4-b3a6-8d6da09ef15b"],
+
+Cell["XXXX", "Keywords",
+ CellID->1954841277,ExpressionUUID->"fbd9b111-1f93-4b3a-b080-bbc4624c5e1f"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Syntax Templates", "TemplatesSection",
+ CellID->665027086,ExpressionUUID->"d0c80ec6-7f7a-4e92-b96d-2c81d5fe4146"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Additional Function Template",
+ CellID->1605335414,ExpressionUUID->"2e4028d3-91c8-468b-ab2f-e21bc89ddd5a"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Arguments Pattern",
+ CellID->2035245837,ExpressionUUID->"f3941872-0da4-4724-b3b8-afb6db5c7ee3"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Local Variables",
+ CellID->1257253043,ExpressionUUID->"8b5cb3a8-0e38-4d8c-bd67-c44f3f1ebece"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Color Equal Signs",
+ CellID->1560290868,ExpressionUUID->"559e2c5e-19b9-4bc7-a4ba-c52021f211a9"]
+}, Closed]]
+}, Open  ]]
+},
+WindowSize->{700, 770},
+WindowMargins->{{40, Automatic}, {Automatic, 0}},
+TaggingRules-><|"Paclet" -> "DanieleGregori/ArXivExplore"|>,
+CellContext->"Global`",
+FrontEndVersion->"14.1 for Mac OS X x86 (64-bit) (July 16, 2024)",
+StyleDefinitions->FrontEnd`FileName[{"Wolfram"}, "FunctionPageStylesExt.nb", 
+  CharacterEncoding -> "UTF-8"],
+ExpressionUUID->"8e24a7de-2c58-45ea-8d8d-248be7bd30ec"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{
+ "ExtendedExamples"->{
+  Cell[15965, 350, 488, 13, 56, "ExtendedExamplesSection",ExpressionUUID->"fe7e6976-f594-4821-a4e5-a5a3e3d0536a",
+   CellTags->"ExtendedExamples",
+   CellID->1865359613]}
+ }
+*)
+(*CellTagsIndex
+CellTagsIndex->{
+ {"ExtendedExamples", 31018, 670}
+ }
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 115, 1, 72, "ObjectName",ExpressionUUID->"af767f16-7b28-4627-8b2a-0a1793986c23",
+ CellID->862739249],
+Cell[698, 25, 2110, 49, 200, "Usage",ExpressionUUID->"969f11fe-009d-48e7-857f-83b3ab5ed424",
+ CellID->248973399]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2845, 79, 458, 13, 38, "SeeAlsoSection",ExpressionUUID->"a3ca9ca3-601a-46f0-a559-431b9454345c",
+ CellID->793253752],
+Cell[3306, 94, 1653, 42, 21, "SeeAlso",ExpressionUUID->"7626b2cf-169b-48e2-8858-d4bb5f7dbfa4",
+ CellID->637329288]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4996, 141, 436, 12, 39, "TechNotesSection",ExpressionUUID->"03f7e1e7-1eb9-4cfa-b2eb-56b8893ba090",
+ CellID->2092395827],
+Cell[5435, 155, 101, 1, 17, "Tutorials",ExpressionUUID->"2fa76369-4b62-4fcb-90f6-c68c3c299e5e",
+ CellID->1851944764]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5573, 161, 115, 1, 37, "MoreAboutSection",ExpressionUUID->"981fa8a1-2e0e-461b-9776-f449615febf4",
+ CellID->7668930],
+Cell[5691, 164, 99, 1, 17, "MoreAbout",ExpressionUUID->"5c94fb47-72af-464c-9973-41958a716092",
+ CellID->42687690]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5827, 170, 472, 13, 38, "RelatedLinksSection",ExpressionUUID->"84c284cc-6417-4689-8c30-c5b77e936b26",
+ CellID->192467732],
+Cell[6302, 185, 103, 1, 17, "RelatedLinks",ExpressionUUID->"bdd8e6fd-398d-47fd-9cbb-2bf008082295",
+ CellID->694799342]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6442, 191, 531, 14, 68, "ExamplesInitializationSection",ExpressionUUID->"ced6a45d-acf4-42f7-bff1-61fab09b08f6",
+ CellID->1623952255],
+Cell[6976, 207, 188, 3, 46, "ExampleInitialization",ExpressionUUID->"d33f70bf-d5f2-4985-b458-f2db5c710731",
+ CellID->1395880062]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[7201, 215, 443, 12, 70, "PrimaryExamplesSection",ExpressionUUID->"99f97794-64c4-4d2d-aeef-7d4984423243",
+ CellID->1444842206],
+Cell[CellGroupData[{
+Cell[7669, 231, 228, 4, 26, "Input",ExpressionUUID->"82cf6fa4-2ccd-4731-b635-bf1c7c88d802",
+ CellID->708426954],
+Cell[7900, 237, 8016, 107, 2570, "Output",ExpressionUUID->"e06363d1-fbd9-467b-9f95-c90904fabca7",
+ CellID->381349689]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[15965, 350, 488, 13, 56, "ExtendedExamplesSection",ExpressionUUID->"fe7e6976-f594-4821-a4e5-a5a3e3d0536a",
+ CellTags->"ExtendedExamples",
+ CellID->1865359613],
+Cell[CellGroupData[{
+Cell[16478, 367, 242, 5, 32, "ExampleSection",ExpressionUUID->"53d79fe5-9519-4d13-8dba-106c39ee5b71",
+ CellID->2132736785],
+Cell[CellGroupData[{
+Cell[16745, 376, 471, 9, 26, "Input",ExpressionUUID->"f41d320c-663e-47e6-93f8-c7f042ce79bf",
+ CellID->1797649154],
+Cell[17219, 387, 7159, 96, 2495, "Output",ExpressionUUID->"e1b56e59-e3cc-4afe-9a3e-cff0443b40d8",
+ CellID->1788345]
+}, Open  ]]
+}, Open  ]],
+Cell[24405, 487, 265, 5, 32, "ExampleSection",ExpressionUUID->"0a68f512-0c57-472c-9605-5dce6e6decf9",
+ CellID->1257593418],
+Cell[CellGroupData[{
+Cell[24695, 496, 243, 5, 20, "ExampleSection",ExpressionUUID->"3ebeeeee-cae6-4b63-b697-d6e3dbbfc71e",
+ CellID->885804959],
+Cell[24941, 503, 314, 4, 20, "Text",ExpressionUUID->"2a779c8d-98a8-4457-b464-3b37c32f6156",
+ CellID->1414998946],
+Cell[CellGroupData[{
+Cell[25280, 511, 415, 8, 44, "Input",ExpressionUUID->"548bdaf8-148b-49be-b30a-3cf70f0da8ca",
+ CellID->1765365784],
+Cell[25698, 521, 734, 10, 213, "Output",ExpressionUUID->"586124d4-a3a7-4d3f-9c6b-76721f311bd6",
+ CellID->584892121]
+}, Open  ]]
+}, Open  ]],
+Cell[26459, 535, 248, 5, 32, "ExampleSection",ExpressionUUID->"76a15893-87f1-4c17-89db-34c17e1dd1f7",
+ CellID->154106655],
+Cell[26710, 542, 258, 5, 20, "ExampleSection",ExpressionUUID->"18ceae95-9f29-494e-a8dc-36f5222bf2b5",
+ CellID->205272303],
+Cell[26971, 549, 252, 5, 20, "ExampleSection",ExpressionUUID->"dca1c03c-4a8a-4c2b-8ccb-666a6564ee26",
+ CellID->1152859439],
+Cell[27226, 556, 257, 5, 20, "ExampleSection",ExpressionUUID->"c3aca398-dc2f-47eb-b563-b57f2e0891ce",
+ CellID->1511128039],
+Cell[27486, 563, 250, 5, 20, "ExampleSection",ExpressionUUID->"da1fba84-3942-4aaa-8ea2-d9f4cd51db73",
+ CellID->1387342051]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[27773, 573, 111, 1, 71, "MetadataSection",ExpressionUUID->"d7c60bbc-4aad-4d86-9421-f4e52a423f77",
+ CellID->1827895678],
+Cell[27887, 576, 477, 12, 25, "History",ExpressionUUID->"3fd4298d-07c6-4a77-8acb-c36ebf671a29",
+ CellID->1689089811],
+Cell[CellGroupData[{
+Cell[28389, 592, 484, 13, 20, "CategorizationSection",ExpressionUUID->"fa27f2ff-f290-4f55-9dd5-60101554156f",
+ CellID->946123784],
+Cell[28876, 607, 135, 2, 35, "Categorization",ExpressionUUID->"8c3195d4-4b76-4c22-96c9-2c3691d54d5e",
+ CellID->1533515300],
+Cell[29014, 611, 154, 2, 35, "Categorization",ExpressionUUID->"9549b2b0-c4bd-4395-b46c-17389ebf0a51",
+ CellID->71099016],
+Cell[29171, 615, 152, 2, 35, "Categorization",ExpressionUUID->"d3996ab9-c751-4fb2-be35-a509d66289e7",
+ CellID->960254180],
+Cell[29326, 619, 170, 2, 35, "Categorization",ExpressionUUID->"350e655a-13b1-4909-83e3-55f8a6c0efd8",
+ CellID->652396055]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[29533, 626, 111, 1, 20, "KeywordsSection",ExpressionUUID->"fde2ca0d-e00b-41f4-b3a6-8d6da09ef15b",
+ CellID->1399360282],
+Cell[29647, 629, 100, 1, 70, "Keywords",ExpressionUUID->"fbd9b111-1f93-4b3a-b080-bbc4624c5e1f",
+ CellID->1954841277]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[29784, 635, 119, 1, 20, "TemplatesSection",ExpressionUUID->"d0c80ec6-7f7a-4e92-b96d-2c81d5fe4146",
+ CellID->665027086],
+Cell[29906, 638, 149, 2, 70, "Template",ExpressionUUID->"2e4028d3-91c8-468b-ab2f-e21bc89ddd5a",
+ CellID->1605335414],
+Cell[30058, 642, 138, 2, 70, "Template",ExpressionUUID->"f3941872-0da4-4724-b3b8-afb6db5c7ee3",
+ CellID->2035245837],
+Cell[30199, 646, 136, 2, 70, "Template",ExpressionUUID->"8b5cb3a8-0e38-4d8c-bd67-c44f3f1ebece",
+ CellID->1257253043],
+Cell[30338, 650, 138, 2, 70, "Template",ExpressionUUID->"559e2c5e-19b9-4bc7-a4ba-c52021f211a9",
+ CellID->1560290868]
+}, Closed]]
+}, Open  ]]
+}
+]
+*)
+
