@@ -3,7 +3,7 @@
 PacletObject[
   <|
     "Name" -> "DanieleGregori/ArXivExplore",
-    "Description" -> "High level tools for the deep data analysis of all research articles on arXiv",
+    "Description" -> "Tools for the deep data analysis of all research articles on arXiv",
     "Creator" -> "Daniele Gregori",
     "License" -> "MIT",
     "PublisherID" -> "DanieleGregori",
@@ -88,43 +88,43 @@ PacletObject[
         "Assets" -> {
           {
             "database-part-1",
-            "arxiv-database-2026-08-1.json"
+            "arxiv-dataset-2026-11-1.json"
           },
           {
             "database-part-2",
-            "arxiv-database-2026-08-2.json"
+            "arxiv-dataset-2026-11-2.json"
           },
           {
             "database-part-3",
-            "arxiv-database-2026-08-3.json"
+            "arxiv-dataset-2026-11-3.json"
           },
           {
             "database-part-4",
-            "arxiv-database-2026-08-4.json"
+            "arxiv-dataset-2026-11-4.json"
           },
           {
             "database-part-5",
-            "arxiv-database-2026-08-5.json"
+            "arxiv-dataset-2026-11-5.json"
           },
           {
             "database-part-6",
-            "arxiv-database-2026-08-6.json"
+            "arxiv-dataset-2026-11-6.json"
           },
           {
             "database-part-7",
-            "arxiv-database-2026-08-7.json"
+            "arxiv-dataset-2026-11-7.json"
           },
           {
             "database-part-8",
-            "arxiv-database-2026-08-8.json"
+            "arxiv-dataset-2026-11-8.json"
           },
           {
             "database-part-9",
-            "arxiv-database-2026-08-9.json"
+            "arxiv-dataset-2026-11-9.json"
           },
           {
             "database-part-10",
-            "arxiv-database-2026-08-10.json"
+            "arxiv-dataset-2026-11-10.json"
           }
         }
       }
