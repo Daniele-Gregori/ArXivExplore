@@ -1,8 +1,12 @@
+release-notes-claude/
 
+Assets/
 arxiv-database*.json
 *.paclet
 
 build/
+
+1.1.0/
 
 drafts/
 

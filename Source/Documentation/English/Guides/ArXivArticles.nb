@@ -242,14 +242,14 @@ Cell["\t", "GuideDelimiter",
 
 Cell[TextData[{
  Cell[BoxData[
-  ButtonBox["ArXivArticlesAuthor",
+  ButtonBox["ArXivAuthorArticles",
    BaseStyle->"Hyperlink",
    ButtonData->{
      URL["https://resources.wolframcloud.com/PacletRepository/resources/\
-DanieleGregori/ArXivExplore/ref/ArXivAuthor.html"], None},
+DanieleGregori/ArXivExplore/ref/ArXivAuthorArticles.html"], None},
    ButtonNote->
     "https://resources.wolframcloud.com/PacletRepository/resources/\
-DanieleGregori/ArXivExplore/ref/ArXivAuthor.html"]], "InlineGuideFunction",
+DanieleGregori/ArXivExplore/ref/ArXivAuthorArticles.html"]], "InlineGuideFunction",
   TaggingRules->{"PageType" -> "Function"},
   CellTags->"c5c6736a-1ff4-4e4e-8fcf-2d9846cbae62",ExpressionUUID->
   "9ac31408-362f-41e9-932c-30c25d81a3ae"],
@@ -261,14 +261,14 @@ DanieleGregori/ArXivExplore/ref/ArXivAuthor.html"]], "InlineGuideFunction",
 
 Cell[TextData[{
  Cell[BoxData[
-  ButtonBox["ArXivArticlesTrend",
+  ButtonBox["ArXivTrendArticles",
    BaseStyle->"Hyperlink",
    ButtonData->{
      URL["https://resources.wolframcloud.com/PacletRepository/resources/\
-DanieleGregori/ArXivExplore/ref/ArXivArticlesTrend.html"], None},
+DanieleGregori/ArXivExplore/ref/ArXivTrendArticles.html"], None},
    ButtonNote->
     "https://resources.wolframcloud.com/PacletRepository/resources/\
-DanieleGregori/ArXivExplore/ref/ArXivArticlesTrend.html"]], 
+DanieleGregori/ArXivExplore/ref/ArXivTrendArticles.html"]], 
   "InlineGuideFunction",
   TaggingRules->{"PageType" -> "Function"},
   CellTags->"c40ac8e4-27e1-4161-a8df-4d4f38357a23",ExpressionUUID->

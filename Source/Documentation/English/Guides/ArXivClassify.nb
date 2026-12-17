@@ -83,14 +83,14 @@ Cell["\t", "GuideDelimiter",
 
 Cell[TextData[{
  Cell[BoxData[
-  ButtonBox["ArXivClassifyAuthorNet",
+  ButtonBox["ArXivClassifyAuthorsNet",
    BaseStyle->"Hyperlink",
    ButtonData->{
      URL["https://resources.wolframcloud.com/PacletRepository/resources/\
-DanieleGregori/ArXivExplore/ref/ArXivClassifyAuthorNet.html"], None},
+DanieleGregori/ArXivExplore/ref/ArXivClassifyAuthorsNet.html"], None},
    ButtonNote->
     "https://resources.wolframcloud.com/PacletRepository/resources/\
-DanieleGregori/ArXivExplore/ref/ArXivClassifyAuthorNet.html"]], 
+DanieleGregori/ArXivExplore/ref/ArXivClassifyAuthorsNet.html"]], 
   "InlineGuideFunction",
   TaggingRules->{"PageType" -> "Function"},
   CellTags->"c5c6736a-1ff4-4e4e-8fcf-2d9846cbae62",ExpressionUUID->

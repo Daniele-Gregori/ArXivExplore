@@ -15,7 +15,7 @@ BeginPackage["DanieleGregori`ArXivExplore`"];
 (*Version*)
 
 
-versionPaclet="1.1.2";
+versionPaclet="1.1.2.1";
 
 
 dateDataset="2026-06";
@@ -733,7 +733,7 @@ dirDatabase=Which[
 				FileNameJoin[{$UserBasePacletsDirectory,"Repository","DanieleGregori__ArXivExplore-"<>versionPaclet,"Assets"}](*FileNameJoin[{ParentDirectory@NotebookDirectory[],"Assets"}]*),
 				
 				$MachineName==="MacBook-Pro-2019ii-of-Daniele-G",
-				FileNameJoin[{$HomeDirectory,"Documents","GitHub","ArXivExplore","code","releases",versionPaclet,"Assets"}]];
+				FileNameJoin[{$HomeDirectory,"Documents","GitHub","ArXivExplore","Source","Releases",versionPaclet,"Assets"}]];
 
 
 datasetLocal=
