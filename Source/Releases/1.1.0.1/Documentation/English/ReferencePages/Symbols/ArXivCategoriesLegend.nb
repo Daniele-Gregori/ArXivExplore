@@ -1,0 +1,1416 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     47815,       1408]
+NotebookOptionsPosition[     41066,       1260]
+NotebookOutlinePosition[     41857,       1286]
+CellTagsIndexPosition[     41777,       1281]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["ArXivCategoriesLegend", "ObjectName",
+ CellID->617330769,ExpressionUUID->"e8a59d11-e193-497c-b3c4-c89568664203"],
+
+Cell[TextData[{
+ Cell["   ", "ModInfo",ExpressionUUID->"7cee4de0-8af1-4307-a33f-03b93d1f5d47"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivCategoriesLegend",
+    BaseStyle->"Link",
+    ButtonData->
+     "paclet:DanieleGregoriArXivExplore/ref/ArXivCategoriesLegend"], "[", 
+   StyleBox["cat_String", "TI"], "]"}]], "InlineFormula",ExpressionUUID->
+  "3661cb6e-f2c2-4d3d-bfdf-8d59fb6b1e80"],
+ "\[LineSeparator]associates each primary category name with its full \
+description."
+}], "Usage",
+ CellChangeTimes->{{3.931063412545354*^9, 3.9310634180117273`*^9}},
+ CellID->984735926,ExpressionUUID->"04552e7a-bf31-4aa0-a459-b3bd41abb79b"],
+
+Cell["XXXX", "Notes",
+ CellID->1947724500,ExpressionUUID->"08bb2d1f-7d99-4b57-bb78-0ff7c6df5cab"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "See Also",
+ Cell[BoxData[
+  TemplateBox[{"SeeAlso", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related reference (function) pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "103a4f6b-1ae3-4187-a3eb-66a8cc26c116"]
+}], "SeeAlsoSection",
+ CellID->1312440279,ExpressionUUID->"82b2f8e4-2ab4-4d1d-a75e-9c21382e1932"],
+
+Cell[TextData[{
+ Cell[BoxData[
+  TagBox[
+   FrameBox["\<\"XXXX\"\>"],
+   "FunctionPlaceholder"]], "InlineSeeAlsoFunction",
+  TaggingRules->{"PageType" -> "Function"},ExpressionUUID->
+  "b8fb15c5-d9e8-416a-838c-cf6e59cfbf41"],
+ Cell[BoxData[
+  RowBox[{
+  Cell[TextData[StyleBox[
+   " \[FilledVerySmallSquare] ", "InlineSeparator"]],ExpressionUUID->
+    "158a5392-1b5d-45c3-8450-a3cc77c32a42"], 
+   DynamicModuleBox[{$CellContext`nbobj$$ = NotebookObject[
+    "49bc229f-2a47-493b-9e00-2a2fa7b64e51", 
+     "d29086f2-b32e-4585-988d-6cbed70d03bd"], $CellContext`cellobj$$ = 
+    CellObject[
+    "2e8819fd-d6ff-4d04-bde4-5b6bff3f28b7", 
+     "1cba559e-7df5-4b45-8b1a-852c89295c7c"]}, 
+    TemplateBox[{
+      GraphicsBox[{{
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         CircleBox[{0, 0}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{0, 0.62}, {0, -0.62}}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{-0.62, 0}, {0.62, 0}}]}}, 
+       ImagePadding -> {{1., 1.}, {2.4, 1.}}, ImageSize -> 16, 
+       PlotRange -> {{-1.06, 1.06}, {-1.06, 1.06}}, 
+       BaselinePosition -> (Center -> 
+        Center)], $CellContext`nbobj$$, $CellContext`cellobj$$},
+     "InlineListingAddButton"],
+    Initialization:>($CellContext`nbobj$$ = 
+      EvaluationNotebook[]; $CellContext`cellobj$$ = EvaluationCell[])]}]], 
+  "InlineListingAddButton",ExpressionUUID->
+  "2e8819fd-d6ff-4d04-bde4-5b6bff3f28b7"]
+}], "SeeAlso",
+ CellID->1379230816,ExpressionUUID->"5465d51e-e459-4638-999f-1f56864abd70"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Tech Notes",
+ Cell[BoxData[
+  TemplateBox[{"TechNotes", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Insert links to related tech notes.", "MoreInfoText"], BaseStyle -> 
+       "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "637020fa-2ee4-4711-a590-ad1a3588a13a"]
+}], "TechNotesSection",
+ CellID->793838794,ExpressionUUID->"8e1dc318-8932-42a7-8b4e-bd2c154d45be"],
+
+Cell["XXXX", "Tutorials",
+ CellID->1880195594,ExpressionUUID->"b842fb2f-efd1-4ce5-b54d-53b26b2d5b1d"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Related Guides", "MoreAboutSection",
+ CellID->225482753,ExpressionUUID->"9f106cb6-8c86-4b4f-9fad-6fd01cef5b9b"],
+
+Cell["XXXX", "MoreAbout",
+ CellID->1527476363,ExpressionUUID->"f8cef8dc-55a7-4bf0-8a47-b1999fc47131"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Related Links",
+ Cell[BoxData[
+  TemplateBox[{"RelatedLinks", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related page, including web pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "61bce764-95a3-455a-8b2e-64e40c4adac9"]
+}], "RelatedLinksSection",
+ CellID->1275716703,ExpressionUUID->"b346a0ba-7c8d-464f-8f42-bfdbbe85d597"],
+
+Cell["XXXX", "RelatedLinks",
+ CellID->493895673,ExpressionUUID->"5a19e97e-fe63-44e5-b12f-fdaaf33a079f"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Examples Initialization",
+ Cell[BoxData[
+  TemplateBox[{"ExamplesInitialization", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Input that is to be evaluated before any examples are run, e.g. \
+Needs[\[Ellipsis]].", "MoreInfoText"], BaseStyle -> "IFrameBox"]], 
+     "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "527bb3ae-5b78-432f-8f19-61a9cb6e3915"]
+}], "ExamplesInitializationSection",
+ CellID->880280456,ExpressionUUID->"03045524-6196-40a4-8c1a-67216946831c"],
+
+Cell[BoxData[
+ RowBox[{"Needs", "[", "\"\<DanieleGregori`ArXivExplore`\>\"", 
+  "]"}]], "ExampleInitialization",
+ CellID->858779809,ExpressionUUID->"25ed778f-512c-47d6-91d6-773cd40c893a"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[GridBox[{
+    {
+     StyleBox[
+      RowBox[{"Basic", " ", "Examples"}], "PrimaryExamplesSection"], 
+     ButtonBox[
+      RowBox[{
+       RowBox[{"More", " ", "Examples"}], " ", "\[RightTriangle]"}],
+      BaseStyle->"ExtendedExamplesLink",
+      ButtonData:>"ExtendedExamples"]}
+   }],
+  $Line = 0; Null]], "PrimaryExamplesSection",
+ CellID->274658376,ExpressionUUID->"ba481f21-613a-4a58-9f8a-10a8ae53ed6c"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArXivCategoriesLegend", "[", "\"\<cs.LG\>\"", "]"}]], "Input",
+ CellChangeTimes->{{3.9310634227583027`*^9, 3.931063428793417*^9}},
+ CellLabel->"In[30]:=",
+ CellID->1930418773,ExpressionUUID->"67afec81-6a24-49e0-9129-fb1ba6d79379"],
+
+Cell[BoxData["\<\"Machine Learning\"\>"], "Output",
+ CellChangeTimes->{3.931063429400281*^9, 3.931925920114273*^9},
+ CellLabel->"Out[30]=",
+ CellID->293576116,ExpressionUUID->"6bb1377b-740d-4170-9430-373031772e0b"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArXivCategoriesLegend", "[", "\"\<hep-th\>\"", "]"}]], "Input",
+ CellChangeTimes->{{3.9310634324087467`*^9, 3.931063443925909*^9}},
+ CellLabel->"In[96]:=",
+ CellID->910629697,ExpressionUUID->"884eb1a2-2ff2-49b9-8f1f-177b9148624b"],
+
+Cell[BoxData["\<\"High Energy Physics - Theory\"\>"], "Output",
+ CellChangeTimes->{3.931063444431369*^9},
+ CellLabel->"Out[96]=",
+ CellID->1580238134,ExpressionUUID->"79f88157-c954-4933-adfe-87a50529c7e2"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "More Examples",
+ Cell[BoxData[
+  TemplateBox[{"MoreExamples", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Extended examples in standardized sections.", "MoreInfoText"], 
+       BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "4baa8eeb-92cd-4929-ab3a-a068eb5e4923"]
+}], "ExtendedExamplesSection",
+ CellTags->"ExtendedExamples",
+ CellID->1240968029,ExpressionUUID->"d1cf3f22-8cd6-4aa1-978a-6168bb90d40f"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Scope", "ExampleSection",ExpressionUUID->
+   "8c19c3f2-d2b0-454e-b6f3-dd7d45410294"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->588483739,ExpressionUUID->"8ec16b3a-d252-423b-945e-729f7497c856"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"KeyMap", "[", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"Column", "[", 
+      RowBox[{"{", 
+       RowBox[{"#1", ",", 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{"\"\<(\>\"", "<>", 
+           RowBox[{"ArXivCategoriesLegend", "[", "#1", "]"}]}], ")"}], "<>", 
+         "\"\<)\>\""}]}], "}"}], "]"}], "&"}], ",", 
+    RowBox[{"ArXivCategoriesTop", "[", "80", "]"}]}], "]"}], "//", 
+  RowBox[{
+   RowBox[{"Magnify", "[", 
+    RowBox[{
+     RowBox[{"TableForm", "[", 
+      RowBox[{"List", "@@@", 
+       RowBox[{"Normal", "[", "#1", "]"}]}], "]"}], ",", "0.8`"}], "]"}], 
+   "&"}]}]], "Input",
+ CellChangeTimes->{{3.929687617256425*^9, 3.929687617299914*^9}, {
+  3.929701209629996*^9, 3.92970147177649*^9}, {3.9300990853385344`*^9, 
+  3.930099092237607*^9}, {3.931063521529625*^9, 3.931063542441023*^9}},
+ CellLabel->"In[31]:=",
+ CellID->533384323,ExpressionUUID->"a5bae7ef-64d5-4676-9cb7-a628831795da"],
+
+Cell[BoxData[
+ StyleBox[
+  TagBox[GridBox[{
+     {
+      TagBox[GridBox[{
+         {"\<\"hep-ph\"\>"},
+         {"\<\"(High Energy Physics - Phenomenology)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "132393"},
+     {
+      TagBox[GridBox[{
+         {"\<\"quant-ph\"\>"},
+         {"\<\"(Quantum Physics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "109382"},
+     {
+      TagBox[GridBox[{
+         {"\<\"hep-th\"\>"},
+         {"\<\"(High Energy Physics - Theory)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "105411"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.CV\"\>"},
+         {"\<\"(Computer Vision and Pattern Recognition)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "98878"},
+     {
+      TagBox[GridBox[{
+         {"\<\"astro-ph\"\>"},
+         {"\<\"(Astrophysics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "94246"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.LG\"\>"},
+         {"\<\"(Machine Learning)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "87140"},
+     {
+      TagBox[GridBox[{
+         {"\<\"gr-qc\"\>"},
+         {"\<\"(General Relativity and Quantum Cosmology)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "63553"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cond-mat.mes-hall\"\>"},
+         {"\<\"(Mesoscale and Nanoscale Physics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "63079"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cond-mat.mtrl-sci\"\>"},
+         {"\<\"(Materials Science)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "60395"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.CL\"\>"},
+         {"\<\"(Computation and Language)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "51122"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.AP\"\>"},
+         {"\<\"(Analysis of PDEs)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "48560"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cond-mat.str-el\"\>"},
+         {"\<\"(Strongly Correlated Electrons)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "47798"},
+     {
+      TagBox[GridBox[{
+         {"\<\"astro-ph.GA\"\>"},
+         {"\<\"(Astrophysics of Galaxies)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "46133"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.CO\"\>"},
+         {"\<\"(Combinatorics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "44959"},
+     {
+      TagBox[GridBox[{
+         {"\<\"astro-ph.SR\"\>"},
+         {"\<\"(Solar and Stellar Astrophysics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "42908"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cond-mat.stat-mech\"\>"},
+         {"\<\"(Statistical Mechanics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "40513"},
+     {
+      TagBox[GridBox[{
+         {"\<\"astro-ph.CO\"\>"},
+         {"\<\"(Cosmology and Nongalactic Astrophysics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "39912"},
+     {
+      TagBox[GridBox[{
+         {"\<\"astro-ph.HE\"\>"},
+         {"\<\"(High Energy Astrophysical Phenomena)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "39086"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.PR\"\>"},
+         {"\<\"(Probability)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "38681"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.AG\"\>"},
+         {"\<\"(Algebraic Geometry)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "35588"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.IT\"\>"},
+         {"\<\"(Information Theory)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "35355"},
+     {
+      TagBox[GridBox[{
+         {"\<\"nucl-th\"\>"},
+         {"\<\"(Nuclear Theory)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "33304"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.NT\"\>"},
+         {"\<\"(Number Theory)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "32116"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math-ph\"\>"},
+         {"\<\"(Mathematical Physics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "31642"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cond-mat.supr-con\"\>"},
+         {"\<\"(Superconductivity)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "31362"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.OC\"\>"},
+         {"\<\"(Optimization and Control)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "31296"},
+     {
+      TagBox[GridBox[{
+         {"\<\"physics.optics\"\>"},
+         {"\<\"(Optics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "29041"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.DG\"\>"},
+         {"\<\"(Differential Geometry)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "28796"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.NA\"\>"},
+         {"\<\"(Numerical Analysis)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "28452"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cond-mat.soft\"\>"},
+         {"\<\"(Soft Condensed Matter)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "27977"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.RO\"\>"},
+         {"\<\"(Robotics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "24035"},
+     {
+      TagBox[GridBox[{
+         {"\<\"hep-ex\"\>"},
+         {"\<\"(High Energy Physics - Experiment)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "23066"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.DS\"\>"},
+         {"\<\"(Dynamical Systems)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "22491"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.CR\"\>"},
+         {"\<\"(Cryptography and Security)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "22356"},
+     {
+      TagBox[GridBox[{
+         {"\<\"astro-ph.EP\"\>"},
+         {"\<\"(Earth and Planetary Astrophysics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "22214"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.AI\"\>"},
+         {"\<\"(Artificial Intelligence)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "22072"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.FA\"\>"},
+         {"\<\"(Functional Analysis)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "19814"},
+     {
+      TagBox[GridBox[{
+         {"\<\"stat.ME\"\>"},
+         {"\<\"(Methodology)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "19440"},
+     {
+      TagBox[GridBox[{
+         {"\<\"physics.flu-dyn\"\>"},
+         {"\<\"(Fluid Dynamics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "18969"},
+     {
+      TagBox[GridBox[{
+         {"\<\"hep-lat\"\>"},
+         {"\<\"(High Energy Physics - Lattice)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "17938"},
+     {
+      TagBox[GridBox[{
+         {"\<\"astro-ph.IM\"\>"},
+         {"\<\"(Instrumentation and Methods for Astrophysics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "17888"},
+     {
+      TagBox[GridBox[{
+         {"\<\"stat.ML\"\>"},
+         {"\<\"(Machine Learning)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "16700"},
+     {
+      TagBox[GridBox[{
+         {"\<\"eess.SP\"\>"},
+         {"\<\"(Signal Processing)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "15970"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.NI\"\>"},
+         {"\<\"(Networking and Internet Architecture)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "15925"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.GT\"\>"},
+         {"\<\"(Geometric Topology)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "15483"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.DS\"\>"},
+         {"\<\"(Data Structures and Algorithms)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "15389"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.CA\"\>"},
+         {"\<\"(Classical Analysis and ODEs)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "15057"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.RT\"\>"},
+         {"\<\"(Representation Theory)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "15037"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.ST\"\>"},
+         {"\<\"(Statistics Theory)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}
+         ],
+       "Column"], "14528"},
+     {
+      TagBox[GridBox[{
+         {"\<\"eess.IV\"\>"},
+         {"\<\"(Image and Video Processing)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "14460"},
+     {
+      TagBox[GridBox[{
+         {"\<\"physics.ins-det\"\>"},
+         {"\<\"(Instrumentation and Detectors)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "14172"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.GR\"\>"},
+         {"\<\"(Group Theory)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "14032"},
+     {
+      TagBox[GridBox[{
+         {"\<\"eess.SY\"\>"},
+         {"\<\"(Systems and Control)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "13716"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cond-mat.quant-gas\"\>"},
+         {"\<\"(Quantum Gases)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "13677"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.SE\"\>"},
+         {"\<\"(Software Engineering)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "13342"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.DC\"\>"},
+         {"\<\"(Distributed, Parallel, and Cluster Computing)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "13197"},
+     {
+      TagBox[GridBox[{
+         {"\<\"physics.soc-ph\"\>"},
+         {"\<\"(Physics and Society)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "12400"},
+     {
+      TagBox[GridBox[{
+         {"\<\"physics.atom-ph\"\>"},
+         {"\<\"(Atomic Physics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "12259"},
+     {
+      TagBox[GridBox[{
+         {"\<\"physics.chem-ph\"\>"},
+         {"\<\"(Chemical Physics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "11598"},
+     {
+      TagBox[GridBox[{
+         {"\<\"nucl-ex\"\>"},
+         {"\<\"(Nuclear Experiment)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "11583"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cond-mat.dis-nn\"\>"},
+         {"\<\"(Disordered Systems and Neural Networks)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "11516"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cond-mat\"\>"},
+         {"\<\"(Condensed Matter)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "11357"},
+     {
+      TagBox[GridBox[{
+         {"\<\"physics.plasm-ph\"\>"},
+         {"\<\"(Plasma Physics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "11190"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.HC\"\>"},
+         {"\<\"(Human-Computer Interaction)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "10957"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.RA\"\>"},
+         {"\<\"(Rings and Algebras)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "10754"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.CY\"\>"},
+         {"\<\"(Computers and Society)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "10440"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.CV\"\>"},
+         {"\<\"(Complex Variables)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "10402"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.LO\"\>"},
+         {"\<\"(Logic in Computer Science)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "10335"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.IR\"\>"},
+         {"\<\"(Information Retrieval)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "10134"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.SI\"\>"},
+         {"\<\"(Social and Information Networks)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "9982"},
+     {
+      TagBox[GridBox[{
+         {"\<\"physics.app-ph\"\>"},
+         {"\<\"(Applied Physics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "9655"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.LO\"\>"},
+         {"\<\"(Logic)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "9598"},
+     {
+      TagBox[GridBox[{
+         {"\<\"stat.AP\"\>"},
+         {"\<\"(Applications)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "9063"},
+     {
+      TagBox[GridBox[{
+         {"\<\"physics.gen-ph\"\>"},
+         {"\<\"(General Physics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "8997"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.QA\"\>"},
+         {"\<\"(Quantum Algebra)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "8898"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.AT\"\>"},
+         {"\<\"(Algebraic Topology)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "8811"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.AC\"\>"},
+         {"\<\"(Commutative Algebra)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "8362"},
+     {
+      TagBox[GridBox[{
+         {"\<\"math.OA\"\>"},
+         {"\<\"(Operator Algebras)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "8003"},
+     {
+      TagBox[GridBox[{
+         {"\<\"physics.comp-ph\"\>"},
+         {"\<\"(Computational Physics)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "7715"},
+     {
+      TagBox[GridBox[{
+         {"\<\"cs.GT\"\>"},
+         {"\<\"(Computer Science and Game Theory)\"\>"}
+        },
+        DefaultBaseStyle->"Column",
+        GridBoxAlignment->{"Columns" -> {{Left}}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Column"], "7418"}
+    },
+    GridBoxAlignment->{"Columns" -> {{Left}}, "Rows" -> {{Baseline}}},
+    GridBoxSpacings->{"Columns" -> {
+        Offset[0.27999999999999997`], {
+         Offset[2.0999999999999996`]}, 
+        Offset[0.27999999999999997`]}, "Rows" -> {
+        Offset[0.2], {
+         Offset[0.4]}, 
+        Offset[0.2]}}],
+   Function[BoxForm`e$, 
+    TableForm[BoxForm`e$]]],
+  StripOnInput->False,
+  Magnification->0.8 Inherited]], "Output",
+ CellChangeTimes->{
+  3.929701219035767*^9, {3.929701254907476*^9, 3.92970127271462*^9}, {
+   3.929701324629034*^9, 3.929701350114805*^9}, {3.929701391347494*^9, 
+   3.929701409684798*^9}, {3.929701449128632*^9, 3.929701476725128*^9}, {
+   3.930099063023444*^9, 3.930099092693614*^9}, 3.93025935480474*^9, {
+   3.93106353419851*^9, 3.931063546686489*^9}, 3.93192593123356*^9},
+ CellLabel->"Out[31]=",
+ CellID->1040930563,ExpressionUUID->"5d2310b0-18ac-4e68-8108-d4283bbd4bcf"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Generalizations & Extensions", "ExampleSection",ExpressionUUID->
+   "0c521741-5908-456b-a38e-6fa9e3a4710a"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1484006938,ExpressionUUID->"bec4e006-35c9-42b6-97c4-eeace272e9c1"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Options", "ExampleSection",ExpressionUUID->
+   "42ee242f-b07b-4c87-8ed2-256e2b9826dc"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->829530708,ExpressionUUID->"f95936f8-d8f0-4be9-aa0d-589190e096c7"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "XXXX", "ExampleSubsection",ExpressionUUID->
+   "250a24dd-169c-4a92-b8dd-7a7a59e8b543"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->458773032,ExpressionUUID->"05279fe5-3272-4abe-bb95-af6df7e46eb9"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "XXXX", "ExampleSubsection",ExpressionUUID->
+   "2f216f61-3cb0-4f6e-9a08-944236270c3f"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->1132056094,ExpressionUUID->"252eb70f-89a7-48ac-8fac-ba871ebcac68"]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Applications", "ExampleSection",ExpressionUUID->
+   "f841f59f-8e02-4093-83ad-55d6ab90ba1d"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1909143085,ExpressionUUID->"7423214c-bcf3-4c9a-aeef-4661a1964a46"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Properties & Relations", "ExampleSection",ExpressionUUID->
+   "727e7c9f-b8f0-4c53-843f-c824324abec8"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1414659768,ExpressionUUID->"bbbba5ca-4459-4683-ab84-55c388c30fbd"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Possible Issues", "ExampleSection",ExpressionUUID->
+   "70a34718-f62e-445c-807e-360cb659de6b"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1395264839,ExpressionUUID->"a43b152c-8584-4212-b13f-13cb38e1dd1f"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Interactive Examples", "ExampleSection",ExpressionUUID->
+   "39778f06-c659-482a-9ea7-d7d63a89c0dd"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1842207480,ExpressionUUID->"4271cf35-281f-47a9-a906-9a9b40b10b3f"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Neat Examples", "ExampleSection",ExpressionUUID->
+   "aee34d52-569a-4b96-aab7-632674449497"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1709377561,ExpressionUUID->"958d9c8e-fcbd-424e-830c-215b1134b675"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Metadata", "MetadataSection",
+ CellID->472438161,ExpressionUUID->"72341595-6de6-4901-8faa-d2185cf7fd55"],
+
+Cell[TextData[{
+ "New in: ",
+ Cell["XX", "HistoryData",
+  CellTags->"New",ExpressionUUID->"ea2640c2-cf22-4466-865c-5f8077389f37"],
+ " | Modified in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Modified",ExpressionUUID->"2c866be7-9665-4758-9304-6324dcab987e"],
+ " | Obsolete in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Obsolete",ExpressionUUID->
+  "4b50e309-bfe1-4a53-8bbe-5e4f413791b4"]
+}], "History",
+ CellID->1021128968,ExpressionUUID->"85e5e089-81f7-4890-b348-22005ef243a4"],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Categorization",
+ Cell[BoxData[
+  TemplateBox[{"Metadata", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Metadata such as page URI, context, and type of documentation page.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "77b5382b-8f6b-4c07-80e9-72129812276b"]
+}], "CategorizationSection",
+ CellID->1572741999,ExpressionUUID->"14a46528-241f-4da5-826d-3349e6cc9d2e"],
+
+Cell["Symbol", "Categorization",
+ CellLabel->"Entity Type",
+ CellID->1846049917,ExpressionUUID->"45a92d56-49f7-4c21-a9f1-1703ab4abab0"],
+
+Cell["DanieleGregori/ArXivExplore", "Categorization",
+ CellLabel->"Paclet Name",
+ CellID->686083714,ExpressionUUID->"6aa778bd-af4c-4891-887b-f3f2b333b94c"],
+
+Cell["DanieleGregori`ArXivExplore`", "Categorization",
+ CellLabel->"Context",
+ CellID->1169280455,ExpressionUUID->"c60e9da9-2a2e-4c32-a54f-4894390ff974"],
+
+Cell["DanieleGregori/ArXivExplore/ref/ArXivCategoriesLegend", "Categorization",
+ CellLabel->"URI",
+ CellID->473753488,ExpressionUUID->"fdc8ae29-dc8c-425e-8172-ce007fe4a534"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Keywords", "KeywordsSection",
+ CellID->2081604447,ExpressionUUID->"8b477544-8918-48d3-976f-1e315a257e92"],
+
+Cell["XXXX", "Keywords",
+ CellID->869847452,ExpressionUUID->"85538b12-333a-4a55-851c-3b5d4f3b7795"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Syntax Templates", "TemplatesSection",
+ CellID->1604940635,ExpressionUUID->"b1083c4c-7a80-462c-8f16-aee3373e6b83"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Additional Function Template",
+ CellID->1842646125,ExpressionUUID->"74779624-d8be-4eed-907c-897e737db823"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Arguments Pattern",
+ CellID->491749488,ExpressionUUID->"a9e27496-6036-4965-9a3d-856a5f7bb189"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Local Variables",
+ CellID->1316571160,ExpressionUUID->"5775b1f6-6681-4bf0-9296-68bca750ff9d"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Color Equal Signs",
+ CellID->2087471079,ExpressionUUID->"070510b0-388d-4bda-8061-1a2888c74992"]
+}, Closed]]
+}, Open  ]]
+},
+WindowSize->{700, 770},
+WindowMargins->{{5, Automatic}, {Automatic, 0}},
+TaggingRules-><|"Paclet" -> "DanieleGregori/ArXivExplore"|>,
+CellContext->"Global`",
+FrontEndVersion->"14.0 for Mac OS X x86 (64-bit) (December 12, 2023)",
+StyleDefinitions->FrontEnd`FileName[{"Wolfram"}, "FunctionPageStylesExt.nb", 
+  CharacterEncoding -> "UTF-8"],
+ExpressionUUID->"a70e835c-0043-4d5d-b96c-5c4faae93b1f"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{
+ "ExtendedExamples"->{
+  Cell[7317, 228, 488, 13, 58, "ExtendedExamplesSection",ExpressionUUID->"d1cf3f22-8cd6-4aa1-978a-6168bb90d40f",
+   CellTags->"ExtendedExamples",
+   CellID->1240968029]}
+ }
+*)
+(*CellTagsIndex
+CellTagsIndex->{
+ {"ExtendedExamples", 41583, 1274}
+ }
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 118, 1, 74, "ObjectName",ExpressionUUID->"e8a59d11-e193-497c-b3c4-c89568664203",
+ CellID->617330769],
+Cell[701, 25, 633, 14, 80, "Usage",ExpressionUUID->"04552e7a-bf31-4aa0-a459-b3bd41abb79b",
+ CellID->984735926],
+Cell[1337, 41, 97, 1, 27, "Notes",ExpressionUUID->"08bb2d1f-7d99-4b57-bb78-0ff7c6df5cab",
+ CellID->1947724500]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1471, 47, 459, 13, 40, "SeeAlsoSection",ExpressionUUID->"82b2f8e4-2ab4-4d1d-a75e-9c21382e1932",
+ CellID->1312440279],
+Cell[1933, 62, 1654, 42, 26, "SeeAlso",ExpressionUUID->"5465d51e-e459-4638-999f-1f56864abd70",
+ CellID->1379230816]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3624, 109, 435, 12, 41, "TechNotesSection",ExpressionUUID->"8e1dc318-8932-42a7-8b4e-bd2c154d45be",
+ CellID->793838794],
+Cell[4062, 123, 101, 1, 19, "Tutorials",ExpressionUUID->"b842fb2f-efd1-4ce5-b54d-53b26b2d5b1d",
+ CellID->1880195594]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4200, 129, 117, 1, 40, "MoreAboutSection",ExpressionUUID->"9f106cb6-8c86-4b4f-9fad-6fd01cef5b9b",
+ CellID->225482753],
+Cell[4320, 132, 101, 1, 19, "MoreAbout",ExpressionUUID->"f8cef8dc-55a7-4bf0-8a47-b1999fc47131",
+ CellID->1527476363]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4458, 138, 473, 13, 40, "RelatedLinksSection",ExpressionUUID->"b346a0ba-7c8d-464f-8f42-bfdbbe85d597",
+ CellID->1275716703],
+Cell[4934, 153, 103, 1, 19, "RelatedLinks",ExpressionUUID->"5a19e97e-fe63-44e5-b12f-fdaaf33a079f",
+ CellID->493895673]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5074, 159, 530, 14, 70, "ExamplesInitializationSection",ExpressionUUID->"03045524-6196-40a4-8c1a-67216946831c",
+ CellID->880280456],
+Cell[5607, 175, 187, 3, 47, "ExampleInitialization",ExpressionUUID->"25ed778f-512c-47d6-91d6-773cd40c893a",
+ CellID->858779809]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5831, 183, 442, 12, 73, "PrimaryExamplesSection",ExpressionUUID->"ba481f21-613a-4a58-9f8a-10a8ae53ed6c",
+ CellID->274658376],
+Cell[CellGroupData[{
+Cell[6298, 199, 254, 4, 27, "Input",ExpressionUUID->"67afec81-6a24-49e0-9129-fb1ba6d79379",
+ CellID->1930418773],
+Cell[6555, 205, 214, 3, 26, "Output",ExpressionUUID->"6bb1377b-740d-4170-9430-373031772e0b",
+ CellID->293576116]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6806, 213, 254, 4, 27, "Input",ExpressionUUID->"884eb1a2-2ff2-49b9-8f1f-177b9148624b",
+ CellID->910629697],
+Cell[7063, 219, 205, 3, 26, "Output",ExpressionUUID->"79f88157-c954-4933-adfe-87a50529c7e2",
+ CellID->1580238134]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[7317, 228, 488, 13, 58, "ExtendedExamplesSection",ExpressionUUID->"d1cf3f22-8cd6-4aa1-978a-6168bb90d40f",
+ CellTags->"ExtendedExamples",
+ CellID->1240968029],
+Cell[CellGroupData[{
+Cell[7830, 245, 241, 5, 35, "ExampleSection",ExpressionUUID->"8ec16b3a-d252-423b-945e-729f7497c856",
+ CellID->588483739],
+Cell[CellGroupData[{
+Cell[8096, 254, 948, 25, 47, "Input",ExpressionUUID->"a5bae7ef-64d5-4676-9cb7-a628831795da",
+ CellID->533384323],
+Cell[9047, 281, 26894, 823, 2329, "Output",ExpressionUUID->"5d2310b0-18ac-4e68-8108-d4283bbd4bcf",
+ CellID->1040930563]
+}, Open  ]]
+}, Open  ]],
+Cell[35968, 1108, 265, 5, 35, "ExampleSection",ExpressionUUID->"bec4e006-35c9-42b6-97c4-eeace272e9c1",
+ CellID->1484006938],
+Cell[CellGroupData[{
+Cell[36258, 1117, 243, 5, 23, "ExampleSection",ExpressionUUID->"f95936f8-d8f0-4be9-aa0d-589190e096c7",
+ CellID->829530708],
+Cell[36504, 1124, 246, 5, 26, "ExampleSubsection",ExpressionUUID->"05279fe5-3272-4abe-bb95-af6df7e46eb9",
+ CellID->458773032],
+Cell[36753, 1131, 247, 5, 22, "ExampleSubsection",ExpressionUUID->"252eb70f-89a7-48ac-8fac-ba871ebcac68",
+ CellID->1132056094]
+}, Open  ]],
+Cell[37015, 1139, 249, 5, 35, "ExampleSection",ExpressionUUID->"7423214c-bcf3-4c9a-aeef-4661a1964a46",
+ CellID->1909143085],
+Cell[37267, 1146, 259, 5, 23, "ExampleSection",ExpressionUUID->"bbbba5ca-4459-4683-ab84-55c388c30fbd",
+ CellID->1414659768],
+Cell[37529, 1153, 252, 5, 23, "ExampleSection",ExpressionUUID->"a43b152c-8584-4212-b13f-13cb38e1dd1f",
+ CellID->1395264839],
+Cell[37784, 1160, 257, 5, 23, "ExampleSection",ExpressionUUID->"4271cf35-281f-47a9-a906-9a9b40b10b3f",
+ CellID->1842207480],
+Cell[38044, 1167, 250, 5, 23, "ExampleSection",ExpressionUUID->"958d9c8e-fcbd-424e-830c-215b1134b675",
+ CellID->1709377561]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[38331, 1177, 110, 1, 72, "MetadataSection",ExpressionUUID->"72341595-6de6-4901-8faa-d2185cf7fd55",
+ CellID->472438161],
+Cell[38444, 1180, 477, 12, 26, "History",ExpressionUUID->"85e5e089-81f7-4890-b348-22005ef243a4",
+ CellID->1021128968],
+Cell[CellGroupData[{
+Cell[38946, 1196, 485, 13, 21, "CategorizationSection",ExpressionUUID->"14a46528-241f-4da5-826d-3349e6cc9d2e",
+ CellID->1572741999],
+Cell[39434, 1211, 135, 2, 35, "Categorization",ExpressionUUID->"45a92d56-49f7-4c21-a9f1-1703ab4abab0",
+ CellID->1846049917],
+Cell[39572, 1215, 155, 2, 35, "Categorization",ExpressionUUID->"6aa778bd-af4c-4891-887b-f3f2b333b94c",
+ CellID->686083714],
+Cell[39730, 1219, 153, 2, 35, "Categorization",ExpressionUUID->"c60e9da9-2a2e-4c32-a54f-4894390ff974",
+ CellID->1169280455],
+Cell[39886, 1223, 173, 2, 35, "Categorization",ExpressionUUID->"fdc8ae29-dc8c-425e-8172-ce007fe4a534",
+ CellID->473753488]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[40096, 1230, 111, 1, 21, "KeywordsSection",ExpressionUUID->"8b477544-8918-48d3-976f-1e315a257e92",
+ CellID->2081604447],
+Cell[40210, 1233, 99, 1, 70, "Keywords",ExpressionUUID->"85538b12-333a-4a55-851c-3b5d4f3b7795",
+ CellID->869847452]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[40346, 1239, 120, 1, 21, "TemplatesSection",ExpressionUUID->"b1083c4c-7a80-462c-8f16-aee3373e6b83",
+ CellID->1604940635],
+Cell[40469, 1242, 149, 2, 70, "Template",ExpressionUUID->"74779624-d8be-4eed-907c-897e737db823",
+ CellID->1842646125],
+Cell[40621, 1246, 137, 2, 70, "Template",ExpressionUUID->"a9e27496-6036-4965-9a3d-856a5f7bb189",
+ CellID->491749488],
+Cell[40761, 1250, 136, 2, 70, "Template",ExpressionUUID->"5775b1f6-6681-4bf0-9296-68bca750ff9d",
+ CellID->1316571160],
+Cell[40900, 1254, 138, 2, 70, "Template",ExpressionUUID->"070510b0-388d-4bda-8061-1a2888c74992",
+ CellID->2087471079]
+}, Closed]]
+}, Open  ]]
+}
+]
+*)
+
