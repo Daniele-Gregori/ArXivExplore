@@ -1,0 +1,869 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.1' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     38502,        861]
+NotebookOptionsPosition[     32202,        725]
+NotebookOutlinePosition[     32989,        751]
+CellTagsIndexPosition[     32910,        746]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["ArXivAbstractsWordNeighboursTrend", "ObjectName",
+ CellID->348225077,ExpressionUUID->"be5738cc-89aa-4e67-bab8-e553383b34ad"],
+
+Cell[TextData[{
+ Cell["   ", "ModInfo",ExpressionUUID->"ef603615-03e2-40b5-96da-2d6f98eea75b"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivAbstractsWordNeighboursTrend",
+    BaseStyle->"Link",
+    ButtonData->
+     "paclet:DanieleGregoriArXivExplore/ref/\
+ArXivAbstractsWordNeighboursTrend"], "[", 
+   RowBox[{
+    StyleBox["cat", "TI"], ",", 
+    RowBox[{
+     StyleBox["n_Integer", "TI"], ":", "2"}], ",", 
+    RowBox[{
+     StyleBox["cut_Integer", "TI"], ":", "100"}], ",", 
+    RowBox[{
+     StyleBox["int_", "TI"], ":", "\"\<Month\>\""}]}], "]"}]], 
+  "InlineFormula",ExpressionUUID->"ac41cb88-7c72-49bd-bfa1-f2f8ae92f0eb"],
+ "\[LineSeparator]returns all most frequent 'n'-neighbour words in cleaned \
+abstracts of a given category 'cat',as an association with its dates of \
+resolution 'int',up to a cut-off 'cut'; \n",
+ Cell["   ", "ModInfo",ExpressionUUID->"004cb3d0-3456-4bb9-b991-5fce1651cb87"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivAbstractsWordNeighboursTrend",
+    BaseStyle->"Link",
+    ButtonData->
+     "paclet:DanieleGregoriArXivExplore/ref/\
+ArXivAbstractsWordNeighboursTrend"], "[", 
+   RowBox[{
+    StyleBox["cat", "TI"], ",", 
+    StyleBox["wordNeigh_String", "TI"], ",", 
+    RowBox[{
+     StyleBox["cut_Integer", "TI"], ":", "100"}], ",", 
+    RowBox[{
+     StyleBox["int_", "TI"], ":", "\"\<Month\>\""}]}], "]"}]], 
+  "InlineFormula",ExpressionUUID->"93bd7b15-7c7e-47ec-9c4b-4469ad733d41"],
+ "\[LineSeparator]all total occurrences of neighbour words 'wordNeigh' in \
+abstracts of a given category 'cat', as an association with its dates of \
+resolution 'int', using a cut-off 'cut'."
+}], "Usage",
+ CellChangeTimes->{{3.931932772043586*^9, 3.931932772093699*^9}, {
+   3.9319328809005203`*^9, 3.9319328809006147`*^9}, 3.931935998756228*^9, {
+   3.931936275926341*^9, 3.9319362772274323`*^9}},
+ CellID->725931064,ExpressionUUID->"29edfcc0-660f-47be-b332-13b4347385f5"],
+
+Cell["The following options can be given: ", "Notes",
+ CellID->868794041,ExpressionUUID->"36de39d5-f847-4f6d-a86e-bc28f4d8b972"],
+
+Cell[BoxData[GridBox[{
+   {Cell["   ", "ModInfo",ExpressionUUID->
+     "359b53e1-dd79-4a17-bed4-9d20bd14c5f7"], "\"\<Stopwords\>\"", 
+    ButtonBox["False",
+     BaseStyle->"Link"], Cell[
+    "XXXX", "TableText",ExpressionUUID->
+     "d1c41ef6-0400-4497-a499-70d794d9d9af"]},
+   {Cell["   ", "ModInfo",ExpressionUUID->
+     "e4ae5dcd-bdc4-444f-98ca-015df7d681d5"], "\"\<Dollar\>\"", 
+    ButtonBox["False",
+     BaseStyle->"Link"], Cell[
+    "XXXX", "TableText",ExpressionUUID->
+     "4b04982a-69d3-4810-97e1-be89e10d9fa6"]}
+  }]], "3ColumnTableMod",
+ CellID->1080131134,ExpressionUUID->"1eb2b39a-fed2-411f-8985-37013cda5f97"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "See Also",
+ Cell[BoxData[
+  TemplateBox[{"SeeAlso", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related reference (function) pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "25496a6f-1f27-482a-b838-7ee5faedcf7c"]
+}], "SeeAlsoSection",
+ CellID->1084701047,ExpressionUUID->"7c7738c8-5f75-419f-ba42-064f6b619d28"],
+
+Cell[TextData[{
+ Cell[BoxData[
+  TagBox[
+   FrameBox["\<\"XXXX\"\>"],
+   "FunctionPlaceholder"]], "InlineSeeAlsoFunction",
+  TaggingRules->{"PageType" -> "Function"},ExpressionUUID->
+  "a6dca9d1-c505-4191-8bbf-fc2570d6eb40"],
+ Cell[BoxData[
+  RowBox[{
+  Cell[TextData[StyleBox[
+   " \[FilledVerySmallSquare] ", "InlineSeparator"]],ExpressionUUID->
+    "70ba302b-7fba-4ee2-9176-8e0c386009d6"], 
+   DynamicModuleBox[{$CellContext`nbobj$$ = NotebookObject[
+    "b13ef503-a5d8-47bb-abe6-53c61ee859b0", 
+     "0ccdc682-95b9-4916-bd24-8085f942bf65"], $CellContext`cellobj$$ = 
+    CellObject[
+    "e8480594-1b3d-42a4-a24e-bbf497e9703b", 
+     "8f97d596-7638-4c36-8fb1-a8ff20ba0d13"]}, 
+    TemplateBox[{
+      GraphicsBox[{{
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         CircleBox[{0, 0}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{0, 0.62}, {0, -0.62}}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{-0.62, 0}, {0.62, 0}}]}}, 
+       ImagePadding -> {{1., 1.}, {2.4, 1.}}, ImageSize -> 16, 
+       PlotRange -> {{-1.06, 1.06}, {-1.06, 1.06}}, 
+       BaselinePosition -> (Center -> 
+        Center)], $CellContext`nbobj$$, $CellContext`cellobj$$},
+     "InlineListingAddButton"],
+    Initialization:>($CellContext`nbobj$$ = 
+      EvaluationNotebook[]; $CellContext`cellobj$$ = EvaluationCell[])]}]], 
+  "InlineListingAddButton",ExpressionUUID->
+  "e8480594-1b3d-42a4-a24e-bbf497e9703b"]
+}], "SeeAlso",
+ CellID->581817546,ExpressionUUID->"b2545747-6375-4138-8d8a-7febadfc4fad"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Tech Notes",
+ Cell[BoxData[
+  TemplateBox[{"TechNotes", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Insert links to related tech notes.", "MoreInfoText"], BaseStyle -> 
+       "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "ee862313-18e0-471d-9c6f-cc69d33f490f"]
+}], "TechNotesSection",
+ CellID->1114450831,ExpressionUUID->"082d474b-17f0-438c-8057-0867b7861a64"],
+
+Cell["XXXX", "Tutorials",
+ CellID->222747483,ExpressionUUID->"91bb042c-228b-496b-9231-6f4e522bece9"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Related Guides", "MoreAboutSection",
+ CellID->652950060,ExpressionUUID->"61b02945-1606-4f07-9847-54d492fb046e"],
+
+Cell["XXXX", "MoreAbout",
+ CellID->490222250,ExpressionUUID->"6dd31b61-75c6-4127-91e9-f5bb3433c8c3"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Related Links",
+ Cell[BoxData[
+  TemplateBox[{"RelatedLinks", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related page, including web pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "3130b39d-b82d-405c-941b-9b2220cf75ff"]
+}], "RelatedLinksSection",
+ CellID->1418085858,ExpressionUUID->"7043121b-22e0-419c-8058-016642c41d4e"],
+
+Cell["XXXX", "RelatedLinks",
+ CellID->995501000,ExpressionUUID->"4b000360-55ea-47e4-b489-60be2fbb76e2"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Examples Initialization",
+ Cell[BoxData[
+  TemplateBox[{"ExamplesInitialization", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Input that is to be evaluated before any examples are run, e.g. \
+Needs[\[Ellipsis]].", "MoreInfoText"], BaseStyle -> "IFrameBox"]], 
+     "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "db5bbf98-f82e-455d-ac7f-bb7bcbbb3301"]
+}], "ExamplesInitializationSection",
+ CellID->340213223,ExpressionUUID->"13481056-4ef2-495a-9543-7bf0ac387a67"],
+
+Cell[BoxData[
+ RowBox[{"Needs", "[", "\"\<DanieleGregori`ArXivExplore`\>\"", 
+  "]"}]], "ExampleInitialization",
+ CellID->1362170647,ExpressionUUID->"c8a65a53-0063-4cfc-879a-42af066a04ef"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[GridBox[{
+    {
+     StyleBox[
+      RowBox[{"Basic", " ", "Examples"}], "PrimaryExamplesSection"], 
+     ButtonBox[
+      RowBox[{
+       RowBox[{"More", " ", "Examples"}], " ", "\[RightTriangle]"}],
+      BaseStyle->"ExtendedExamplesLink",
+      ButtonData:>"ExtendedExamples"]}
+   }],
+  $Line = 0; Null]], "PrimaryExamplesSection",
+ CellID->1826387109,ExpressionUUID->"211fa750-14d2-40c3-bca4-16e060d6e46e"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Take", "[", 
+  RowBox[{
+   RowBox[{"ArXivAbstractsWordNeighboursTrend", "[", 
+    RowBox[{"\"\<hep-th\>\"", ",", "2", ",", "100", ",", "\"\<Month\>\""}], 
+    "]"}], ",", "3"}], "]"}]], "Input",
+ CellChangeTimes->{{3.93193231067645*^9, 3.931932379413711*^9}, {
+   3.9319328378208103`*^9, 3.9319328388926287`*^9}, {3.931932883802444*^9, 
+   3.931932906985199*^9}, {3.9319360074313726`*^9, 3.931936008320368*^9}, 
+   3.931936081338928*^9, {3.931936318472052*^9, 3.93193632221202*^9}},
+ CellLabel->"In[957]:=",
+ CellID->620435107,ExpressionUUID->"2a3101d2-6f83-43d3-b23c-acf41c04c399"],
+
+Cell[BoxData[
+ RowBox[{"\[LeftAssociation]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{"1988", ",", "11"}], "}"}], "\[Rule]", 
+    RowBox[{"\[LeftAssociation]", 
+     RowBox[{
+      RowBox[{"\<\"free bosons\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"conformal theories\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"advanced applications\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"10 advanced\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"constructions 10\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"coset constructions\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"algebras coset\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"kac-moody algebras\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"affine kac-moody\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"9 affine\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"torus 9\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"bosons torus\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"8 free\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"torus 8\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"fermions torus\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"free fermions\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"7 free\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"fermions 7\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"bosons fermions\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"6 free\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"model 6\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"ising model\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"critical ising\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"3 critical\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"m 3\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"identication m\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"5 identication\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"unitarity 5\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"determinant unitarity\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"kac determinant\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"4 kac\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"algebra 4\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"virasoro algebra\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"charge virasoro\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"central charge\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"3 central\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"dimensions 3\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"2 dimensions\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"theories 2\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"2 conformal\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"dimensions 2\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"d dimensions\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"theories d\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"1 conformal\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"contents 1\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"theory contents\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"string theory\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"fewer string\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"systems fewer\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"mechanical systems\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"statistical mechanical\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"applications statistical\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"theory applications\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"field theory\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"conformal field\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"introduction conformal\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"elementary introduction\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"consisted elementary\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"lectures consisted\"\>", "\[Rule]", "1"}]}], 
+     "\[RightAssociation]"}]}], ",", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{"1991", ",", "8"}], "}"}], "\[Rule]", 
+    RowBox[{"\[LeftAssociation]", 
+     RowBox[{
+      RowBox[{"\<\"string theory\"\>", "\[Rule]", "8"}], ",", 
+      RowBox[{"\<\"field theory\"\>", "\[Rule]", "7"}], ",", 
+      RowBox[{"\<\"black hole\"\>", "\[Rule]", "7"}], ",", 
+      RowBox[{"\<\"black holes\"\>", "\[Rule]", "6"}], ",", 
+      RowBox[{"\<\"string-theoretic black\"\>", "\[Rule]", "6"}], ",", 
+      RowBox[{"\<\"sigma model\"\>", "\[Rule]", "6"}], ",", 
+      RowBox[{"\<\"conformal field\"\>", "\[Rule]", "6"}], ",", 
+      RowBox[{"\<\"u 1\"\>", "\[Rule]", "5"}], ",", 
+      RowBox[{"\<\"u q\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"quantum gravity\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"non-linear sigma\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"correlation functions\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"d 4\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"quantum d\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"q o\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"inner involutions\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"k u\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"infinite dimensional\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"quantum group\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"gauge theory\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"su 2\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"topological lg\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"verlinde dimensions\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"matrix model\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"hole solutions\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"yau spaces\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"calabi yau\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"string fields\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"neveu-schwarz ramond\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"vertex operators\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"bosonic case\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"zero mode\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"4 anti-de-sitter\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"q real\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"q 1\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"cartan-weyl basis\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"involutions cartan-weyl\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"types inner\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"boltzmann weights\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"c 1\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"review recent\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"2d quantum\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"gravity coupled\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"general relativity\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"perturbed motions\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"o d\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"2 k\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"coupling constant\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"dynamics link\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"model dynamics\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"wess-zumino terms\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"lattice model\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"transverse lattice\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"n 2\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"q$ g$\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"shown given\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"quantum field\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"physical states\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"residues perturbation\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"diffeomorphisms dimensional\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"preserving diffeomorphisms\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"point view\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"event horizon\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"solutions string\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"charged black\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"intermediate states\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"contributing intermediate\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"states contributing\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"topological states\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"infinitely topological\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"states infinitely\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"tachyon states\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"apart tachyon\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"integration apart\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"mode integration\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"liouville zero\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"operators liouville\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"expansion vertex\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"product expansion\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"operator product\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"arising operator\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"singularities arising\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"short-distance singularities\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"terms short-distance\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"understood terms\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"gravity understood\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"1 quantum\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"two-dimensional c\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"amplitudes two-dimensional\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"point amplitudes\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"n$ point\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"factorization n$\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"wess-zumino-witten model\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"gauged wess-zumino-witten\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"1 gauged\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"1,1 u\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"su 1,1\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"supersymmetric su\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"based supersymmetric\"\>", "\[Rule]", "1"}], ",", 
+      RowBox[{"\<\"background based\"\>", "\[Rule]", "1"}]}], 
+     "\[RightAssociation]"}]}], ",", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{"1991", ",", "9"}], "}"}], "\[Rule]", 
+    RowBox[{"\[LeftAssociation]", 
+     RowBox[{
+      RowBox[{"\<\"string theory\"\>", "\[Rule]", "12"}], ",", 
+      RowBox[{"\<\"field theory\"\>", "\[Rule]", "11"}], ",", 
+      RowBox[{"\<\"field theories\"\>", "\[Rule]", "9"}], ",", 
+      RowBox[{"\<\"conformal field\"\>", "\[Rule]", "9"}], ",", 
+      RowBox[{"\<\"sl 2\"\>", "\[Rule]", "6"}], ",", 
+      RowBox[{"\<\"target space\"\>", "\[Rule]", "6"}], ",", 
+      RowBox[{"\<\"w infty\"\>", "\[Rule]", "6"}], ",", 
+      RowBox[{"\<\"virasoro constraints\"\>", "\[Rule]", "5"}], ",", 
+      RowBox[{"\<\"matrix model\"\>", "\[Rule]", "5"}], ",", 
+      RowBox[{"\<\"linear system\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"gauge field\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"u 1\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"w_3 gravity\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"black hole\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"string field\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"su 2\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"partition function\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"moduli space\"\>", "\[Rule]", "4"}], ",", 
+      RowBox[{"\<\"discrete linear\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"extended inflation\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"string cosmology\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"kdv hierarchy\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"n 1\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"kappa symmetry\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"cosmological constant\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"recent work\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"degrees freedom\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"antisymmetric tensor\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"quantum groups\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"hole solution\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"classical solutions\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"ising model\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"discrete symmetries\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"quantum group\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"minimal models\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"string equation\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"solutions string\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"c 1\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"affine lie\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"super kp\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"bi-hamiltonian structure\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"flux tube\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"quantum gravity\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"space time\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"infty terms\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"realisations w\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"space-time dimensions\"\>", "\[Rule]", "3"}], ",", 
+      RowBox[{"\<\"1 k\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"discuss symmetries\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"free parameters\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"symmetries string\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"higgs superfields\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"lepton higgs\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"quark lepton\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"weights quark\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"modular weights\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"2 theta\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"sin 2\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"threshold corrections\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"string threshold\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"string unification\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"4 pi\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"g 2t\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"o g\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"supersymmetry breaking\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"lead virasoro\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"double scaling\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"2 c\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"one-matrix models\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"perturbation theory\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"bogomolnyi bound\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"saturating bogomolnyi\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"solutions saturating\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"supersymmetric solutions\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"found supersymmetric\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"domain walls\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"stringy domain\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"stable stringy\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"topologically stable\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"nonperturbative superpotential\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"string vacua\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"c function\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"theta vacua\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"low energy\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"cp problem\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"strong cp\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"models invariant\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"2 d\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"symmetry calculus\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"charge electric\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"field charge\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"tensor gauge\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"electric antisymmetric\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"black 6-brane\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"o d\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"gauge group\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"field configuration\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"directions gauge\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"heterotic string\"\>", "\[Rule]", "2"}], ",", 
+      RowBox[{"\<\"neveu-schwarz sector\"\>", "\[Rule]", "2"}]}], 
+     "\[RightAssociation]"}]}]}], "\[RightAssociation]"}]], "Output",
+ CellChangeTimes->{{3.931932324942732*^9, 3.931932382063099*^9}, 
+   3.9319328395569763`*^9, {3.931932884217556*^9, 3.931932907303546*^9}, {
+   3.931936002396542*^9, 3.931936008698935*^9}, 3.931936082042657*^9, 
+   3.931936304950013*^9, 3.931936358918563*^9},
+ CellLabel->"Out[957]=",
+ CellID->127496661,ExpressionUUID->"4634c57c-d85c-46e7-a72e-5d1760f2a0fe"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "More Examples",
+ Cell[BoxData[
+  TemplateBox[{"MoreExamples", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Extended examples in standardized sections.", "MoreInfoText"], 
+       BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "383adafd-92c5-49c6-bdf5-15a52675ad0a"]
+}], "ExtendedExamplesSection",
+ CellTags->"ExtendedExamples",
+ CellID->2104374392,ExpressionUUID->"c3a89142-4575-41e3-8f2e-364715bdb361"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Scope", "ExampleSection",ExpressionUUID->
+   "8ab66bde-d25a-4f6b-bda9-d85abba70bff"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1312223901,ExpressionUUID->"11ec905b-1598-4057-998f-059a95435af4"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Generalizations & Extensions", "ExampleSection",ExpressionUUID->
+   "1ac32945-2921-4186-b2f8-bf2b09f8648b"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->2037533064,ExpressionUUID->"2dfa6bb7-ff3d-4e5e-8527-77f907e9f403"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Options", "ExampleSection",ExpressionUUID->
+   "b6906c35-7227-410b-ab5c-95a0896157e1"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1598820575,ExpressionUUID->"d8b82a2f-f75f-4378-bec1-5509e7903d9e"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "\"Stopwords\"", "ExampleSubsection",ExpressionUUID->
+   "7d3401ef-873a-4b04-b245-d3ab875fbc1b"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->2062012761,ExpressionUUID->"222ceeac-fa3f-4ded-ad4d-c3e09392e3c1"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "\"Dollar\"", "ExampleSubsection",ExpressionUUID->
+   "af71d753-19d0-482e-8008-38ef680aff49"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->157378841,ExpressionUUID->"fe6857db-8f98-4c9b-ba13-41223a72f8e8"]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Applications", "ExampleSection",ExpressionUUID->
+   "777a9bed-e3e6-4136-ae27-bd2967ee2031"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1292763336,ExpressionUUID->"6fff5603-3d74-4a7a-bcb5-f2ad3120bb43"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Properties & Relations", "ExampleSection",ExpressionUUID->
+   "9b46510d-59ea-4d7f-b6c6-b1d9a5a5f1df"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1381331453,ExpressionUUID->"d2d69392-b7a4-4253-8f55-b4b9ed61497a"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Possible Issues", "ExampleSection",ExpressionUUID->
+   "8cd0419c-fc98-4eb7-87e2-cbdc30d73dd0"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1739506501,ExpressionUUID->"c38038a7-3ae2-4e79-9e65-cd96c146c6f6"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Interactive Examples", "ExampleSection",ExpressionUUID->
+   "2ec92df1-67d1-4db3-aa44-f9ad3cec59a5"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->43392049,ExpressionUUID->"5ceaf980-b2dd-4bba-9a5c-475ba891fb94"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Neat Examples", "ExampleSection",ExpressionUUID->
+   "0729b0de-ba24-4f9d-b299-86ff70ef8dc1"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1293211210,ExpressionUUID->"bc3cae77-1b22-4afd-89bc-ca60525bbc2c"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Metadata", "MetadataSection",
+ CellID->318815183,ExpressionUUID->"876aabee-4cd2-4a0e-b39e-d66707aca4f1"],
+
+Cell[TextData[{
+ "New in: ",
+ Cell["XX", "HistoryData",
+  CellTags->"New",ExpressionUUID->"ebd97b93-0e7c-4ef6-b1da-4f53916596b5"],
+ " | Modified in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Modified",ExpressionUUID->"80ac2c4c-9409-4af2-add1-d8ab0084f95f"],
+ " | Obsolete in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Obsolete",ExpressionUUID->
+  "30a81032-f83b-4d7a-88e9-9042504174d0"]
+}], "History",
+ CellID->355081416,ExpressionUUID->"416d9999-6414-4069-bb06-3b5f9f3d6a1c"],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Categorization",
+ Cell[BoxData[
+  TemplateBox[{"Metadata", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Metadata such as page URI, context, and type of documentation page.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "7c79a345-1eb0-4434-99f0-7b5183319761"]
+}], "CategorizationSection",
+ CellID->2143787346,ExpressionUUID->"c1f8af4f-1a15-4257-a6c3-b58a5f39b5c2"],
+
+Cell["Symbol", "Categorization",
+ CellLabel->"Entity Type",
+ CellID->153294856,ExpressionUUID->"d892bf01-32d0-4c79-940c-fabac20a4cb5"],
+
+Cell["DanieleGregori/ArXivExplore", "Categorization",
+ CellLabel->"Paclet Name",
+ CellID->1513811230,ExpressionUUID->"a5b6bd9c-0906-4a3a-92cd-9d583758b8c9"],
+
+Cell["DanieleGregori`ArXivExplore`", "Categorization",
+ CellLabel->"Context",
+ CellID->1386576601,ExpressionUUID->"68b8a0de-c4cb-4eb7-b25c-f858854ea84e"],
+
+Cell["\<\
+DanieleGregori/ArXivExplore/ref/ArXivAbstractsWordNeighboursTrend\
+\>", "Categorization",
+ CellLabel->"URI",
+ CellID->1847879410,ExpressionUUID->"51dfb826-bb14-420a-88d3-61be7cb8c046"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Keywords", "KeywordsSection",
+ CellID->1991976113,ExpressionUUID->"d17da92a-d434-426f-a977-27d6d2662a1e"],
+
+Cell["XXXX", "Keywords",
+ CellID->2019958108,ExpressionUUID->"abff4b01-5b96-46a8-9497-541e9ec06237"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Syntax Templates", "TemplatesSection",
+ CellID->2014429380,ExpressionUUID->"b5cba5b3-df04-4f68-a8a0-e5bb39c727a0"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Additional Function Template",
+ CellID->1434894705,ExpressionUUID->"f00c9a2f-d65d-4f71-a8a8-311ccdcf3c78"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Arguments Pattern",
+ CellID->33951125,ExpressionUUID->"529bd9e5-7c5d-4523-b6f3-9a4891cc2d17"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Local Variables",
+ CellID->1533391420,ExpressionUUID->"13ab575e-1597-4a2e-a003-6a6f58a23e82"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Color Equal Signs",
+ CellID->1905831940,ExpressionUUID->"bab2c87d-5998-4386-b126-79d2fa346e5c"]
+}, Closed]]
+}, Open  ]]
+},
+WindowSize->{700, 770},
+WindowMargins->{{5, Automatic}, {Automatic, 0}},
+TaggingRules-><|"Paclet" -> "DanieleGregori/ArXivExplore"|>,
+CellContext->"Global`",
+FrontEndVersion->"14.1 for Mac OS X x86 (64-bit) (July 16, 2024)",
+StyleDefinitions->FrontEnd`FileName[{"Wolfram"}, "FunctionPageStylesExt.nb", 
+  CharacterEncoding -> "UTF-8"],
+ExpressionUUID->"b13ef503-a5d8-47bb-abe6-53c61ee859b0"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{
+ "ExtendedExamples"->{
+  Cell[26334, 549, 488, 13, 56, "ExtendedExamplesSection",ExpressionUUID->"c3a89142-4575-41e3-8f2e-364715bdb361",
+   CellTags->"ExtendedExamples",
+   CellID->2104374392]}
+ }
+*)
+(*CellTagsIndex
+CellTagsIndex->{
+ {"ExtendedExamples", 32715, 739}
+ }
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 130, 1, 72, "ObjectName",ExpressionUUID->"be5738cc-89aa-4e67-bab8-e553383b34ad",
+ CellID->348225077],
+Cell[709, 25, 1899, 44, 152, "Usage",ExpressionUUID->"29edfcc0-660f-47be-b332-13b4347385f5",
+ CellID->725931064],
+Cell[2611, 71, 128, 1, 26, "Notes",ExpressionUUID->"36de39d5-f847-4f6d-a86e-bc28f4d8b972",
+ CellID->868794041],
+Cell[2742, 74, 626, 14, 41, "3ColumnTableMod",ExpressionUUID->"1eb2b39a-fed2-411f-8985-37013cda5f97",
+ CellID->1080131134]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3405, 93, 459, 13, 38, "SeeAlsoSection",ExpressionUUID->"7c7738c8-5f75-419f-ba42-064f6b619d28",
+ CellID->1084701047],
+Cell[3867, 108, 1653, 42, 21, "SeeAlso",ExpressionUUID->"b2545747-6375-4138-8d8a-7febadfc4fad",
+ CellID->581817546]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5557, 155, 436, 12, 39, "TechNotesSection",ExpressionUUID->"082d474b-17f0-438c-8057-0867b7861a64",
+ CellID->1114450831],
+Cell[5996, 169, 100, 1, 17, "Tutorials",ExpressionUUID->"91bb042c-228b-496b-9231-6f4e522bece9",
+ CellID->222747483]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6133, 175, 117, 1, 37, "MoreAboutSection",ExpressionUUID->"61b02945-1606-4f07-9847-54d492fb046e",
+ CellID->652950060],
+Cell[6253, 178, 100, 1, 17, "MoreAbout",ExpressionUUID->"6dd31b61-75c6-4127-91e9-f5bb3433c8c3",
+ CellID->490222250]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6390, 184, 473, 13, 38, "RelatedLinksSection",ExpressionUUID->"7043121b-22e0-419c-8058-016642c41d4e",
+ CellID->1418085858],
+Cell[6866, 199, 103, 1, 17, "RelatedLinks",ExpressionUUID->"4b000360-55ea-47e4-b489-60be2fbb76e2",
+ CellID->995501000]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[7006, 205, 530, 14, 68, "ExamplesInitializationSection",ExpressionUUID->"13481056-4ef2-495a-9543-7bf0ac387a67",
+ CellID->340213223],
+Cell[7539, 221, 188, 3, 46, "ExampleInitialization",ExpressionUUID->"c8a65a53-0063-4cfc-879a-42af066a04ef",
+ CellID->1362170647]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[7764, 229, 443, 12, 70, "PrimaryExamplesSection",ExpressionUUID->"211fa750-14d2-40c3-bca4-16e060d6e46e",
+ CellID->1826387109],
+Cell[CellGroupData[{
+Cell[8232, 245, 606, 11, 26, "Input",ExpressionUUID->"2a3101d2-6f83-43d3-b23c-acf41c04c399",
+ CellID->620435107],
+Cell[8841, 258, 17444, 285, 1557, "Output",ExpressionUUID->"4634c57c-d85c-46e7-a72e-5d1760f2a0fe",
+ CellID->127496661]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[26334, 549, 488, 13, 56, "ExtendedExamplesSection",ExpressionUUID->"c3a89142-4575-41e3-8f2e-364715bdb361",
+ CellTags->"ExtendedExamples",
+ CellID->2104374392],
+Cell[26825, 564, 242, 5, 32, "ExampleSection",ExpressionUUID->"11ec905b-1598-4057-998f-059a95435af4",
+ CellID->1312223901],
+Cell[27070, 571, 265, 5, 20, "ExampleSection",ExpressionUUID->"2dfa6bb7-ff3d-4e5e-8527-77f907e9f403",
+ CellID->2037533064],
+Cell[CellGroupData[{
+Cell[27360, 580, 244, 5, 20, "ExampleSection",ExpressionUUID->"d8b82a2f-f75f-4378-bec1-5509e7903d9e",
+ CellID->1598820575],
+Cell[27607, 587, 256, 5, 23, "ExampleSubsection",ExpressionUUID->"222ceeac-fa3f-4ded-ad4d-c3e09392e3c1",
+ CellID->2062012761],
+Cell[27866, 594, 252, 5, 19, "ExampleSubsection",ExpressionUUID->"fe6857db-8f98-4c9b-ba13-41223a72f8e8",
+ CellID->157378841]
+}, Open  ]],
+Cell[28133, 602, 249, 5, 32, "ExampleSection",ExpressionUUID->"6fff5603-3d74-4a7a-bcb5-f2ad3120bb43",
+ CellID->1292763336],
+Cell[28385, 609, 259, 5, 20, "ExampleSection",ExpressionUUID->"d2d69392-b7a4-4253-8f55-b4b9ed61497a",
+ CellID->1381331453],
+Cell[28647, 616, 252, 5, 20, "ExampleSection",ExpressionUUID->"c38038a7-3ae2-4e79-9e65-cd96c146c6f6",
+ CellID->1739506501],
+Cell[28902, 623, 255, 5, 20, "ExampleSection",ExpressionUUID->"5ceaf980-b2dd-4bba-9a5c-475ba891fb94",
+ CellID->43392049],
+Cell[29160, 630, 250, 5, 20, "ExampleSection",ExpressionUUID->"bc3cae77-1b22-4afd-89bc-ca60525bbc2c",
+ CellID->1293211210]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[29447, 640, 110, 1, 71, "MetadataSection",ExpressionUUID->"876aabee-4cd2-4a0e-b39e-d66707aca4f1",
+ CellID->318815183],
+Cell[29560, 643, 476, 12, 25, "History",ExpressionUUID->"416d9999-6414-4069-bb06-3b5f9f3d6a1c",
+ CellID->355081416],
+Cell[CellGroupData[{
+Cell[30061, 659, 485, 13, 20, "CategorizationSection",ExpressionUUID->"c1f8af4f-1a15-4257-a6c3-b58a5f39b5c2",
+ CellID->2143787346],
+Cell[30549, 674, 134, 2, 34, "Categorization",ExpressionUUID->"d892bf01-32d0-4c79-940c-fabac20a4cb5",
+ CellID->153294856],
+Cell[30686, 678, 156, 2, 34, "Categorization",ExpressionUUID->"a5b6bd9c-0906-4a3a-92cd-9d583758b8c9",
+ CellID->1513811230],
+Cell[30845, 682, 153, 2, 34, "Categorization",ExpressionUUID->"68b8a0de-c4cb-4eb7-b25c-f858854ea84e",
+ CellID->1386576601],
+Cell[31001, 686, 194, 4, 34, "Categorization",ExpressionUUID->"51dfb826-bb14-420a-88d3-61be7cb8c046",
+ CellID->1847879410]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[31232, 695, 111, 1, 20, "KeywordsSection",ExpressionUUID->"d17da92a-d434-426f-a977-27d6d2662a1e",
+ CellID->1991976113],
+Cell[31346, 698, 100, 1, 70, "Keywords",ExpressionUUID->"abff4b01-5b96-46a8-9497-541e9ec06237",
+ CellID->2019958108]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[31483, 704, 120, 1, 20, "TemplatesSection",ExpressionUUID->"b5cba5b3-df04-4f68-a8a0-e5bb39c727a0",
+ CellID->2014429380],
+Cell[31606, 707, 149, 2, 70, "Template",ExpressionUUID->"f00c9a2f-d65d-4f71-a8a8-311ccdcf3c78",
+ CellID->1434894705],
+Cell[31758, 711, 136, 2, 70, "Template",ExpressionUUID->"529bd9e5-7c5d-4523-b6f3-9a4891cc2d17",
+ CellID->33951125],
+Cell[31897, 715, 136, 2, 70, "Template",ExpressionUUID->"13ab575e-1597-4a2e-a003-6a6f58a23e82",
+ CellID->1533391420],
+Cell[32036, 719, 138, 2, 70, "Template",ExpressionUUID->"bab2c87d-5998-4386-b126-79d2fa346e5c",
+ CellID->1905831940]
+}, Closed]]
+}, Open  ]]
+}
+]
+*)
+

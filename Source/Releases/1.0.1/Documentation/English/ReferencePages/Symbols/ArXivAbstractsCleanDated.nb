@@ -1,0 +1,1315 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     68536,       1307]
+NotebookOptionsPosition[     62218,       1171]
+NotebookOutlinePosition[     63007,       1197]
+CellTagsIndexPosition[     62927,       1192]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["ArXivAbstractsCleanDated", "ObjectName",
+ CellID->226411527,ExpressionUUID->"4afea25a-9c8a-4213-82c0-a93bba4efba6"],
+
+Cell[TextData[{
+ Cell["   ", "ModInfo",ExpressionUUID->"cb0dd478-97ea-43fe-b688-de3a8fc0b76d"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivAbstractsCleanDated",
+    BaseStyle->"Link",
+    ButtonData->
+     "paclet:DanieleGregoriArXivExplore/ref/ArXivAbstractsCleanDated"], "[", 
+   RowBox[{
+    StyleBox["cat", "TI"], ",", 
+    StyleBox["int", "TI"]}], "]"}]], "InlineFormula",ExpressionUUID->
+  "eb8efa6c-dbe7-4e1f-a009-1fec65bfc02e"],
+ "\[LineSeparator]returns an association between all cleaned abstracts in a \
+given category 'cat' associated and their respective dates."
+}], "Usage",
+ CellChangeTimes->{3.931331436972015*^9, 3.9319243794113283`*^9},
+ CellID->2104995452,ExpressionUUID->"7e57d866-14fb-461d-9294-e00fbcf83ccc"],
+
+Cell["The following options can be given: ", "Notes",
+ CellID->1012961086,ExpressionUUID->"8b654363-dfe9-4ed0-bf3b-f757e3e2493f"],
+
+Cell[BoxData[GridBox[{
+   {Cell["   ", "ModInfo",ExpressionUUID->
+     "8e244aec-10a9-4429-9758-a2df77535c93"], "\"\<Stopwords\>\"", 
+    ButtonBox["False",
+     BaseStyle->"Link"], Cell[
+    "XXXX", "TableText",ExpressionUUID->
+     "1e6f92d4-3149-4fdc-8e7c-37f89cb9502c"]},
+   {Cell["   ", "ModInfo",ExpressionUUID->
+     "dd0427b4-76b2-433c-98ec-8e837d191f4c"], "\"\<Dollar\>\"", 
+    ButtonBox["False",
+     BaseStyle->"Link"], Cell[
+    "XXXX", "TableText",ExpressionUUID->
+     "26687417-a3c4-4a80-8017-832a629e0749"]}
+  }]], "3ColumnTableMod",
+ CellID->1734102633,ExpressionUUID->"54535ba5-48ba-4e51-875f-f059cdaa7887"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "See Also",
+ Cell[BoxData[
+  TemplateBox[{"SeeAlso", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related reference (function) pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "e3715894-3784-4e38-bb6a-32dece625b18"]
+}], "SeeAlsoSection",
+ CellID->1562379394,ExpressionUUID->"08b4ab18-8090-4588-9ac5-61aab33eb4f9"],
+
+Cell[TextData[{
+ Cell[BoxData[
+  TagBox[
+   FrameBox["\<\"XXXX\"\>"],
+   "FunctionPlaceholder"]], "InlineSeeAlsoFunction",
+  TaggingRules->{"PageType" -> "Function"},ExpressionUUID->
+  "bd816276-f6f9-4ad5-9a99-f4f524bdba76"],
+ Cell[BoxData[
+  RowBox[{
+  Cell[TextData[StyleBox[
+   " \[FilledVerySmallSquare] ", "InlineSeparator"]],ExpressionUUID->
+    "972b4e19-da38-4811-9f9c-9a114e8fd557"], 
+   DynamicModuleBox[{$CellContext`nbobj$$ = NotebookObject[
+    "49bc229f-2a47-493b-9e00-2a2fa7b64e51", 
+     "0a40b061-19fe-4980-bd4e-e51a879b905f"], $CellContext`cellobj$$ = 
+    CellObject[
+    "1926bd91-1072-4ae0-a795-7cb097b2fb51", 
+     "9781bf4f-ca04-4414-a8eb-69e3ada964a2"]}, 
+    TemplateBox[{
+      GraphicsBox[{{
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         CircleBox[{0, 0}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{0, 0.62}, {0, -0.62}}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{-0.62, 0}, {0.62, 0}}]}}, 
+       ImagePadding -> {{1., 1.}, {2.4, 1.}}, ImageSize -> 16, 
+       PlotRange -> {{-1.06, 1.06}, {-1.06, 1.06}}, 
+       BaselinePosition -> (Center -> 
+        Center)], $CellContext`nbobj$$, $CellContext`cellobj$$},
+     "InlineListingAddButton"],
+    Initialization:>($CellContext`nbobj$$ = 
+      EvaluationNotebook[]; $CellContext`cellobj$$ = EvaluationCell[])]}]], 
+  "InlineListingAddButton",ExpressionUUID->
+  "1926bd91-1072-4ae0-a795-7cb097b2fb51"]
+}], "SeeAlso",
+ CellID->1627923089,ExpressionUUID->"bb6a5281-dfd2-432f-ae28-9d3de5496e33"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Tech Notes",
+ Cell[BoxData[
+  TemplateBox[{"TechNotes", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Insert links to related tech notes.", "MoreInfoText"], BaseStyle -> 
+       "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "8e33095d-9182-4f8a-bcbd-c98823245c7a"]
+}], "TechNotesSection",
+ CellID->1561694043,ExpressionUUID->"6f13ba20-702d-4359-9533-75cb7358f4af"],
+
+Cell["XXXX", "Tutorials",
+ CellID->846647067,ExpressionUUID->"30283e81-de25-45a5-8b4d-d7b5454c6622"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Related Guides", "MoreAboutSection",
+ CellID->370610047,ExpressionUUID->"b586d80b-1f8f-4c5c-9f97-46612e3001ff"],
+
+Cell["XXXX", "MoreAbout",
+ CellID->1140483629,ExpressionUUID->"72cc0823-bcb6-4b55-90d0-a87e9102fc0f"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Related Links",
+ Cell[BoxData[
+  TemplateBox[{"RelatedLinks", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related page, including web pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "7921b109-a06d-45df-8da5-7c0157f7a9d8"]
+}], "RelatedLinksSection",
+ CellID->1816803128,ExpressionUUID->"3d0b63e0-82aa-4afe-a2bf-729d1ec729a2"],
+
+Cell["XXXX", "RelatedLinks",
+ CellID->2087679250,ExpressionUUID->"c3c96883-4997-472a-a508-10c92688450e"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Examples Initialization",
+ Cell[BoxData[
+  TemplateBox[{"ExamplesInitialization", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Input that is to be evaluated before any examples are run, e.g. \
+Needs[\[Ellipsis]].", "MoreInfoText"], BaseStyle -> "IFrameBox"]], 
+     "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "4bb78df7-aaf4-4092-8b95-ad7e16235895"]
+}], "ExamplesInitializationSection",
+ CellID->2037330064,ExpressionUUID->"9c6c2ed0-30a8-4985-a2d4-556b169d8459"],
+
+Cell[BoxData[
+ RowBox[{"Needs", "[", "\"\<DanieleGregori`ArXivExplore`\>\"", 
+  "]"}]], "ExampleInitialization",
+ CellID->1927117880,ExpressionUUID->"5fb6b938-a43c-406c-ae0b-72d9a5e5faab"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[GridBox[{
+    {
+     StyleBox[
+      RowBox[{"Basic", " ", "Examples"}], "PrimaryExamplesSection"], 
+     ButtonBox[
+      RowBox[{
+       RowBox[{"More", " ", "Examples"}], " ", "\[RightTriangle]"}],
+      BaseStyle->"ExtendedExamplesLink",
+      ButtonData:>"ExtendedExamples"]}
+   }],
+  $Line = 0; Null]], "PrimaryExamplesSection",
+ CellID->721845106,ExpressionUUID->"a524fe92-b839-4d27-91e7-a796396539ac"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"ArXivAbstractsCleanDated", "[", 
+   RowBox[{"\"\<hep-th\>\"", ",", "\"\<Day\>\""}], "]"}], "//", 
+  RowBox[{
+   RowBox[{"RandomSample", "[", 
+    RowBox[{"#", ",", "1"}], "]"}], "&"}]}]], "Input",
+ CellChangeTimes->{{3.931331443776094*^9, 3.9313314546419897`*^9}, {
+  3.9313315216644173`*^9, 3.931331522957136*^9}},
+ CellLabel->"In[433]:=",
+ CellID->1459425483,ExpressionUUID->"a8eb45fa-36b6-49e6-bf59-242c60295ccd"],
+
+Cell[BoxData[
+ RowBox[{"\[LeftAssociation]", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"2016", ",", "1", ",", "18"}], "}"}], "\[Rule]", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"\<\"investigate\"\>", ",", "\<\"static\"\>", 
+       ",", "\<\"spherically\"\>", ",", "\<\"symmetric\"\>", 
+       ",", "\<\"black\"\>", ",", "\<\"hole\"\>", ",", "\<\"solutions\"\>", 
+       ",", "\<\"quasi-dilaton\"\>", ",", "\<\"model\"\>", 
+       ",", "\<\"generalizations\"\>", ",", "\<\"scalar\"\>", 
+       ",", "\<\"extended\"\>", ",", "\<\"drgt\"\>", ",", "\<\"massive\"\>", 
+       ",", "\<\"gravity\"\>", ",", "\<\"shift\"\>", ",", "\<\"symmetry\"\>", 
+       ",", "\<\"unlike\"\>", ",", "\<\"generic\"\>", ",", "\<\"scalar\"\>", 
+       ",", "\<\"extended\"\>", ",", "\<\"massive\"\>", 
+       ",", "\<\"gravity\"\>", ",", "\<\"models\"\>", ",", "\<\"theories\"\>",
+        ",", "\<\"admit\"\>", ",", "\<\"static\"\>", 
+       ",", "\<\"spherically\"\>", ",", "\<\"symmetric\"\>", 
+       ",", "\<\"black\"\>", ",", "\<\"hole\"\>", ",", "\<\"solutions\"\>", 
+       ",", "\<\"theory\"\>", ",", "\<\"parameters\"\>", ",", "\<\"drgt\"\>", 
+       ",", "\<\"potential\"\>", ",", "\<\"fine-tuned\"\>", 
+       ",", "\<\"fine-tuned\"\>", ",", "\<\"geometry\"\>", 
+       ",", "\<\"static\"\>", ",", "\<\"spherically\"\>", 
+       ",", "\<\"symmetric\"\>", ",", "\<\"black\"\>", ",", "\<\"hole\"\>", 
+       ",", "\<\"necessarily\"\>", ",", "\<\"general\"\>", 
+       ",", "\<\"relativity\"\>", ",", "\<\"quasi-dilaton\"\>", 
+       ",", "\<\"field\"\>", ",", "\<\"constant\"\>", 
+       ",", "\<\"spacetime\"\>", ",", "\<\"fine-tuning\"\>", 
+       ",", "\<\"hair\"\>", ",", "\<\"theorem\"\>", ",", "\<\"apply\"\>", 
+       ",", "\<\"black\"\>", ",", "\<\"holes\"\>", ",", "\<\"flat\"\>", 
+       ",", "\<\"anti-de\"\>", ",", "\<\"sitter\"\>", ",", "\<\"de\"\>", 
+       ",", "\<\"sitter\"\>", ",", "\<\"asymptotics\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"present\"\>", ",", "\<\"hawking-page\"\>", 
+       ",", "\<\"phase\"\>", ",", "\<\"diagrams\"\>", 
+       ",", "\<\"bergshoeff-hohm-townsend\"\>", ",", "\<\"bht\"\>", 
+       ",", "\<\"massive\"\>", ",", "\<\"gravity\"\>", ",", "\<\"theory\"\>", 
+       ",", "\<\"different\"\>", ",", "\<\"solutions\"\>", 
+       ",", "\<\"phase\"\>", ",", "\<\"transitions\"\>", 
+       ",", "\<\"vacuum\"\>", ",", "\<\"text\"\>", ",", "\<\"ads\"\>", 
+       ",", "\<\"3\"\>", ",", "\<\"btz\"\>", ",", "\<\"black\"\>", 
+       ",", "\<\"hole\"\>", ",", "\<\"warped\"\>", ",", "\<\"text\"\>", 
+       ",", "\<\"ads\"\>", ",", "\<\"3\"\>", ",", "\<\"warped\"\>", 
+       ",", "\<\"btz\"\>", ",", "\<\"black\"\>", ",", "\<\"hole\"\>", 
+       ",", "\<\"grand\"\>", ",", "\<\"canonical\"\>", 
+       ",", "\<\"non-local\"\>", ",", "\<\"quadratic\"\>", 
+       ",", "\<\"ensembles\"\>", ",", "\<\"lifshitz\"\>", 
+       ",", "\<\"black\"\>", ",", "\<\"hole\"\>", ",", "\<\"new\"\>", 
+       ",", "\<\"hairy\"\>", ",", "\<\"black\"\>", ",", "\<\"hole\"\>", 
+       ",", "\<\"solutions\"\>", ",", "\<\"observe\"\>", 
+       ",", "\<\"except\"\>", ",", "\<\"black\"\>", ",", "\<\"holes\"\>", 
+       ",", "\<\"quadratic\"\>", ",", "\<\"ensemble\"\>", 
+       ",", "\<\"cases\"\>", ",", "\<\"non-chiral\"\>", ",", "\<\"theory\"\>",
+        ",", "\<\"bht\"\>", ",", "\<\"phase\"\>", ",", "\<\"diagrams\"\>", 
+       ",", "\<\"symmetric\"\>", ",", "\<\"respect\"\>", 
+       ",", "\<\"direction\"\>", ",", "\<\"angular\"\>", 
+       ",", "\<\"momentum\"\>", ",", "\<\"expected\"\>", 
+       ",", "\<\"conclude\"\>", ",", "\<\"presenting\"\>", 
+       ",", "\<\"phase\"\>", ",", "\<\"diagrams\"\>", ",", "\<\"warped\"\>", 
+       ",", "\<\"text\"\>", ",", "\<\"ads\"\>", ",", "\<\"3\"\>", 
+       ",", "\<\"black\"\>", ",", "\<\"holes\"\>", ",", "\<\"grand\"\>", 
+       ",", "\<\"canonical\"\>", ",", "\<\"ensemble\"\>", 
+       ",", "\<\"used\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"four-loop\"\>", ",", "\<\"two-point\"\>", 
+       ",", "\<\"form\"\>", ",", "\<\"factor\"\>", ",", "\<\"contains\"\>", 
+       ",", "\<\"non-planar\"\>", ",", "\<\"correction\"\>", 
+       ",", "\<\"lightlike\"\>", ",", "\<\"cusp\"\>", 
+       ",", "\<\"anomalous\"\>", ",", "\<\"dimension\"\>", 
+       ",", "\<\"anomalous\"\>", ",", "\<\"dimension\"\>", 
+       ",", "\<\"universal\"\>", ",", "\<\"function\"\>", 
+       ",", "\<\"appears\"\>", ",", "\<\"applications\"\>", 
+       ",", "\<\"planar\"\>", ",", "\<\"n\"\>", ",", "\<\"4\"\>", 
+       ",", "\<\"sym\"\>", ",", "\<\"known\"\>", ",", "\<\"principle\"\>", 
+       ",", "\<\"exactly\"\>", ",", "\<\"ads\"\>", ",", "\<\"cft\"\>", 
+       ",", "\<\"integrability\"\>", ",", "\<\"non-planar\"\>", 
+       ",", "\<\"conjectured\"\>", ",", "\<\"vanish\"\>", 
+       ",", "\<\"integrand\"\>", ",", "\<\"form\"\>", ",", "\<\"factor\"\>", 
+       ",", "\<\"stress-tensor\"\>", ",", "\<\"multiplet\"\>", 
+       ",", "\<\"n\"\>", ",", "\<\"4\"\>", ",", "\<\"sym\"\>", 
+       ",", "\<\"including\"\>", ",", "\<\"non-planar\"\>", 
+       ",", "\<\"obtained\"\>", ",", "\<\"previous\"\>", ",", "\<\"work\"\>", 
+       ",", "\<\"parametrise\"\>", ",", "\<\"difficulty\"\>", 
+       ",", "\<\"integrating\"\>", ",", "\<\"integrand\"\>", 
+       ",", "\<\"obtained\"\>", ",", "\<\"basis\"\>", ",", "\<\"master\"\>", 
+       ",", "\<\"integrals\"\>", ",", "\<\"integrals\"\>", 
+       ",", "\<\"four-loop\"\>", ",", "\<\"two-point\"\>", 
+       ",", "\<\"class\"\>", ",", "\<\"ways\"\>", ",", "\<\"computed\"\>", 
+       ",", "\<\"ibp\"\>", ",", "\<\"reduction\"\>", ",", "\<\"integrand\"\>",
+        ",", "\<\"n\"\>", ",", "\<\"4\"\>", ",", "\<\"form\"\>", 
+       ",", "\<\"factor\"\>", ",", "\<\"using\"\>", ",", "\<\"massive\"\>", 
+       ",", "\<\"computer\"\>", ",", "\<\"algebra\"\>", ",", "\<\"reduze\"\>",
+        ",", "\<\"second\"\>", ",", "\<\"computed\"\>", ",", "\<\"list\"\>", 
+       ",", "\<\"master\"\>", ",", "\<\"integrals\"\>", ",", "\<\"based\"\>", 
+       ",", "\<\"methods\"\>", ",", "\<\"mint\"\>", ",", "\<\"package\"\>", 
+       ",", "\<\"suitably\"\>", ",", "\<\"extended\"\>", ",", "\<\"using\"\>",
+        ",", "\<\"macaulay2\"\>", ",", "\<\"singular\"\>", 
+       ",", "\<\"master\"\>", ",", "\<\"integrals\"\>", 
+       ",", "\<\"obtained\"\>", ",", "\<\"ways\"\>", 
+       ",", "\<\"consistent\"\>", ",", "\<\"minor\"\>", 
+       ",", "\<\"exceptions\"\>", ",", "\<\"second\"\>", 
+       ",", "\<\"method\"\>", ",", "\<\"indicates\"\>", ",", "\<\"master\"\>",
+        ",", "\<\"integrals\"\>", ",", "\<\"apply\"\>", ",", "\<\"beyond\"\>",
+        ",", "\<\"n\"\>", ",", "\<\"4\"\>", ",", "\<\"sym\"\>", 
+       ",", "\<\"particular\"\>", ",", "\<\"qcd\"\>", 
+       ",", "\<\"numerical\"\>", ",", "\<\"integration\"\>", 
+       ",", "\<\"master\"\>", ",", "\<\"integrals\"\>", 
+       ",", "\<\"reported\"\>", ",", "\<\"remaining\"\>", 
+       ",", "\<\"obstacles\"\>", ",", "\<\"outlined\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"simple\"\>", ",", "\<\"iterative\"\>", 
+       ",", "\<\"procedure\"\>", ",", "\<\"compute\"\>", 
+       ",", "\<\"classical\"\>", ",", "\<\"conformal\"\>", 
+       ",", "\<\"blocks\"\>", ",", "\<\"sphere\"\>", ",", "\<\"order\"\>", 
+       ",", "\<\"modulus\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"recent\"\>", ",", "\<\"years\"\>", ",", "\<\"idea\"\>", 
+       ",", "\<\"configuration\"\>", ",", "\<\"space\"\>", 
+       ",", "\<\"particles\"\>", ",", "\<\".e.\"\>", ",", "\<\"spacetime\"\>",
+        ",", "\<\"corresponding\"\>", ",", "\<\"momentum\"\>", 
+       ",", "\<\"space\"\>", ",", "\<\"nontrivial\"\>", 
+       ",", "\<\"geometry\"\>", ",", "\<\"attracted\"\>", 
+       ",", "\<\"significant\"\>", ",", "\<\"attention\"\>", 
+       ",", "\<\"especially\"\>", ",", "\<\"context\"\>", 
+       ",", "\<\"quantum\"\>", ",", "\<\"gravity\"\>", ",", "\<\"aim\"\>", 
+       ",", "\<\"letter\"\>", ",", "\<\"extend\"\>", ",", "\<\"concept\"\>", 
+       ",", "\<\"domain\"\>", ",", "\<\"field\"\>", ",", "\<\"theories\"\>", 
+       ",", "\<\"introducing\"\>", ",", "\<\"field\"\>", 
+       ",", "\<\"spaces\"\>", ",", "\<\".e.\"\>", ",", "\<\"phase\"\>", 
+       ",", "\<\"spaces\"\>", ",", "\<\"field\"\>", ",", "\<\"values\"\>", 
+       ",", "\<\"affine\"\>", ",", "\<\"spaces\"\>", 
+       ",", "\<\"discussing\"\>", ",", "\<\"motivation\"\>", 
+       ",", "\<\"general\"\>", ",", "\<\"aspects\"\>", 
+       ",", "\<\"approach\"\>", ",", "\<\"present\"\>", 
+       ",", "\<\"detailed\"\>", ",", "\<\"analysis\"\>", 
+       ",", "\<\"prototype\"\>", ",", "\<\"quantum\"\>", 
+       ",", "\<\"nonlinear\"\>", ",", "\<\"field\"\>", ",", "\<\"space\"\>", 
+       ",", "\<\"theory\"\>", ",", "\<\"scalar\"\>", ",", "\<\"field\"\>", 
+       ",", "\<\"minkowski\"\>", ",", "\<\"background\"\>", 
+       ",", "\<\"nonlinear\"\>", ",", "\<\"structure\"\>", 
+       ",", "\<\"field\"\>", ",", "\<\"space\"\>", ",", "\<\"leads\"\>", 
+       ",", "\<\"numerous\"\>", ",", "\<\"interesting\"\>", 
+       ",", "\<\"predictions\"\>", ",", "\<\"including\"\>", 
+       ",", "\<\"non-locality\"\>", ",", "\<\"generalization\"\>", 
+       ",", "\<\"uncertainty\"\>", ",", "\<\"relations\"\>", 
+       ",", "\<\"algebra\"\>", ",", "\<\"deformations\"\>", 
+       ",", "\<\"constraining\"\>", ",", "\<\"maximal\"\>", 
+       ",", "\<\"occupation\"\>", ",", "\<\"number\"\>", 
+       ",", "\<\"shifting\"\>", ",", "\<\"vacuum\"\>", ",", "\<\"energy\"\>", 
+       ",", "\<\"renormalization\"\>", ",", "\<\"charge\"\>", 
+       ",", "\<\"speed\"\>", ",", "\<\"propagation\"\>", ",", "\<\"field\"\>",
+        ",", "\<\"excitations\"\>", ",", "\<\"furthermore\"\>", 
+       ",", "\<\"compact\"\>", ",", "\<\"field\"\>", ",", "\<\"space\"\>", 
+       ",", "\<\"natural\"\>", ",", "\<\"way\"\>", ",", "\<\"implement\"\>", 
+       ",", "\<\"principle\"\>", ",", "\<\"finiteness\"\>", 
+       ",", "\<\"physical\"\>", ",", "\<\"theories\"\>", 
+       ",", "\<\"motivated\"\>", ",", "\<\"born-infeld\"\>", 
+       ",", "\<\"theory\"\>", ",", "\<\"presented\"\>", 
+       ",", "\<\"framework\"\>", ",", "\<\"variety\"\>", 
+       ",", "\<\"potential\"\>", ",", "\<\"applications\"\>", 
+       ",", "\<\"theories\"\>", ",", "\<\"fundamental\"\>", 
+       ",", "\<\"interactions\"\>", ",", "\<\"e.g.\"\>", 
+       ",", "\<\"quantum\"\>", ",", "\<\"gravity\"\>", 
+       ",", "\<\"condensed\"\>", ",", "\<\"matter\"\>", 
+       ",", "\<\"physics\"\>", ",", "\<\"e.g.\"\>", ",", "\<\"continuous\"\>",
+        ",", "\<\"spin\"\>", ",", "\<\"chains\"\>", ",", "\<\"shed\"\>", 
+       ",", "\<\"new\"\>", ",", "\<\"light\"\>", ",", "\<\"issue\"\>", 
+       ",", "\<\"divergences\"\>", ",", "\<\"quantum\"\>", 
+       ",", "\<\"field\"\>", ",", "\<\"theories\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"inspired\"\>", ",", "\<\"recent\"\>", 
+       ",", "\<\"progress\"\>", ",", "\<\"field\"\>", 
+       ",", "\<\"scattering\"\>", ",", "\<\"amplitudes\"\>", 
+       ",", "\<\"discuss\"\>", ",", "\<\"hypothetical\"\>", 
+       ",", "\<\"particles\"\>", ",", "\<\"characterised\"\>", 
+       ",", "\<\"double\"\>", ",", "\<\"copies\"\>", ",", "\<\"fermions\"\>", 
+       ",", "\<\"way\"\>", ",", "\<\"gravitons\"\>", ",", "\<\"viewed\"\>", 
+       ",", "\<\"double\"\>", ",", "\<\"copies\"\>", ",", "\<\"gauge\"\>", 
+       ",", "\<\"bosons\"\>", ",", "\<\"gravitons\"\>", 
+       ",", "\<\"hypothetical\"\>", ",", "\<\"particles\"\>", 
+       ",", "\<\"interact\"\>", ",", "\<\"gravitational\"\>", 
+       ",", "\<\"interactions\"\>", ",", "\<\"present\"\>", 
+       ",", "\<\"equivalent\"\>", ",", "\<\"methods\"\>", 
+       ",", "\<\"computation\"\>", ",", "\<\"relevant\"\>", 
+       ",", "\<\"scattering\"\>", ",", "\<\"amplitudes\"\>", 
+       ",", "\<\"hypothetical\"\>", ",", "\<\"particles\"\>", 
+       ",", "\<\"massive\"\>", ",", "\<\"non-relativistic\"\>"}], "}"}], ",", 
+     
+     RowBox[{"{", 
+      RowBox[{"\<\"consider\"\>", ",", "\<\"heterotic\"\>", 
+       ",", "\<\"string\"\>", ",", "\<\"backgrounds\"\>", 
+       ",", "\<\"four-dimensional\"\>", ",", "\<\"minkowski\"\>", 
+       ",", "\<\"space\"\>", ",", "\<\"n\"\>", ",", "\<\"1\"\>", 
+       ",", "\<\"supersymmetry\"\>", ",", "\<\"spontaneously\"\>", 
+       ",", "\<\"broken\"\>", ",", "\<\"low\"\>", ",", "\<\"scale\"\>", 
+       ",", "\<\"m\"\>", ",", "\<\"3/2\"\>", ",", "\<\"stringy\"\>", 
+       ",", "\<\"scherk-schwarz\"\>", ",", "\<\"mechanism\"\>", 
+       ",", "\<\"review\"\>", ",", "\<\"effective\"\>", ",", "\<\"gauge\"\>", 
+       ",", "\<\"couplings\"\>", ",", "\<\"1-loop\"\>", ",", "\<\"evade\"\>", 
+       ",", "\<\"decompactification\"\>", ",", "\<\"problem\"\>", 
+       ",", "\<\"namely\"\>", ",", "\<\"proportionality\"\>", 
+       ",", "\<\"gauge\"\>", ",", "\<\"threshold\"\>", 
+       ",", "\<\"corrections\"\>", ",", "\<\"large\"\>", 
+       ",", "\<\"volume\"\>", ",", "\<\"compact\"\>", ",", "\<\"space\"\>", 
+       ",", "\<\"involved\"\>", ",", "\<\"supersymmetry\"\>", 
+       ",", "\<\"breaking\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"study\"\>", ",", "\<\"consistency\"\>", 
+       ",", "\<\"dynamical\"\>", ",", "\<\"fermionic\"\>", 
+       ",", "\<\"matter\"\>", ",", "\<\"asymptotic\"\>", 
+       ",", "\<\"safety\"\>", ",", "\<\"scenario\"\>", ",", "\<\"quantum\"\>",
+        ",", "\<\"gravity\"\>", ",", "\<\"using\"\>", 
+       ",", "\<\"functional\"\>", ",", "\<\"renormalisation\"\>", 
+       ",", "\<\"group\"\>", ",", "\<\"scenario\"\>", ",", "\<\"suggests\"\>",
+        ",", "\<\"strongly\"\>", ",", "\<\"coupled\"\>", 
+       ",", "\<\"quantum\"\>", ",", "\<\"gravity\"\>", ",", "\<\"uv\"\>", 
+       ",", "\<\"expects\"\>", ",", "\<\"gravity-induced\"\>", 
+       ",", "\<\"fermion\"\>", ",", "\<\"self-interactions\"\>", 
+       ",", "\<\"energies\"\>", ",", "\<\"planck-scale\"\>", 
+       ",", "\<\"lead\"\>", ",", "\<\"chiral\"\>", ",", "\<\"symmetry\"\>", 
+       ",", "\<\"breaking\"\>", ",", "\<\"high\"\>", ",", "\<\"energies\"\>", 
+       ",", "\<\"large\"\>", ",", "\<\"fermion\"\>", ",", "\<\"masses\"\>", 
+       ",", "\<\"ir\"\>", ",", "\<\"present\"\>", ",", "\<\"analysis\"\>", 
+       ",", "\<\"based\"\>", ",", "\<\"previous\"\>", ",", "\<\"works\"\>", 
+       ",", "\<\"cite\"\>", ",", "\<\"christiansen\"\>", 
+       ",", "\<\"2015rva\"\>", ",", "\<\"meibohm\"\>", ",", "\<\"2015twa\"\>",
+        ",", "\<\"concludes\"\>", ",", "\<\"gravity-induced\"\>", 
+       ",", "\<\"chiral\"\>", ",", "\<\"symmetry\"\>", 
+       ",", "\<\"breaking\"\>", ",", "\<\"planck\"\>", ",", "\<\"scale\"\>", 
+       ",", "\<\"avoided\"\>", ",", "\<\"general\"\>", ",", "\<\"class\"\>", 
+       ",", "\<\"njl-type\"\>", ",", "\<\"models\"\>", 
+       ",", "\<\"regardless\"\>", ",", "\<\"number\"\>", 
+       ",", "\<\"fermion\"\>", ",", "\<\"flavours\"\>", 
+       ",", "\<\"suggests\"\>", ",", "\<\"phase\"\>", ",", "\<\"diagram\"\>", 
+       ",", "\<\"models\"\>", ",", "\<\"topologically\"\>", 
+       ",", "\<\"stable\"\>", ",", "\<\"influence\"\>", 
+       ",", "\<\"gravitational\"\>", ",", "\<\"interactions\"\>"}], "}"}], 
+     ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"study\"\>", ",", "\<\"shear\"\>", ",", "\<\"viscosity\"\>",
+        ",", "\<\"effective\"\>", ",", "\<\"hydrodynamic\"\>", 
+       ",", "\<\"theory\"\>", ",", "\<\"holographic\"\>", 
+       ",", "\<\"model\"\>", ",", "\<\"translational\"\>", 
+       ",", "\<\"symmetry\"\>", ",", "\<\"broken\"\>", 
+       ",", "\<\"massless\"\>", ",", "\<\"scalar\"\>", ",", "\<\"fields\"\>", 
+       ",", "\<\"identify\"\>", ",", "\<\"shear\"\>", 
+       ",", "\<\"viscosity\"\>", ",", "\<\"eta\"\>", 
+       ",", "\<\"coefficient\"\>", ",", "\<\"shear\"\>", 
+       ",", "\<\"tensor\"\>", ",", "\<\"modified\"\>", 
+       ",", "\<\"constitutive\"\>", ",", "\<\"relation\"\>", 
+       ",", "\<\"constructed\"\>", ",", "\<\"thermodynamic\"\>", 
+       ",", "\<\"quantities\"\>", ",", "\<\"fluid\"\>", 
+       ",", "\<\"velocity\"\>", ",", "\<\"scalar\"\>", ",", "\<\"fields\"\>", 
+       ",", "\<\"break\"\>", ",", "\<\"translational\"\>", 
+       ",", "\<\"symmetry\"\>", ",", "\<\"explicitly\"\>", 
+       ",", "\<\"construction\"\>", ",", "\<\"constitutive\"\>", 
+       ",", "\<\"relation\"\>", ",", "\<\"inspired\"\>", 
+       ",", "\<\"derived\"\>", ",", "\<\"fluid\"\>", ",", "\<\"gravity\"\>", 
+       ",", "\<\"correspondence\"\>", ",", "\<\"weakly\"\>", 
+       ",", "\<\"disordered\"\>", ",", "\<\"limit\"\>", ",", "\<\"m\"\>", 
+       ",", "\<\"t\"\>", ",", "\<\"ll\"\>", ",", "\<\"1\"\>", 
+       ",", "\<\"shear\"\>", ",", "\<\"viscosity\"\>", 
+       ",", "\<\"constitutive\"\>", ",", "\<\"relation\"\>", 
+       ",", "\<\"deviates\"\>", ",", "\<\"obtained\"\>", ",", "\<\"usual\"\>",
+        ",", "\<\"expression\"\>", ",", "\<\"eta\"\>", ",", "\<\"star\"\>", 
+       ",", "\<\"lim\"\>", ",", "\<\"omega\"\>", ",", "\<\"0\"\>", 
+       ",", "\<\"1\"\>", ",", "\<\"omega\"\>", ",", "\<\"text\"\>", 
+       ",", "\<\"im\"\>", ",", "\<\"g\"\>", ",", "\<\"r\"\>", 
+       ",", "\<\"t\"\>", ",", "\<\"xy\"\>", ",", "\<\"t\"\>", 
+       ",", "\<\"xy\"\>", ",", "\<\"omega\"\>", ",", "\<\"k\"\>", 
+       ",", "\<\"0\"\>", ",", "\<\"leading\"\>", ",", "\<\"order\"\>", 
+       ",", "\<\"disorder\"\>", ",", "\<\"strength\"\>", 
+       ",", "\<\"simple\"\>", ",", "\<\"holographic\"\>", 
+       ",", "\<\"model\"\>", ",", "\<\"broken\"\>", 
+       ",", "\<\"translational\"\>", ",", "\<\"symmetry\"\>", 
+       ",", "\<\"eta\"\>", ",", "\<\"s\"\>", ",", "\<\"eta\"\>", 
+       ",", "\<\"star\"\>", ",", "\<\"s\"\>", ",", "\<\"violate\"\>", 
+       ",", "\<\"bound\"\>", ",", "\<\"viscosity-entropy\"\>", 
+       ",", "\<\"ratio\"\>", ",", "\<\"arbitrary\"\>", 
+       ",", "\<\"disorder\"\>", ",", "\<\"strength\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"determining\"\>", ",", "\<\"general\"\>", 
+       ",", "\<\"consistent\"\>", ",", "\<\"scalar\"\>", 
+       ",", "\<\"tensor\"\>", ",", "\<\"theory\"\>", ",", "\<\"gravity\"\>", 
+       ",", "\<\"important\"\>", ",", "\<\"building\"\>", 
+       ",", "\<\"models\"\>", ",", "\<\"inflation\"\>", ",", "\<\"dark\"\>", 
+       ",", "\<\"energy\"\>", ",", "\<\"work\"\>", ",", "\<\"investigate\"\>",
+        ",", "\<\"number\"\>", ",", "\<\"degrees\"\>", ",", "\<\"freedom\"\>",
+        ",", "\<\"present\"\>", ",", "\<\"theory\"\>", ",", "\<\"beyond\"\>", 
+       ",", "\<\"horndeski\"\>", ",", "\<\"discuss\"\>", 
+       ",", "\<\"construct\"\>", ",", "\<\"theory\"\>", 
+       ",", "\<\"extrinsic\"\>", ",", "\<\"curvature\"\>", 
+       ",", "\<\"constant\"\>", ",", "\<\"scalar\"\>", ",", "\<\"field\"\>", 
+       ",", "\<\"hypersurface\"\>", ",", "\<\"simple\"\>", 
+       ",", "\<\"expression\"\>", ",", "\<\"action\"\>", 
+       ",", "\<\"guarantees\"\>", ",", "\<\"existence\"\>", 
+       ",", "\<\"primary\"\>", ",", "\<\"constraint\"\>", 
+       ",", "\<\"necessary\"\>", ",", "\<\"avoid\"\>", 
+       ",", "\<\"ostrogradsky\"\>", ",", "\<\"instability\"\>", 
+       ",", "\<\"analysis\"\>", ",", "\<\"completely\"\>", 
+       ",", "\<\"gauge-invariant\"\>", ",", "\<\"confirm\"\>", 
+       ",", "\<\"mixing\"\>", ",", "\<\"beyond\"\>", ",", "\<\"horndeski\"\>",
+        ",", "\<\"different\"\>", ",", "\<\"order\"\>", 
+       ",", "\<\"horndeski\"\>", ",", "\<\"obstructs\"\>", 
+       ",", "\<\"construction\"\>", ",", "\<\"primary\"\>", 
+       ",", "\<\"constraint\"\>", ",", "\<\"instead\"\>", 
+       ",", "\<\"mixing\"\>", ",", "\<\"actions\"\>", ",", "\<\"order\"\>", 
+       ",", "\<\"theory\"\>", ",", "\<\"mapped\"\>", ",", "\<\"horndeski\"\>",
+        ",", "\<\"generalised\"\>", ",", "\<\"disformal\"\>", 
+       ",", "\<\"transformation\"\>", ",", "\<\"mapping\"\>", 
+       ",", "\<\"impossible\"\>", ",", "\<\"beyond\"\>", 
+       ",", "\<\"horndeski\"\>", ",", "\<\"theory\"\>", 
+       ",", "\<\"invariant\"\>", ",", "\<\"transformation\"\>", 
+       ",", "\<\"picture\"\>", ",", "\<\"emerges\"\>", ",", "\<\"beyond\"\>", 
+       ",", "\<\"horndeski\"\>", ",", "\<\"healthy\"\>", 
+       ",", "\<\"isolated\"\>", ",", "\<\"theory\"\>", 
+       ",", "\<\"combined\"\>", ",", "\<\"horndeski\"\>", 
+       ",", "\<\"horndeski\"\>", ",", "\<\"likely\"\>", 
+       ",", "\<\"propagates\"\>", ",", "\<\"ghost\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"propose\"\>", ",", "\<\"study\"\>", ",", "\<\"quantum\"\>",
+        ",", "\<\"toy\"\>", ",", "\<\"model\"\>", ",", "\<\"black\"\>", 
+       ",", "\<\"hole\"\>", ",", "\<\"dynamics\"\>", ",", "\<\"model\"\>", 
+       ",", "\<\"unitary\"\>", ",", "\<\"displays\"\>", 
+       ",", "\<\"quantum\"\>", ",", "\<\"thermalization\"\>", 
+       ",", "\<\"hamiltonian\"\>", ",", "\<\"couples\"\>", 
+       ",", "\<\"oscillator\"\>", ",", "\<\"feature\"\>", 
+       ",", "\<\"intended\"\>", ",", "\<\"emulate\"\>", ",", "\<\"color\"\>", 
+       ",", "\<\"sector\"\>", ",", "\<\"physics\"\>", ",", "\<\"large\"\>", 
+       ",", "\<\"mathcal\"\>", ",", "\<\"n\"\>", ",", "\<\"matrix\"\>", 
+       ",", "\<\"models\"\>", ",", "\<\"considering\"\>", 
+       ",", "\<\"equilibrium\"\>", ",", "\<\"initial\"\>", 
+       ",", "\<\"states\"\>", ",", "\<\"analytically\"\>", 
+       ",", "\<\"compute\"\>", ",", "\<\"time\"\>", ",", "\<\"evolution\"\>", 
+       ",", "\<\"correlator\"\>", ",", "\<\"theory\"\>", 
+       ",", "\<\"entanglement\"\>", ",", "\<\"entropies\"\>", 
+       ",", "\<\"allowing\"\>", ",", "\<\"proper\"\>", 
+       ",", "\<\"discussion\"\>", ",", "\<\"global\"\>", 
+       ",", "\<\"thermalization\"\>", ",", "\<\"scrambling\"\>", 
+       ",", "\<\"information\"\>", ",", "\<\"entire\"\>", 
+       ",", "\<\"system\"\>", ",", "\<\"microscopic\"\>", 
+       ",", "\<\"non-locality\"\>", ",", "\<\"causes\"\>", 
+       ",", "\<\"factorization\"\>", ",", "\<\"reduced\"\>", 
+       ",", "\<\"density\"\>", ",", "\<\"matrices\"\>", 
+       ",", "\<\"entanglement\"\>", ",", "\<\"just\"\>", 
+       ",", "\<\"depends\"\>", ",", "\<\"time\"\>", ",", "\<\"evolution\"\>", 
+       ",", "\<\"occupation\"\>", ",", "\<\"densities\"\>", 
+       ",", "\<\"second\"\>", ",", "\<\"article\"\>", ",", "\<\"gained\"\>", 
+       ",", "\<\"intuition\"\>", ",", "\<\"extends\"\>", ",", "\<\"large\"\>",
+        ",", "\<\"mathcal\"\>", ",", "\<\"n\"\>", ",", "\<\"matrix\"\>", 
+       ",", "\<\"models\"\>", ",", "\<\"provide\"\>", ",", "\<\"gauge\"\>", 
+       ",", "\<\"invariant\"\>", ",", "\<\"entanglement\"\>", 
+       ",", "\<\"entropy\"\>", ",", "\<\"generalized\"\>", 
+       ",", "\<\"free\"\>", ",", "\<\"fields\"\>", ",", "\<\"depending\"\>", 
+       ",", "\<\"solely\"\>", ",", "\<\"quasinormal\"\>", 
+       ",", "\<\"frequencies\"\>", ",", "\<\"results\"\>", 
+       ",", "\<\"challenge\"\>", ",", "\<\"fast\"\>", 
+       ",", "\<\"scrambling\"\>", ",", "\<\"conjecture\"\>", 
+       ",", "\<\"point\"\>", ",", "\<\"natural\"\>", ",", "\<\"scenario\"\>", 
+       ",", "\<\"emergence\"\>", ",", "\<\"so-called\"\>", 
+       ",", "\<\"brick\"\>", ",", "\<\"wall\"\>", ",", "\<\"stretched\"\>", 
+       ",", "\<\"horizon\"\>", ",", "\<\"finally\"\>", 
+       ",", "\<\"peculiarities\"\>", ",", "\<\"models\"\>", 
+       ",", "\<\"regards\"\>", ",", "\<\"thermodynamic\"\>", 
+       ",", "\<\"limit\"\>", ",", "\<\"information\"\>", 
+       ",", "\<\"paradox\"\>", ",", "\<\"highlighted\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"q\"\>", ",", "\<\"theory\"\>", ",", "\<\"formalism\"\>", 
+       ",", "\<\"aims\"\>", ",", "\<\"describe\"\>", 
+       ",", "\<\"thermodynamics\"\>", ",", "\<\"dynamics\"\>", 
+       ",", "\<\"deep\"\>", ",", "\<\"quantum\"\>", ",", "\<\"vacuum\"\>", 
+       ",", "\<\"thermodynamics\"\>", ",", "\<\"leads\"\>", 
+       ",", "\<\"exact\"\>", ",", "\<\"cancellation\"\>", 
+       ",", "\<\"quantum-field\"\>", ",", "\<\"zero-point-energies\"\>", 
+       ",", "\<\"equilibrium\"\>", ",", "\<\"partly\"\>", 
+       ",", "\<\"solves\"\>", ",", "\<\"main\"\>", 
+       ",", "\<\"cosmological\"\>", ",", "\<\"constant\"\>", 
+       ",", "\<\"problem\"\>", ",", "\<\"reversible\"\>", 
+       ",", "\<\"dynamics\"\>", ",", "\<\"spatially-flat\"\>", 
+       ",", "\<\"friedmann-robertson-walker\"\>", ",", "\<\"universe\"\>", 
+       ",", "\<\"asymptotically\"\>", ",", "\<\"approaches\"\>", 
+       ",", "\<\"minkowski\"\>", ",", "\<\"vacuum\"\>", ",", "\<\"big\"\>", 
+       ",", "\<\"bang\"\>", ",", "\<\"started\"\>", ",", "\<\"initial\"\>", 
+       ",", "\<\"equilibrium\"\>", ",", "\<\"state\"\>", 
+       ",", "\<\"extend\"\>", ",", "\<\"q\"\>", ",", "\<\"theory\"\>", 
+       ",", "\<\"introducing\"\>", ",", "\<\"dissipation\"\>", 
+       ",", "\<\"irreversible\"\>", ",", "\<\"processes\"\>", 
+       ",", "\<\"neglecting\"\>", ",", "\<\"possible\"\>", 
+       ",", "\<\"instability\"\>", ",", "\<\"de-sitter\"\>", 
+       ",", "\<\"vacuum\"\>", ",", "\<\"obtain\"\>", ",", "\<\"different\"\>",
+        ",", "\<\"scenarios\"\>", ",", "\<\"de-sitter\"\>", 
+       ",", "\<\"asymptote\"\>", ",", "\<\"collapse\"\>", 
+       ",", "\<\"final\"\>", ",", "\<\"singularity\"\>", 
+       ",", "\<\"minkowski\"\>", ",", "\<\"asymptote\"\>", 
+       ",", "\<\"requires\"\>", ",", "\<\"fine-tuning\"\>", 
+       ",", "\<\"initial\"\>", ",", "\<\"conditions\"\>", 
+       ",", "\<\"suggests\"\>", ",", "\<\"q\"\>", ",", "\<\"theory\"\>", 
+       ",", "\<\"approach\"\>", ",", "\<\"decay\"\>", 
+       ",", "\<\"de-sitter\"\>", ",", "\<\"vacuum\"\>", 
+       ",", "\<\"necessary\"\>", ",", "\<\"condition\"\>", 
+       ",", "\<\"dynamical\"\>", ",", "\<\"solution\"\>", 
+       ",", "\<\"cosmological\"\>", ",", "\<\"constant\"\>", 
+       ",", "\<\"problem\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"consider\"\>", ",", "\<\"certain\"\>", ",", "\<\"1/4\"\>", 
+       ",", "\<\"bps\"\>", ",", "\<\"wilson\"\>", ",", "\<\"loop\"\>", 
+       ",", "\<\"operators\"\>", ",", "\<\"su\"\>", ",", "\<\"n\"\>", 
+       ",", "\<\"cal\"\>", ",", "\<\"n\"\>", ",", "\<\"4\"\>", 
+       ",", "\<\"supersymmetric\"\>", ",", "\<\"yang-mills\"\>", 
+       ",", "\<\"theory\"\>", ",", "\<\"expectation\"\>", 
+       ",", "\<\"value\"\>", ",", "\<\"computed\"\>", ",", "\<\"exactly\"\>", 
+       ",", "\<\"via\"\>", ",", "\<\"supersymmetric\"\>", 
+       ",", "\<\"localization\"\>", ",", "\<\"holographically\"\>", 
+       ",", "\<\"operators\"\>", ",", "\<\"mapped\"\>", 
+       ",", "\<\"fundamental\"\>", ",", "\<\"strings\"\>", 
+       ",", "\<\"ads5\"\>", ",", "\<\"x\"\>", ",", "\<\"s5\"\>", 
+       ",", "\<\"string\"\>", ",", "\<\"on-shell\"\>", ",", "\<\"action\"\>", 
+       ",", "\<\"reproduces\"\>", ",", "\<\"large\"\>", ",", "\<\"n\"\>", 
+       ",", "\<\"large\"\>", ",", "\<\"coupling\"\>", ",", "\<\"limit\"\>", 
+       ",", "\<\"gauge\"\>", ",", "\<\"theory\"\>", 
+       ",", "\<\"expectation\"\>", ",", "\<\"value\"\>", 
+       ",", "\<\"according\"\>", ",", "\<\"ads\"\>", ",", "\<\"cft\"\>", 
+       ",", "\<\"correspondence\"\>", ",", "\<\"precise\"\>", 
+       ",", "\<\"match\"\>", ",", "\<\"subleading\"\>", 
+       ",", "\<\"corrections\"\>", ",", "\<\"limits\"\>", 
+       ",", "\<\"perform\"\>", ",", "\<\"test\"\>", ",", "\<\"match\"\>", 
+       ",", "\<\"next-to-leading\"\>", ",", "\<\"order\"\>", 
+       ",", "\<\"string\"\>", ",", "\<\"theory\"\>", ",", "\<\"deriving\"\>", 
+       ",", "\<\"spectrum\"\>", ",", "\<\"quantum\"\>", 
+       ",", "\<\"fluctuations\"\>", ",", "\<\"classical\"\>", 
+       ",", "\<\"string\"\>", ",", "\<\"solution\"\>", 
+       ",", "\<\"computing\"\>", ",", "\<\"corresponding\"\>", 
+       ",", "\<\"1-loop\"\>", ",", "\<\"effective\"\>", ",", "\<\"action\"\>",
+        ",", "\<\"discuss\"\>", ",", "\<\"detail\"\>", 
+       ",", "\<\"supermultiplet\"\>", ",", "\<\"structure\"\>", 
+       ",", "\<\"fluctuations\"\>", ",", "\<\"remove\"\>", 
+       ",", "\<\"possible\"\>", ",", "\<\"source\"\>", 
+       ",", "\<\"ambiguity\"\>", ",", "\<\"ghost\"\>", ",", "\<\"zero\"\>", 
+       ",", "\<\"mode\"\>", ",", "\<\"measure\"\>", ",", "\<\"compare\"\>", 
+       ",", "\<\"1/4\"\>", ",", "\<\"bps\"\>", ",", "\<\"configuration\"\>", 
+       ",", "\<\"1/2\"\>", ",", "\<\"bps\"\>", ",", "\<\"dual\"\>", 
+       ",", "\<\"circular\"\>", ",", "\<\"wilson\"\>", ",", "\<\"loop\"\>", 
+       ",", "\<\"discrepancy\"\>", ",", "\<\"string\"\>", 
+       ",", "\<\"theory\"\>", ",", "\<\"result\"\>", ",", "\<\"gauge\"\>", 
+       ",", "\<\"theory\"\>", ",", "\<\"prediction\"\>", 
+       ",", "\<\"confirming\"\>", ",", "\<\"previous\"\>", 
+       ",", "\<\"result\"\>", ",", "\<\"literature\"\>", ",", "\<\"able\"\>", 
+       ",", "\<\"track\"\>", ",", "\<\"modes\"\>", ",", "\<\"discrepancy\"\>",
+        ",", "\<\"originates\"\>", ",", "\<\"modes\"\>", 
+       ",", "\<\"expected\"\>", ",", "\<\"result\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"taking\"\>", ",", "\<\"math\"\>", ",", "\<\"0606786\"\>", 
+       ",", "\<\"inspiration\"\>", ",", "\<\"study\"\>", 
+       ",", "\<\"intrinsic\"\>", ",", "\<\"torsion\"\>", ",", "\<\"su\"\>", 
+       ",", "\<\"2\"\>", ",", "\<\"structure\"\>", ",", "\<\"manifold\"\>", 
+       ",", "\<\"six\"\>", ",", "\<\"dimensions\"\>", ",", "\<\"formula\"\>", 
+       ",", "\<\"ricci\"\>", ",", "\<\"scalar\"\>", ",", "\<\"terms\"\>", 
+       ",", "\<\"torsion\"\>", ",", "\<\"classes\"\>", 
+       ",", "\<\"derivation\"\>", ",", "\<\"founded\"\>", ",", "\<\"su\"\>", 
+       ",", "\<\"3\"\>", ",", "\<\"result\"\>", ",", "\<\"coming\"\>", 
+       ",", "\<\"aforementioned\"\>", ",", "\<\"paper\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"extend\"\>", ",", "\<\"results\"\>", ",", "\<\"arxiv\"\>", 
+       ",", "\<\"1401.7016\"\>", ",", "\<\"computing\"\>", 
+       ",", "\<\"loop\"\>", ",", "\<\"partition\"\>", 
+       ",", "\<\"functions\"\>", ",", "\<\"massive\"\>", 
+       ",", "\<\"fields\"\>", ",", "\<\"spin\"\>", ",", "\<\"half\"\>", 
+       ",", "\<\"ads_2\"\>", ",", "\<\"using\"\>", ",", "\<\"quasinormal\"\>",
+        ",", "\<\"mode\"\>", ",", "\<\"method\"\>", ",", "\<\"proposed\"\>", 
+       ",", "\<\"denef\"\>", ",", "\<\"hartnoll\"\>", ",", "\<\"sachdev\"\>", 
+       ",", "\<\"arxiv\"\>", ",", "\<\"0908.2657\"\>", ",", "\<\"finite\"\>", 
+       ",", "\<\"representations\"\>", ",", "\<\"2,1\"\>", 
+       ",", "\<\"spin\"\>", ",", "\<\"zero\"\>", ",", "\<\"spin\"\>", 
+       ",", "\<\"half\"\>", ",", "\<\"consisting\"\>", ",", "\<\"highest\"\>",
+        ",", "\<\"weight\"\>", ",", "\<\"state\"\>", ",", "\<\"h\"\>", 
+       ",", "\<\"rangle\"\>", ",", "\<\"descendants\"\>", 
+       ",", "\<\"non-unitary\"\>", ",", "\<\"values\"\>", ",", "\<\"h\"\>", 
+       ",", "\<\"finite\"\>", ",", "\<\"representations\"\>", 
+       ",", "\<\"capture\"\>", ",", "\<\"poles\"\>", ",", "\<\"zeroes\"\>", 
+       ",", "\<\"loop\"\>", ",", "\<\"determinants\"\>", 
+       ",", "\<\"asymptotic\"\>", ",", "\<\"behavior\"\>", 
+       ",", "\<\"partition\"\>", ",", "\<\"functions\"\>", 
+       ",", "\<\"easily\"\>", ",", "\<\"computed\"\>", ",", "\<\"using\"\>", 
+       ",", "\<\"large\"\>", ",", "\<\"mass\"\>", ",", "\<\"heat\"\>", 
+       ",", "\<\"kernel\"\>", ",", "\<\"expansion\"\>", 
+       ",", "\<\"sufficient\"\>", ",", "\<\"determine\"\>", 
+       ",", "\<\"answer\"\>", ",", "\<\"loop\"\>", 
+       ",", "\<\"determinants\"\>", ",", "\<\"discuss\"\>", 
+       ",", "\<\"extensions\"\>", ",", "\<\"higher\"\>", 
+       ",", "\<\"dimensional\"\>", ",", "\<\"ads\"\>", ",", "\<\"2n\"\>", 
+       ",", "\<\"higher\"\>", ",", "\<\"spins\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"derive\"\>", ",", "\<\"extended\"\>", 
+       ",", "\<\"supersymmetric\"\>", ",", "\<\"galilean\"\>", 
+       ",", "\<\"conformal\"\>", ",", "\<\"algebra\"\>", ",", "\<\"sgca\"\>", 
+       ",", "\<\"spacetime\"\>", ",", "\<\"dimensions\"\>", 
+       ",", "\<\"method\"\>", ",", "\<\"group\"\>", 
+       ",", "\<\"contraction\"\>", ",", "\<\"2d\"\>", ",", "\<\"mathcal\"\>", 
+       ",", "\<\"n\"\>", ",", "\<\"2,2\"\>", ",", "\<\"superconformal\"\>", 
+       ",", "\<\"algebra\"\>", ",", "\<\"parent\"\>", ",", "\<\"daughter\"\>",
+        ",", "\<\"algebras\"\>", ",", "\<\"infinite-dimensional\"\>", 
+       ",", "\<\"provide\"\>", ",", "\<\"representation\"\>", 
+       ",", "\<\"theory\"\>", ",", "\<\"algebra\"\>", ",", "\<\"adopt\"\>", 
+       ",", "\<\"superspace\"\>", ",", "\<\"formalism\"\>", 
+       ",", "\<\"sgca\"\>", ",", "\<\"fields\"\>", ",", "\<\"allowing\"\>", 
+       ",", "\<\"write\"\>", ",", "\<\"compact\"\>", ",", "\<\"notation\"\>", 
+       ",", "\<\"components\"\>", ",", "\<\"superfields\"\>", 
+       ",", "\<\"discuss\"\>", ",", "\<\"correlation\"\>", 
+       ",", "\<\"functions\"\>", ",", "\<\"short\"\>", 
+       ",", "\<\"supermultiplets\"\>", ",", "\<\"null\"\>", 
+       ",", "\<\"states\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"paper\"\>", ",", "\<\"construct\"\>", ",", "\<\"new\"\>", 
+       ",", "\<\"class\"\>", ",", "\<\"topological\"\>", ",", "\<\"black\"\>",
+        ",", "\<\"hole\"\>", ",", "\<\"lifshitz\"\>", 
+       ",", "\<\"solutions\"\>", ",", "\<\"presence\"\>", 
+       ",", "\<\"nonlinear\"\>", ",", "\<\"exponential\"\>", 
+       ",", "\<\"electrodynamics\"\>", ",", "\<\"einstein-dilaton\"\>", 
+       ",", "\<\"gravity\"\>", ",", "\<\"reality\"\>", 
+       ",", "\<\"lifshitz\"\>", ",", "\<\"supporting\"\>", 
+       ",", "\<\"maxwell\"\>", ",", "\<\"matter\"\>", ",", "\<\"fields\"\>", 
+       ",", "\<\"exclude\"\>", ",", "\<\"negative\"\>", 
+       ",", "\<\"horizon\"\>", ",", "\<\"curvature\"\>", 
+       ",", "\<\"solutions\"\>", ",", "\<\"except\"\>", 
+       ",", "\<\"asymptotic\"\>", ",", "\<\"ads\"\>", ",", "\<\"case\"\>", 
+       ",", "\<\"calculating\"\>", ",", "\<\"conserved\"\>", 
+       ",", "\<\"thermodynamical\"\>", ",", "\<\"quantities\"\>", 
+       ",", "\<\"obtain\"\>", ",", "\<\"smarr\"\>", ",", "\<\"type\"\>", 
+       ",", "\<\"formula\"\>", ",", "\<\"mass\"\>", ",", "\<\"confirm\"\>", 
+       ",", "\<\"thermodynamics\"\>", ",", "\<\"law\"\>", 
+       ",", "\<\"satisfied\"\>", ",", "\<\"black\"\>", ",", "\<\"hole\"\>", 
+       ",", "\<\"horizon\"\>", ",", "\<\"afterward\"\>", ",", "\<\"study\"\>",
+        ",", "\<\"thermal\"\>", ",", "\<\"stability\"\>", 
+       ",", "\<\"solutions\"\>", ",", "\<\"figure\"\>", 
+       ",", "\<\"effects\"\>", ",", "\<\"different\"\>", 
+       ",", "\<\"parameters\"\>", ",", "\<\"stability\"\>", 
+       ",", "\<\"solutions\"\>", ",", "\<\"thermal\"\>", 
+       ",", "\<\"perturbations\"\>", ",", "\<\"apply\"\>", 
+       ",", "\<\"gauge\"\>", ",", "\<\"gravity\"\>", ",", "\<\"duality\"\>", 
+       ",", "\<\"order\"\>", ",", "\<\"calculate\"\>", ",", "\<\"ratio\"\>", 
+       ",", "\<\"shear\"\>", ",", "\<\"viscosity\"\>", ",", "\<\"entropy\"\>",
+        ",", "\<\"three-dimensional\"\>", ",", "\<\"hydrodynamic\"\>", 
+       ",", "\<\"system\"\>", ",", "\<\"using\"\>", ",", "\<\"pole\"\>", 
+       ",", "\<\"method\"\>", ",", "\<\"furthermore\"\>", 
+       ",", "\<\"study\"\>", ",", "\<\"behavior\"\>", 
+       ",", "\<\"holographic\"\>", ",", "\<\"conductivity\"\>", 
+       ",", "\<\"two-dimensional\"\>", ",", "\<\"systems\"\>", 
+       ",", "\<\"graphene\"\>", ",", "\<\"consider\"\>", 
+       ",", "\<\"linear\"\>", ",", "\<\"maxwell\"\>", 
+       ",", "\<\"nonlinear\"\>", ",", "\<\"exponential\"\>", 
+       ",", "\<\"electrodynamics\"\>", ",", "\<\"separately\"\>", 
+       ",", "\<\"disclose\"\>", ",", "\<\"effect\"\>", 
+       ",", "\<\"nonlinearity\"\>", ",", "\<\"holographic\"\>", 
+       ",", "\<\"conductivity\"\>", ",", "\<\"indicate\"\>", 
+       ",", "\<\"holographic\"\>", ",", "\<\"conductivity\"\>", 
+       ",", "\<\"vanishes\"\>", ",", "\<\"z\"\>", ",", "\<\"3\"\>", 
+       ",", "\<\"case\"\>", ",", "\<\"nonlinear\"\>", 
+       ",", "\<\"electrodynamics\"\>", ",", "\<\"linear\"\>", 
+       ",", "\<\"maxwell\"\>", ",", "\<\"case\"\>", ",", "\<\"finally\"\>", 
+       ",", "\<\"solve\"\>", ",", "\<\"perturbative\"\>", 
+       ",", "\<\"additional\"\>", ",", "\<\"field\"\>", 
+       ",", "\<\"equations\"\>", ",", "\<\"numerically\"\>", 
+       ",", "\<\"plot\"\>", ",", "\<\"behaviors\"\>", ",", "\<\"real\"\>", 
+       ",", "\<\"imaginary\"\>", ",", "\<\"parts\"\>", 
+       ",", "\<\"conductivity\"\>", ",", "\<\"asymptotic\"\>", 
+       ",", "\<\"ads\"\>", ",", "\<\"lifshitz\"\>", ",", "\<\"cases\"\>", 
+       ",", "\<\"present\"\>", ",", "\<\"experimental\"\>", 
+       ",", "\<\"results\"\>", ",", "\<\"match\"\>", ",", "\<\"numerical\"\>",
+        ",", "\<\"ones\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"consider\"\>", ",", "\<\"problem\"\>", 
+       ",", "\<\"defining\"\>", ",", "\<\"localized\"\>", 
+       ",", "\<\"subsystems\"\>", ",", "\<\"gauge\"\>", ",", "\<\"theory\"\>",
+        ",", "\<\"gravity\"\>", ",", "\<\"systems\"\>", 
+       ",", "\<\"associated\"\>", ",", "\<\"spacelike\"\>", 
+       ",", "\<\"hypersurfaces\"\>", ",", "\<\"boundaries\"\>", 
+       ",", "\<\"provide\"\>", ",", "\<\"natural\"\>", ",", "\<\"setting\"\>",
+        ",", "\<\"studying\"\>", ",", "\<\"entanglement\"\>", 
+       ",", "\<\"entropy\"\>", ",", "\<\"regions\"\>", ",", "\<\"space\"\>", 
+       ",", "\<\"present\"\>", ",", "\<\"general\"\>", 
+       ",", "\<\"formalism\"\>", ",", "\<\"associate\"\>", 
+       ",", "\<\"gauge-invariant\"\>", ",", "\<\"classical\"\>", 
+       ",", "\<\"phase\"\>", ",", "\<\"space\"\>", ",", "\<\"spatial\"\>", 
+       ",", "\<\"slice\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"introducing\"\>", ",", "\<\"new\"\>", ",", "\<\"degrees\"\>",
+        ",", "\<\"freedom\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"yang-mills\"\>", ",", "\<\"theory\"\>", ",", "\<\"new\"\>", 
+       ",", "\<\"degrees\"\>", ",", "\<\"freedom\"\>", ",", "\<\"choice\"\>", 
+       ",", "\<\"gauge\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"transformations\"\>", ",", "\<\"generated\"\>", 
+       ",", "\<\"normal\"\>", ",", "\<\"component\"\>", 
+       ",", "\<\"nonabelian\"\>", ",", "\<\"electric\"\>", 
+       ",", "\<\"field\"\>", ",", "\<\"general\"\>", 
+       ",", "\<\"relativity\"\>", ",", "\<\"new\"\>", ",", "\<\"degrees\"\>", 
+       ",", "\<\"freedom\"\>", ",", "\<\"location\"\>", 
+       ",", "\<\"codimension-2\"\>", ",", "\<\"surface\"\>", 
+       ",", "\<\"choice\"\>", ",", "\<\"conformal\"\>", ",", "\<\"normal\"\>",
+        ",", "\<\"frame\"\>", ",", "\<\"degrees\"\>", ",", "\<\"freedom\"\>", 
+       ",", "\<\"transform\"\>", ",", "\<\"group\"\>", ",", "\<\"surface\"\>",
+        ",", "\<\"symmetries\"\>", ",", "\<\"consisting\"\>", 
+       ",", "\<\"diffeomorphisms\"\>", ",", "\<\"codimension-2\"\>", 
+       ",", "\<\"boundary\"\>", ",", "\<\"position-dependent\"\>", 
+       ",", "\<\"linear\"\>", ",", "\<\"deformations\"\>", 
+       ",", "\<\"normal\"\>", ",", "\<\"plane\"\>", 
+       ",", "\<\"observables\"\>", ",", "\<\"generate\"\>", 
+       ",", "\<\"symmetries\"\>", ",", "\<\"consisting\"\>", 
+       ",", "\<\"conformal\"\>", ",", "\<\"normal\"\>", ",", "\<\"metric\"\>",
+        ",", "\<\"curvature\"\>", ",", "\<\"normal\"\>", 
+       ",", "\<\"connection\"\>", ",", "\<\"discuss\"\>", 
+       ",", "\<\"implications\"\>", ",", "\<\"problem\"\>", 
+       ",", "\<\"defining\"\>", ",", "\<\"entanglement\"\>", 
+       ",", "\<\"entropy\"\>", ",", "\<\"quantum\"\>", ",", "\<\"gravity\"\>",
+        ",", "\<\"work\"\>", ",", "\<\"suggests\"\>", 
+       ",", "\<\"bekenstein-hawking\"\>", ",", "\<\"entropy\"\>", 
+       ",", "\<\"arise\"\>", ",", "\<\"different\"\>", ",", "\<\"ways\"\>", 
+       ",", "\<\"gluing\"\>", ",", "\<\"partial\"\>", ",", "\<\"cauchy\"\>", 
+       ",", "\<\"surfaces\"\>", ",", "\<\"cross-section\"\>", 
+       ",", "\<\"horizon\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"consider\"\>", ",", "\<\"string\"\>", ",", "\<\"pair\"\>", 
+       ",", "\<\"production\"\>", ",", "\<\"non\"\>", 
+       ",", "\<\"homogeneous\"\>", ",", "\<\"electric\"\>", 
+       ",", "\<\"backgrounds\"\>", ",", "\<\"study\"\>", 
+       ",", "\<\"particular\"\>", ",", "\<\"configurations\"\>", 
+       ",", "\<\"addressed\"\>", ",", "\<\"euclidean\"\>", 
+       ",", "\<\"world-sheet\"\>", ",", "\<\"instanton\"\>", 
+       ",", "\<\"technique\"\>", ",", "\<\"analogue\"\>", 
+       ",", "\<\"world-line\"\>", ",", "\<\"instanton\"\>", 
+       ",", "\<\"particles\"\>", ",", "\<\"case\"\>", ",", "\<\"string\"\>", 
+       ",", "\<\"suspended\"\>", ",", "\<\"d-branes\"\>", ",", "\<\"flat\"\>",
+        ",", "\<\"space-time\"\>", ",", "\<\"second\"\>", ",", "\<\"case\"\>",
+        ",", "\<\"string\"\>", ",", "\<\"lives\"\>", ",", "\<\"ads\"\>", 
+       ",", "\<\"terminates\"\>", ",", "\<\"d-brane\"\>", 
+       ",", "\<\"realizes\"\>", ",", "\<\"holographic\"\>", 
+       ",", "\<\"schwinger\"\>", ",", "\<\"effect\"\>", 
+       ",", "\<\"regions\"\>", ",", "\<\"parameter\"\>", ",", "\<\"space\"\>",
+        ",", "\<\"result\"\>", ",", "\<\"approximated\"\>", 
+       ",", "\<\"known\"\>", ",", "\<\"analytical\"\>", 
+       ",", "\<\"formulas\"\>", ",", "\<\"particle\"\>", ",", "\<\"pair\"\>", 
+       ",", "\<\"production\"\>", ",", "\<\"non-homogeneous\"\>", 
+       ",", "\<\"background\"\>", ",", "\<\"string\"\>", ",", "\<\"pair\"\>", 
+       ",", "\<\"production\"\>", ",", "\<\"homogeneous\"\>", 
+       ",", "\<\"background\"\>", ",", "\<\"cases\"\>", 
+       ",", "\<\"effects\"\>", ",", "\<\"intrinsically\"\>", 
+       ",", "\<\"stringy\"\>", ",", "\<\"related\"\>", 
+       ",", "\<\"non-homogeneity\"\>", ",", "\<\"background\"\>", 
+       ",", "\<\"pair\"\>", ",", "\<\"production\"\>", 
+       ",", "\<\"enhanced\"\>", ",", "\<\"particles\"\>", ",", "\<\"time\"\>",
+        ",", "\<\"dependent\"\>", ",", "\<\"electric\"\>", 
+       ",", "\<\"field\"\>", ",", "\<\"backgrounds\"\>", 
+       ",", "\<\"string\"\>", ",", "\<\"nature\"\>", ",", "\<\"enhances\"\>", 
+       ",", "\<\"spacial\"\>", ",", "\<\"varying\"\>", 
+       ",", "\<\"electrical\"\>", ",", "\<\"background\"\>", 
+       ",", "\<\"fields\"\>", ",", "\<\"string\"\>", ",", "\<\"pair\"\>", 
+       ",", "\<\"production\"\>", ",", "\<\"suppressed\"\>", 
+       ",", "\<\"rate\"\>", ",", "\<\"particle\"\>", ",", "\<\"pair\"\>", 
+       ",", "\<\"production\"\>", ",", "\<\"discuss\"\>", 
+       ",", "\<\"detail\"\>", ",", "\<\"critical\"\>", ",", "\<\"field\"\>", 
+       ",", "\<\"affected\"\>", ",", "\<\"non-homogeneity\"\>", 
+       ",", "\<\"time\"\>", ",", "\<\"space\"\>", ",", "\<\"dependent\"\>", 
+       ",", "\<\"electric\"\>", ",", "\<\"field\"\>", 
+       ",", "\<\"backgrouds\"\>", ",", "\<\"comment\"\>", 
+       ",", "\<\"interesting\"\>", ",", "\<\"new\"\>", 
+       ",", "\<\"prediction\"\>", ",", "\<\"small\"\>", ",", "\<\"field\"\>", 
+       ",", "\<\"limit\"\>", ",", "\<\"third\"\>", ",", "\<\"case\"\>", 
+       ",", "\<\"consider\"\>", ",", "\<\"pair\"\>", 
+       ",", "\<\"production\"\>", ",", "\<\"holographic\"\>", 
+       ",", "\<\"confining\"\>", ",", "\<\"backgrounds\"\>", 
+       ",", "\<\"homogeneous\"\>", ",", "\<\"non-homogeneous\"\>", 
+       ",", "\<\"fields\"\>"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"\<\"consider\"\>", ",", "\<\"general\"\>", 
+       ",", "\<\"logarithmic\"\>", ",", "\<\"minimal\"\>", 
+       ",", "\<\"models\"\>", ",", "\<\"cal\"\>", ",", "\<\"lm\"\>", 
+       ",", "\<\"p\"\>", ",", "\<\"p\"\>", ",", "\<\"p\"\>", ",", "\<\"p\"\>",
+        ",", "\<\"coprime\"\>", ",", "\<\"strip\"\>", ",", "\<\"n$\"\>", 
+       ",", "\<\"columns\"\>", ",", "\<\"r\"\>", ",", "\<\"s\"\>", 
+       ",", "\<\"robin\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"conditions\"\>", ",", "\<\"introduced\"\>", 
+       ",", "\<\"pearce\"\>", ",", "\<\"rasmussen\"\>", 
+       ",", "\<\"tipunin\"\>", ",", "\<\"associated\"\>", 
+       ",", "\<\"conformal\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"conditions\"\>", ",", "\<\"labelled\"\>", ",", "\<\"kac\"\>",
+        ",", "\<\"labels\"\>", ",", "\<\"r\"\>", ",", "\<\"bbb\"\>", 
+       ",", "\<\"z\"\>", ",", "\<\"s\"\>", ",", "\<\"bbb\"\>", 
+       ",", "\<\"n\"\>", ",", "\<\"robin\"\>", ",", "\<\"vacuum\"\>", 
+       ",", "\<\"boundary\"\>", ",", "\<\"condition\"\>", 
+       ",", "\<\"labelled\"\>", ",", "\<\"r\"\>", ",", "\<\"s\"\>", 
+       ",", "\<\"frac\"\>", ",", "\<\"1\"\>", ",", "\<\"2\"\>", 
+       ",", "\<\"0\"\>", ",", "\<\"mbox\"\>", ",", "\<\"textstyle\"\>", 
+       ",", "\<\"frac\"\>", ",", "\<\"1\"\>", ",", "\<\"2\"\>", 
+       ",", "\<\"given\"\>", ",", "\<\"linear\"\>", 
+       ",", "\<\"combination\"\>", ",", "\<\"neumann\"\>", 
+       ",", "\<\"dirichlet\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"conditions\"\>", ",", "\<\"general\"\>", ",", "\<\"r\"\>", 
+       ",", "\<\"s\"\>", ",", "\<\"robin\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"conditions\"\>", ",", "\<\"constructed\"\>", 
+       ",", "\<\"using\"\>", ",", "\<\"fusion\"\>", ",", "\<\"acting\"\>", 
+       ",", "\<\"robin\"\>", ",", "\<\"vacuum\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"r\"\>", ",", "\<\"s\"\>", ",", "\<\"type\"\>", 
+       ",", "\<\"seam\"\>", ",", "\<\"consisting\"\>", ",", "\<\"r\"\>", 
+       ",", "\<\"type\"\>", ",", "\<\"seam\"\>", ",", "\<\"width\"\>", 
+       ",", "\<\"w\"\>", ",", "\<\"columns\"\>", ",", "\<\"s\"\>", 
+       ",", "\<\"type\"\>", ",", "\<\"seam\"\>", ",", "\<\"width\"\>", 
+       ",", "\<\"d\"\>", ",", "\<\"s-1\"\>", ",", "\<\"columns\"\>", 
+       ",", "\<\"r\"\>", ",", "\<\"type\"\>", ",", "\<\"seam\"\>", 
+       ",", "\<\"admits\"\>", ",", "\<\"arbitrary\"\>", 
+       ",", "\<\"boundary\"\>", ",", "\<\"field\"\>", ",", "\<\"fix\"\>", 
+       ",", "\<\"special\"\>", ",", "\<\"value\"\>", ",", "\<\"xi\"\>", 
+       ",", "\<\"tfrac\"\>", ",", "\<\"lambda\"\>", ",", "\<\"2\"\>", 
+       ",", "\<\"lambda\"\>", ",", "\<\"frac\"\>", ",", "\<\"p\"\>", 
+       ",", "\<\"p\"\>", ",", "\<\"pi\"\>", ",", "\<\"2p\"\>", 
+       ",", "\<\"crossing\"\>", ",", "\<\"parameter\"\>", ",", "\<\"s\"\>", 
+       ",", "\<\"type\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"introduces\"\>", ",", "\<\"d\"\>", ",", "\<\"defects\"\>", 
+       ",", "\<\"bulk\"\>", ",", "\<\"consider\"\>", 
+       ",", "\<\"associated\"\>", ",", "\<\"quantum\"\>", 
+       ",", "\<\"hamiltonians\"\>", ",", "\<\"calculate\"\>", 
+       ",", "\<\"analytically\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"free\"\>", ",", "\<\"energies\"\>", ",", "\<\"r\"\>", 
+       ",", "\<\"s\"\>", ",", "\<\"robin\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"conditions\"\>", ",", "\<\"using\"\>", 
+       ",", "\<\"finite-size\"\>", ",", "\<\"corrections\"\>", 
+       ",", "\<\"sequence\"\>", ",", "\<\"extrapolation\"\>", 
+       ",", "\<\"system\"\>", ",", "\<\"sizes\"\>", ",", "\<\"n\"\>", 
+       ",", "\<\"w\"\>", ",", "\<\"d\"\>", ",", "\<\"le\"\>", 
+       ",", "\<\"26\"\>", ",", "\<\"conformal\"\>", ",", "\<\"spectrum\"\>", 
+       ",", "\<\"boundary\"\>", ",", "\<\"operators\"\>", 
+       ",", "\<\"accessible\"\>", ",", "\<\"numerical\"\>", 
+       ",", "\<\"diagonalization\"\>", ",", "\<\"hamiltonians\"\>", 
+       ",", "\<\"fixing\"\>", ",", "\<\"parity\"\>", ",", "\<\"n$\"\>", 
+       ",", "\<\"r\"\>", ",", "\<\"ne\"\>", ",", "\<\"0\"\>", 
+       ",", "\<\"restricting\"\>", ",", "\<\"ground\"\>", 
+       ",", "\<\"state\"\>", ",", "\<\"sequences\"\>", ",", "\<\"w\"\>", 
+       ",", "\<\"big\"\>", ",", "\<\"lfloor\"\>", ",", "\<\"frac\"\>", 
+       ",", "\<\"r\"\>", ",", "\<\"p\"\>", ",", "\<\"p\"\>", 
+       ",", "\<\"big\"\>", ",", "\<\"rfloor\"\>", ",", "\<\"r\"\>", 
+       ",", "\<\"bbb\"\>", ",", "\<\"z\"\>", ",", "\<\"inverse\"\>", 
+       ",", "\<\"r\"\>", ",", "\<\"1\"\>", ",", "\<\"n\"\>", ",", "\<\"w\"\>",
+        ",", "\<\"d\"\>", ",", "\<\"big\"\>", ",", "\<\"lceil\"\>", 
+       ",", "\<\"frac\"\>", ",", "\<\"p\"\>", ",", "\<\"w\"\>", 
+       ",", "\<\"p\"\>", ",", "\<\"big\"\>", ",", "\<\"rceil\"\>", 
+       ",", "\<\"conformal\"\>", ",", "\<\"weights\"\>", 
+       ",", "\<\"values\"\>", ",", "\<\"delta\"\>", ",", "\<\"p\"\>", 
+       ",", "\<\"p\"\>", ",", "\<\"r\"\>", ",", "\<\"s\"\>", 
+       ",", "\<\"frac12\"\>", ",", "\<\"delta\"\>", ",", "\<\"p\"\>", 
+       ",", "\<\"p\"\>", ",", "\<\"r\"\>", ",", "\<\"s\"\>", 
+       ",", "\<\"given\"\>", ",", "\<\"usual\"\>", ",", "\<\"kac\"\>", 
+       ",", "\<\"formula\"\>", ",", "\<\"r\"\>", ",", "\<\"s\"\>", 
+       ",", "\<\"robin\"\>", ",", "\<\"boundary\"\>", 
+       ",", "\<\"conditions\"\>", ",", "\<\"conjugate\"\>", 
+       ",", "\<\"scaling\"\>", ",", "\<\"operators\"\>", 
+       ",", "\<\"half-integer\"\>", ",", "\<\"values\"\>", ",", "\<\"kac\"\>",
+        ",", "\<\"label\"\>", ",", "\<\"s\"\>", ",", "\<\"mbox\"\>", 
+       ",", "\<\"textstyle\"\>", ",", "\<\"frac\"\>", ",", "\<\"1\"\>", 
+       ",", "\<\"2\"\>"}], "}"}]}], "}"}]}], 
+  "\[RightAssociation]"}]], "Output",
+ CellChangeTimes->{3.931331477343483*^9, 3.931331534420907*^9},
+ CellLabel->"Out[433]=",
+ CellID->1448320681,ExpressionUUID->"c616a67f-955c-4e8e-8d53-269600c5e33c"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "More Examples",
+ Cell[BoxData[
+  TemplateBox[{"MoreExamples", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Extended examples in standardized sections.", "MoreInfoText"], 
+       BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "17a6c9e7-3b62-4caf-a9cd-aa88f4f5746a"]
+}], "ExtendedExamplesSection",
+ CellTags->"ExtendedExamples",
+ CellID->915574639,ExpressionUUID->"f6ab5320-4dc4-41a9-a6a3-5d346e6c2ab7"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Scope", "ExampleSection",ExpressionUUID->
+   "4bd6e879-88cf-43a3-9090-e122fd355cd9"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1342626918,ExpressionUUID->"42a1061d-0f7d-4e56-b752-d1a8b9e7db4b"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Generalizations & Extensions", "ExampleSection",ExpressionUUID->
+   "47a98ddd-d6d9-47d4-a269-bbc8e722322a"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1919931797,ExpressionUUID->"0bd60d92-9023-49cf-ac0c-d09fdf962645"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Options", "ExampleSection",ExpressionUUID->
+   "e79f9cd7-2ae3-4e15-9ef3-234b6f9ae359"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1994028480,ExpressionUUID->"8dc93667-2340-4883-840d-88735f8be3b6"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "\"Stopwords\"", "ExampleSubsection",ExpressionUUID->
+   "e5733d2a-3b28-41df-a6fb-54a7231c4824"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->6868278,ExpressionUUID->"9b9e92ce-8d73-46b2-af5f-3b94f18934ef"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "\"Dollar\"", "ExampleSubsection",ExpressionUUID->
+   "47fa5a85-0b41-4467-81ad-3dff81eaa7e7"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->1618515055,ExpressionUUID->"5edee1c4-ac66-473e-bffd-d2007bd55c91"]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Applications", "ExampleSection",ExpressionUUID->
+   "fc7c5cf0-757f-46d3-8112-5ded9eadc710"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->2100400189,ExpressionUUID->"5b7962c6-46a9-4a44-ad9b-d15914aad658"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Properties & Relations", "ExampleSection",ExpressionUUID->
+   "cdecae98-a257-4c64-8a98-9c90acd61704"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1089787137,ExpressionUUID->"418bcbc3-6f47-498e-8185-c406c851c1f1"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Possible Issues", "ExampleSection",ExpressionUUID->
+   "c788d628-0b96-41b8-a204-af4fef75404d"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->164386296,ExpressionUUID->"282d381f-9aeb-4829-873a-61e9d0d3ba12"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Interactive Examples", "ExampleSection",ExpressionUUID->
+   "507350e2-ebc7-4867-90a6-e3f01e1ccaa2"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1176506830,ExpressionUUID->"376710b3-67ab-430b-8525-b1a49d9f6c44"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Neat Examples", "ExampleSection",ExpressionUUID->
+   "c16aaed4-d293-4ade-9a88-cb93162731f0"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1668353881,ExpressionUUID->"1f5a4754-4dd6-40d5-9955-1af2b597d4a6"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Metadata", "MetadataSection",
+ CellID->329699088,ExpressionUUID->"aae879b2-fded-4d6a-8609-e457fdf2fbf8"],
+
+Cell[TextData[{
+ "New in: ",
+ Cell["XX", "HistoryData",
+  CellTags->"New",ExpressionUUID->"95418a0c-85da-49e4-8311-661ca94e71fc"],
+ " | Modified in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Modified",ExpressionUUID->"419c8bef-36cb-4e13-ba29-a6500ad4a136"],
+ " | Obsolete in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Obsolete",ExpressionUUID->
+  "72c6cea3-f06f-44ab-add2-2d251235aa44"]
+}], "History",
+ CellID->744762756,ExpressionUUID->"fa0fdf2c-617c-4203-b07d-d9aa5d825d52"],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Categorization",
+ Cell[BoxData[
+  TemplateBox[{"Metadata", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Metadata such as page URI, context, and type of documentation page.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "fdfee56d-3be9-47c8-91b8-602fa80f2ce7"]
+}], "CategorizationSection",
+ CellID->1692945376,ExpressionUUID->"0c89949d-091f-485d-8bb2-6b68dfb031ca"],
+
+Cell["Symbol", "Categorization",
+ CellLabel->"Entity Type",
+ CellID->1322095329,ExpressionUUID->"83f727f4-c0ac-4c2a-b262-233c0754cffc"],
+
+Cell["DanieleGregori/ArXivExplore", "Categorization",
+ CellLabel->"Paclet Name",
+ CellID->207172836,ExpressionUUID->"25a11cfe-a7c0-4c33-818c-803d97465526"],
+
+Cell["DanieleGregori`ArXivExplore`", "Categorization",
+ CellLabel->"Context",
+ CellID->882862865,ExpressionUUID->"86ec3dec-faa3-4fbb-8bf6-383711e8c45d"],
+
+Cell["DanieleGregori/ArXivExplore/ref/ArXivAbstractsCleanDated", \
+"Categorization",
+ CellLabel->"URI",
+ CellID->1311654932,ExpressionUUID->"e81aa2a0-fd2d-4051-b7a3-5da90b33bbd4"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Keywords", "KeywordsSection",
+ CellID->131482023,ExpressionUUID->"1b327386-4ff3-4fe0-83a1-b21ec5eaea5e"],
+
+Cell["XXXX", "Keywords",
+ CellID->57687798,ExpressionUUID->"da1e6008-0e22-4439-b020-5bd52932c3d0"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Syntax Templates", "TemplatesSection",
+ CellID->1043696189,ExpressionUUID->"7730f446-ce74-4729-9976-2637f4bddb9a"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Additional Function Template",
+ CellID->755419827,ExpressionUUID->"f0231f9c-07c2-475c-8587-2c3cb0f181af"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Arguments Pattern",
+ CellID->417711325,ExpressionUUID->"69a4bca6-b91e-49c8-99b7-5b93fff7aff7"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Local Variables",
+ CellID->350197232,ExpressionUUID->"37f55689-80da-4651-a14e-bd2ee43114ae"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Color Equal Signs",
+ CellID->1659685444,ExpressionUUID->"97534d18-782d-4d1a-a9f7-f514ba623d61"]
+}, Closed]]
+}, Open  ]]
+},
+WindowSize->{700, 770},
+WindowMargins->{{Automatic, 399}, {Automatic, 0}},
+TaggingRules-><|"Paclet" -> "DanieleGregori/ArXivExplore"|>,
+CellContext->"Global`",
+FrontEndVersion->"14.1 for Mac OS X x86 (64-bit) (July 16, 2024)",
+StyleDefinitions->FrontEnd`FileName[{"Wolfram"}, "FunctionPageStylesExt.nb", 
+  CharacterEncoding -> "UTF-8"],
+ExpressionUUID->"d5e85bde-b6c0-4c04-a9d4-a30bed55ee62"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{
+ "ExtendedExamples"->{
+  Cell[56372, 996, 487, 13, 58, "ExtendedExamplesSection",ExpressionUUID->"f6ab5320-4dc4-41a9-a6a3-5d346e6c2ab7",
+   CellTags->"ExtendedExamples",
+   CellID->915574639]}
+ }
+*)
+(*CellTagsIndex
+CellTagsIndex->{
+ {"ExtendedExamples", 62733, 1185}
+ }
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 121, 1, 72, "ObjectName",ExpressionUUID->"4afea25a-9c8a-4213-82c0-a93bba4efba6",
+ CellID->226411527],
+Cell[704, 25, 732, 16, 93, "Usage",ExpressionUUID->"7e57d866-14fb-461d-9294-e00fbcf83ccc",
+ CellID->2104995452],
+Cell[1439, 43, 129, 1, 26, "Notes",ExpressionUUID->"8b654363-dfe9-4ed0-bf3b-f757e3e2493f",
+ CellID->1012961086],
+Cell[1571, 46, 626, 14, 41, "3ColumnTableMod",ExpressionUUID->"54535ba5-48ba-4e51-875f-f059cdaa7887",
+ CellID->1734102633]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2234, 65, 459, 13, 38, "SeeAlsoSection",ExpressionUUID->"08b4ab18-8090-4588-9ac5-61aab33eb4f9",
+ CellID->1562379394],
+Cell[2696, 80, 1654, 42, 21, "SeeAlso",ExpressionUUID->"bb6a5281-dfd2-432f-ae28-9d3de5496e33",
+ CellID->1627923089]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4387, 127, 436, 12, 39, "TechNotesSection",ExpressionUUID->"6f13ba20-702d-4359-9533-75cb7358f4af",
+ CellID->1561694043],
+Cell[4826, 141, 100, 1, 17, "Tutorials",ExpressionUUID->"30283e81-de25-45a5-8b4d-d7b5454c6622",
+ CellID->846647067]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4963, 147, 117, 1, 37, "MoreAboutSection",ExpressionUUID->"b586d80b-1f8f-4c5c-9f97-46612e3001ff",
+ CellID->370610047],
+Cell[5083, 150, 101, 1, 17, "MoreAbout",ExpressionUUID->"72cc0823-bcb6-4b55-90d0-a87e9102fc0f",
+ CellID->1140483629]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5221, 156, 473, 13, 38, "RelatedLinksSection",ExpressionUUID->"3d0b63e0-82aa-4afe-a2bf-729d1ec729a2",
+ CellID->1816803128],
+Cell[5697, 171, 104, 1, 17, "RelatedLinks",ExpressionUUID->"c3c96883-4997-472a-a508-10c92688450e",
+ CellID->2087679250]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5838, 177, 531, 14, 68, "ExamplesInitializationSection",ExpressionUUID->"9c6c2ed0-30a8-4985-a2d4-556b169d8459",
+ CellID->2037330064],
+Cell[6372, 193, 188, 3, 46, "ExampleInitialization",ExpressionUUID->"5fb6b938-a43c-406c-ae0b-72d9a5e5faab",
+ CellID->1927117880]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6597, 201, 442, 12, 70, "PrimaryExamplesSection",ExpressionUUID->"a524fe92-b839-4d27-91e7-a796396539ac",
+ CellID->721845106],
+Cell[CellGroupData[{
+Cell[7064, 217, 451, 10, 26, "Input",ExpressionUUID->"a8eb45fa-36b6-49e6-bf59-242c60295ccd",
+ CellID->1459425483],
+Cell[7518, 229, 48805, 761, 4666, "Output",ExpressionUUID->"c616a67f-955c-4e8e-8d53-269600c5e33c",
+ CellID->1448320681]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[56372, 996, 487, 13, 58, "ExtendedExamplesSection",ExpressionUUID->"f6ab5320-4dc4-41a9-a6a3-5d346e6c2ab7",
+ CellTags->"ExtendedExamples",
+ CellID->915574639],
+Cell[56862, 1011, 242, 5, 35, "ExampleSection",ExpressionUUID->"42a1061d-0f7d-4e56-b752-d1a8b9e7db4b",
+ CellID->1342626918],
+Cell[57107, 1018, 265, 5, 23, "ExampleSection",ExpressionUUID->"0bd60d92-9023-49cf-ac0c-d09fdf962645",
+ CellID->1919931797],
+Cell[CellGroupData[{
+Cell[57397, 1027, 244, 5, 23, "ExampleSection",ExpressionUUID->"8dc93667-2340-4883-840d-88735f8be3b6",
+ CellID->1994028480],
+Cell[57644, 1034, 253, 5, 26, "ExampleSubsection",ExpressionUUID->"9b9e92ce-8d73-46b2-af5f-3b94f18934ef",
+ CellID->6868278],
+Cell[57900, 1041, 253, 5, 22, "ExampleSubsection",ExpressionUUID->"5edee1c4-ac66-473e-bffd-d2007bd55c91",
+ CellID->1618515055]
+}, Open  ]],
+Cell[58168, 1049, 249, 5, 35, "ExampleSection",ExpressionUUID->"5b7962c6-46a9-4a44-ad9b-d15914aad658",
+ CellID->2100400189],
+Cell[58420, 1056, 259, 5, 23, "ExampleSection",ExpressionUUID->"418bcbc3-6f47-498e-8185-c406c851c1f1",
+ CellID->1089787137],
+Cell[58682, 1063, 251, 5, 23, "ExampleSection",ExpressionUUID->"282d381f-9aeb-4829-873a-61e9d0d3ba12",
+ CellID->164386296],
+Cell[58936, 1070, 257, 5, 23, "ExampleSection",ExpressionUUID->"376710b3-67ab-430b-8525-b1a49d9f6c44",
+ CellID->1176506830],
+Cell[59196, 1077, 250, 5, 23, "ExampleSection",ExpressionUUID->"1f5a4754-4dd6-40d5-9955-1af2b597d4a6",
+ CellID->1668353881]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[59483, 1087, 110, 1, 72, "MetadataSection",ExpressionUUID->"aae879b2-fded-4d6a-8609-e457fdf2fbf8",
+ CellID->329699088],
+Cell[59596, 1090, 476, 12, 26, "History",ExpressionUUID->"fa0fdf2c-617c-4203-b07d-d9aa5d825d52",
+ CellID->744762756],
+Cell[CellGroupData[{
+Cell[60097, 1106, 485, 13, 21, "CategorizationSection",ExpressionUUID->"0c89949d-091f-485d-8bb2-6b68dfb031ca",
+ CellID->1692945376],
+Cell[60585, 1121, 135, 2, 35, "Categorization",ExpressionUUID->"83f727f4-c0ac-4c2a-b262-233c0754cffc",
+ CellID->1322095329],
+Cell[60723, 1125, 155, 2, 35, "Categorization",ExpressionUUID->"25a11cfe-a7c0-4c33-818c-803d97465526",
+ CellID->207172836],
+Cell[60881, 1129, 152, 2, 35, "Categorization",ExpressionUUID->"86ec3dec-faa3-4fbb-8bf6-383711e8c45d",
+ CellID->882862865],
+Cell[61036, 1133, 179, 3, 35, "Categorization",ExpressionUUID->"e81aa2a0-fd2d-4051-b7a3-5da90b33bbd4",
+ CellID->1311654932]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[61252, 1141, 110, 1, 21, "KeywordsSection",ExpressionUUID->"1b327386-4ff3-4fe0-83a1-b21ec5eaea5e",
+ CellID->131482023],
+Cell[61365, 1144, 98, 1, 70, "Keywords",ExpressionUUID->"da1e6008-0e22-4439-b020-5bd52932c3d0",
+ CellID->57687798]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[61500, 1150, 120, 1, 21, "TemplatesSection",ExpressionUUID->"7730f446-ce74-4729-9976-2637f4bddb9a",
+ CellID->1043696189],
+Cell[61623, 1153, 148, 2, 70, "Template",ExpressionUUID->"f0231f9c-07c2-475c-8587-2c3cb0f181af",
+ CellID->755419827],
+Cell[61774, 1157, 137, 2, 70, "Template",ExpressionUUID->"69a4bca6-b91e-49c8-99b7-5b93fff7aff7",
+ CellID->417711325],
+Cell[61914, 1161, 135, 2, 70, "Template",ExpressionUUID->"37f55689-80da-4651-a14e-bd2ee43114ae",
+ CellID->350197232],
+Cell[62052, 1165, 138, 2, 70, "Template",ExpressionUUID->"97534d18-782d-4d1a-a9f7-f514ba623d61",
+ CellID->1659685444]
+}, Closed]]
+}, Open  ]]
+}
+]
+*)
+

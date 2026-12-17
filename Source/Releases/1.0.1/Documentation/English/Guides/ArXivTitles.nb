@@ -1,0 +1,299 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.1' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     11173,        291]
+NotebookOptionsPosition[      7450,        210]
+NotebookOutlinePosition[      7979,        228]
+CellTagsIndexPosition[      7936,        225]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["ArXivTitles", "GuideTitle",
+ CellID->1537298548,ExpressionUUID->"3aba704c-771a-4263-b3a4-28152eb21d96"],
+
+Cell["XXXX", "GuideAbstract",
+ CellID->1000939179,ExpressionUUID->"7b9eeb41-5d85-476d-b485-6ebd2e84e968"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["", "GuideFunctionsSection",
+ CellID->1545374502,ExpressionUUID->"982e9472-38b1-4fd6-b517-9c27cbb3723e"],
+
+Cell[TextData[{
+ Cell[BoxData["ArXivTitles"], "InlineGuideFunction",
+  TaggingRules->{"PageType" -> "Function"},
+  CellTags->"c40ac8e4-27e1-4161-a8df-4d4f38357a23",ExpressionUUID->
+  "472df1c3-0155-40fd-8f81-95543c8677b3"],
+ " \[LongDash] Title of a given id"
+}], "GuideText",
+ CellChangeTimes->{{3.9319282419661818`*^9, 3.931928249284768*^9}},
+ CellID->1442028296,ExpressionUUID->"6e97b44c-7910-482c-b1b2-2a72a0b45c09"],
+
+Cell[TextData[{
+ Cell[BoxData["ArXivTitlesCleanID"], "InlineGuideFunction",
+  TaggingRules->{"PageType" -> "Function"},
+  CellTags->"c5c6736a-1ff4-4e4e-8fcf-2d9846cbae62",ExpressionUUID->
+  "df5f97d1-483b-43b0-bf85-8102c7d7d03a"],
+ " \[LongDash] Clean titles by id"
+}], "GuideText",
+ CellChangeTimes->{{3.931928405973839*^9, 3.931928412820856*^9}},
+ CellID->1816614477,ExpressionUUID->"066285d8-65e6-40af-9a54-5e871fc5765d"],
+
+Cell[TextData[{
+ Cell[BoxData["ArXivTitlesCleanDated"], "InlineGuideFunction",
+  TaggingRules->{"PageType" -> "Function"},
+  CellTags->"c5c6736a-1ff4-4e4e-8fcf-2d9846cbae62",ExpressionUUID->
+  "f03894ce-37d1-4a94-a4db-1864b6a34d13"],
+ " \[LongDash] Clean titles by date"
+}], "GuideText",
+ CellChangeTimes->{{3.9319284897226343`*^9, 3.9319284977825193`*^9}},
+ CellID->627433061,ExpressionUUID->"acf2f509-6935-4108-9041-b29b4809f0de"],
+
+Cell[TextData[{
+ Cell[BoxData["ArXivTitlesVocabulary"], "InlineGuideFunction",
+  TaggingRules->{"PageType" -> "Function"},
+  CellTags->"c5c6736a-1ff4-4e4e-8fcf-2d9846cbae62",ExpressionUUID->
+  "2df9b53e-1ed1-4db9-a33b-a08589b00161"],
+ " \[LongDash] Vocabulary of cleaned titles in a given category"
+}], "GuideText",
+ CellChangeTimes->{{3.931928576411419*^9, 3.9319285881237917`*^9}},
+ CellID->1122749457,ExpressionUUID->"27148eff-abe1-4f0a-bb4f-cb5d71dbeff1"],
+
+Cell[CellGroupData[{
+
+Cell["\t", "GuideDelimiter",
+ CellID->1064505540,ExpressionUUID->"07b8cfe9-15d2-4846-b47f-f473017cdbfa"],
+
+Cell[TextData[{
+ Cell[BoxData["ArXivTitlesID"], "InlineGuideFunction",
+  TaggingRules->{"PageType" -> "Function"},ExpressionUUID->
+  "afe45fdc-b89a-43a1-8536-219a9a587607"],
+ StyleBox[" \[FilledVerySmallSquare] ", "InlineSeparator"],
+ Cell[BoxData[
+  TagBox[
+   FrameBox["\<\"XXXX\"\>"],
+   "FunctionPlaceholder"]], "InlineGuideFunction",
+  TaggingRules->{"PageType" -> "Function"},
+  CellTags->"993d8581-1b38-4c32-adf1-cab3be9f0dc9",ExpressionUUID->
+  "2b56e3c3-a167-47ce-aefd-a7a4e18ac163"],
+ Cell[BoxData[
+  RowBox[{
+  Cell[TextData[StyleBox[
+   " \[FilledVerySmallSquare] ", "InlineSeparator"]],ExpressionUUID->
+    "0648bfeb-71b5-4186-93da-7ac1434d7560"], 
+   DynamicModuleBox[{$CellContext`nbobj$$ = NotebookObject[
+    "7ecab4ab-57c0-42f4-a411-2699cdb0bf2f", 
+     "3b3a799a-c699-42fb-bc21-3ed72ca99383"], $CellContext`cellobj$$ = 
+    CellObject[
+    "b3642a6b-b5d4-4536-b558-d9db727f5db0", 
+     "78cbcb3f-1c15-4326-876e-87584e87d36a"]}, 
+    TemplateBox[{
+      GraphicsBox[{{
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         CircleBox[{0, 0}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{0, 0.62}, {0, -0.62}}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{-0.62, 0}, {0.62, 0}}]}}, 
+       ImagePadding -> {{1., 1.}, {2.4, 1.}}, ImageSize -> 16, 
+       PlotRange -> {{-1.06, 1.06}, {-1.06, 1.06}}, 
+       BaselinePosition -> (Center -> 
+        Center)], $CellContext`nbobj$$, $CellContext`cellobj$$},
+     "InlineListingAddButton"],
+    Initialization:>($CellContext`nbobj$$ = 
+      EvaluationNotebook[]; $CellContext`cellobj$$ = EvaluationCell[])]}]], 
+  "InlineListingAddButton",ExpressionUUID->
+  "b3642a6b-b5d4-4536-b558-d9db727f5db0"]
+}], "InlineGuideFunctionListing",
+ CellChangeTimes->{{3.931928297226927*^9, 3.931928298466983*^9}},
+ CellID->458347623,ExpressionUUID->"18f5476f-b2a1-4a9d-8462-e7e7628cdb6e"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Tech Notes", "GuideTutorialsSection",
+ CellID->424657972,ExpressionUUID->"630fc986-0d06-48a7-a61b-791fe47ce7d4"],
+
+Cell["XXXX", "GuideTutorial",
+ CellID->1138376423,ExpressionUUID->"4bf6c6d8-0d8b-4ba5-a040-551884be4d25"],
+
+Cell["XXXX", "GuideTutorial",
+ CellID->760730238,ExpressionUUID->"400278e4-9ef6-4593-9689-f90d2bb59bad"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Related Guides", "GuideMoreAboutSection",
+ CellChangeTimes->{{3.8430423939366693`*^9, 3.843042395176153*^9}},
+ CellID->1622959475,ExpressionUUID->"c5682392-8ac6-4e5a-acd7-5e4c5446ef0b"],
+
+Cell["XXXX", "GuideMoreAbout",
+ CellID->1890095778,ExpressionUUID->"e9a34d5e-0c1e-4ffb-b473-fba4b4c90b6d"],
+
+Cell["XXXX", "GuideMoreAbout",
+ CellID->1261634422,ExpressionUUID->"406bda92-cd5d-4cfd-b14e-9a014923857c"]
+}, Open  ]],
+
+Cell["Related Links", "GuideRelatedLinksSection",
+ CellID->36200076,ExpressionUUID->"657d4455-3b8d-4d22-b087-84e419c53c99"],
+
+Cell[CellGroupData[{
+
+Cell["Metadata", "MetadataSection",
+ CellID->676805231,ExpressionUUID->"d182472e-1631-410b-9e5c-6c6c2d085c75"],
+
+Cell[TextData[{
+ "New in: ",
+ Cell["XX", "HistoryData",
+  CellTags->"New",ExpressionUUID->"c36b60ed-31fc-4603-b7e4-f6370bb31b54"],
+ " | Modified in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Modified",ExpressionUUID->"7e9e4aac-7ba9-407e-a967-7258a6736803"],
+ " | Obsolete in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Obsolete",ExpressionUUID->
+  "df5f8d71-1066-4d57-8098-59de8bd7eac4"]
+}], "History",
+ CellID->1992122905,ExpressionUUID->"cd66a7ae-934c-4bfa-a131-4f6b66a0e0f7"],
+
+Cell[CellGroupData[{
+
+Cell["Categorization", "CategorizationSection",
+ CellID->192123958,ExpressionUUID->"02a0cef5-9306-40f3-8bde-f9fa0f411a71"],
+
+Cell["Guide", "Categorization",
+ CellLabel->"Entity Type",
+ CellID->1359440665,ExpressionUUID->"093315e3-fe74-4780-9b2b-8fce0ae2e211"],
+
+Cell["DanieleGregori/ArXivExplore", "Categorization",
+ CellLabel->"Paclet Name",
+ CellID->1040736222,ExpressionUUID->"c9de8fad-6cca-489f-baa9-5dc46fbf63cb"],
+
+Cell["DanieleGregori`ArXivExplore`", "Categorization",
+ CellLabel->"Context",
+ CellID->399378339,ExpressionUUID->"7cb1d0a5-57d8-4e4e-a48f-eafd6a0b05c3"],
+
+Cell["DanieleGregori/ArXivExplore/guide/ArXivTitles", "Categorization",
+ CellLabel->"URI",
+ CellID->1465346698,ExpressionUUID->"2ca95dcb-5227-44b0-b034-57ab1e055add"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Keywords", "KeywordsSection",
+ CellID->739489490,ExpressionUUID->"04983297-7504-428d-bd15-ad68b4fe72fd"],
+
+Cell["XXXX", "Keywords",
+ CellID->1111993241,ExpressionUUID->"973703fb-7125-4b37-b6e0-77caa4b0822c"]
+}, Closed]]
+}, Open  ]]
+},
+WindowSize->{700, 770},
+WindowMargins->{{97, Automatic}, {Automatic, 0}},
+TaggingRules-><|"Paclet" -> "DanieleGregori/ArXivExplore"|>,
+FrontEndVersion->"14.1 for Mac OS X x86 (64-bit) (July 16, 2024)",
+StyleDefinitions->FrontEnd`FileName[{"Wolfram"}, "GuidePageStylesExt.nb", 
+  CharacterEncoding -> "UTF-8"],
+ExpressionUUID->"7ecab4ab-57c0-42f4-a411-2699cdb0bf2f"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 109, 1, 86, "GuideTitle",ExpressionUUID->"3aba704c-771a-4263-b3a4-28152eb21d96",
+ CellID->1537298548],
+Cell[688, 25, 105, 1, 28, "GuideAbstract",ExpressionUUID->"7b9eeb41-5d85-476d-b485-6ebd2e84e968",
+ CellID->1000939179]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[830, 31, 109, 1, 71, "GuideFunctionsSection",ExpressionUUID->"982e9472-38b1-4fd6-b517-9c27cbb3723e",
+ CellID->1545374502],
+Cell[942, 34, 420, 8, 24, "GuideText",ExpressionUUID->"6e97b44c-7910-482c-b1b2-2a72a0b45c09",
+ CellID->1442028296],
+Cell[1365, 44, 424, 8, 24, "GuideText",ExpressionUUID->"066285d8-65e6-40af-9a54-5e871fc5765d",
+ CellID->1816614477],
+Cell[1792, 54, 432, 8, 24, "GuideText",ExpressionUUID->"acf2f509-6935-4108-9041-b29b4809f0de",
+ CellID->627433061],
+Cell[2227, 64, 459, 8, 24, "GuideText",ExpressionUUID->"27148eff-abe1-4f0a-bb4f-cb5d71dbeff1",
+ CellID->1122749457],
+Cell[CellGroupData[{
+Cell[2711, 76, 104, 1, 26, "GuideDelimiter",ExpressionUUID->"07b8cfe9-15d2-4846-b47f-f473017cdbfa",
+ CellID->1064505540],
+Cell[2818, 79, 2006, 48, 25, "InlineGuideFunctionListing",ExpressionUUID->"18f5476f-b2a1-4a9d-8462-e7e7628cdb6e",
+ CellID->458347623]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4873, 133, 118, 1, 73, "GuideTutorialsSection",ExpressionUUID->"630fc986-0d06-48a7-a61b-791fe47ce7d4",
+ CellID->424657972],
+Cell[4994, 136, 105, 1, 23, "GuideTutorial",ExpressionUUID->"4bf6c6d8-0d8b-4ba5-a040-551884be4d25",
+ CellID->1138376423],
+Cell[5102, 139, 104, 1, 23, "GuideTutorial",ExpressionUUID->"400278e4-9ef6-4593-9689-f90d2bb59bad",
+ CellID->760730238]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5243, 145, 191, 2, 73, "GuideMoreAboutSection",ExpressionUUID->"c5682392-8ac6-4e5a-acd7-5e4c5446ef0b",
+ CellID->1622959475],
+Cell[5437, 149, 106, 1, 23, "GuideMoreAbout",ExpressionUUID->"e9a34d5e-0c1e-4ffb-b473-fba4b4c90b6d",
+ CellID->1890095778],
+Cell[5546, 152, 106, 1, 23, "GuideMoreAbout",ExpressionUUID->"406bda92-cd5d-4cfd-b14e-9a014923857c",
+ CellID->1261634422]
+}, Open  ]],
+Cell[5667, 156, 123, 1, 73, "GuideRelatedLinksSection",ExpressionUUID->"657d4455-3b8d-4d22-b087-84e419c53c99",
+ CellID->36200076],
+Cell[CellGroupData[{
+Cell[5815, 161, 110, 1, 71, "MetadataSection",ExpressionUUID->"d182472e-1631-410b-9e5c-6c6c2d085c75",
+ CellID->676805231],
+Cell[5928, 164, 477, 12, 25, "History",ExpressionUUID->"cd66a7ae-934c-4bfa-a131-4f6b66a0e0f7",
+ CellID->1992122905],
+Cell[CellGroupData[{
+Cell[6430, 180, 122, 1, 20, "CategorizationSection",ExpressionUUID->"02a0cef5-9306-40f3-8bde-f9fa0f411a71",
+ CellID->192123958],
+Cell[6555, 183, 134, 2, 70, "Categorization",ExpressionUUID->"093315e3-fe74-4780-9b2b-8fce0ae2e211",
+ CellID->1359440665],
+Cell[6692, 187, 156, 2, 70, "Categorization",ExpressionUUID->"c9de8fad-6cca-489f-baa9-5dc46fbf63cb",
+ CellID->1040736222],
+Cell[6851, 191, 152, 2, 70, "Categorization",ExpressionUUID->"7cb1d0a5-57d8-4e4e-a48f-eafd6a0b05c3",
+ CellID->399378339],
+Cell[7006, 195, 166, 2, 70, "Categorization",ExpressionUUID->"2ca95dcb-5227-44b0-b034-57ab1e055add",
+ CellID->1465346698]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[7209, 202, 110, 1, 20, "KeywordsSection",ExpressionUUID->"04983297-7504-428d-bd15-ad68b4fe72fd",
+ CellID->739489490],
+Cell[7322, 205, 100, 1, 70, "Keywords",ExpressionUUID->"973703fb-7125-4b37-b6e0-77caa4b0822c",
+ CellID->1111993241]
+}, Closed]]
+}, Open  ]]
+}
+]
+*)
+
