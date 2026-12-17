@@ -733,7 +733,7 @@ dirDatabase=Which[
 				FileNameJoin[{$UserBasePacletsDirectory,"Repository","DanieleGregori__ArXivExplore-"<>versionPaclet,"Assets"}](*FileNameJoin[{ParentDirectory@NotebookDirectory[],"Assets"}]*),
 				
 				$MachineName==="MacBook-Pro-2019ii-of-Daniele-G",
-				FileNameJoin[{$HomeDirectory,"Documents","GitHub","ArXivExplore","Source","Releases",versionPaclet,"Assets"}]];
+				FileNameJoin[{$HomeDirectory,"Documents","GitHub","ArXivExplore","Releases",versionPaclet,"Assets"}]];
 
 
 datasetLocal=
