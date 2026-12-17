@@ -8,153 +8,240 @@
 (*T EX source files *)
 
 
-(* ::Subsubsection::Closed:: *)
+(* ::Subsubsection:: *)
 (*T EX import*)
 
 
-linksTeXFunc[id_]:="https://arxiv.org/e-print/"<>id
-importTeX[id_]:=Import[linksTeXFunc[id],"Text"]
+arXivTeXLink[id_]:="https://arxiv.org/e-print/"<>id
+importTeX[id_]:=Import[arXivTeXLink[id],"Text"]
 importTeXDoc[id_]:=StringCases[importTeX[id],"\\begin{document}"~~__~~"\\end{document}"][[1]]
 
 
-arXivTeX[id_]:=If[
-						StringTake[importTeX[id],4]==="%PDF", Failure["PDF",<|"Message"->"No TeX source available, only PDF."|>],
-								If[Head[Import[linksTeXFunc[id]]]=!=List,
-								importTeX[id],
-										Sow@Cases[Import[linksTeXFunc[id],"TAR"],
-											_String?(StringEndsQ[#,".tex"]&)];Failure["TAR",<|"Message"->"The TeX source is divided in multiple files (inside in a TAR file). Use Reap to show them."|>]]]
-(*in case the head of default import is string, we have a TAR file with many tex files inside,
-but it is not clear to me how to access the tex files in that zipped folder through the API*)
-(*if StringTake[#,4]==%PDF there is not TeX!!*)
+importTARFileNames[id_String] :=
+	Import[arXivTeXLink[id], {"TAR", "FileNames"}]
 
 
+(* ::Subsubsection:: *)
+(*Multi-file sources*)
 
 
-
-ArXivTeXPreamble[id_]:=
-  First@StringSplit[
-	StringJoin@@DeleteCases[
-		Map[StringDelete[
-			StringJoin["\\documentclass",#],
-						"\\documentclass"~~RegularExpression["(?i)[a-z]|\\d"]~~__]&,
-						StringSplit[importTeX[id],"\\documentclass"]],""],
-							"\\begin{document}"]
-
-
-
-
-(* ::Subsubsection::Closed:: *)
-(*T EX partition*)
-
-
-sectionsTeX[id_]:=(*to improve, it does not always work*)StringSplit[importTeX[id],"\\section"]
-
-
-ArXivTeXDocument[id_]:=importTeXDoc[id]
-
-
-ArXivTeXSections[id_]:=(*to improve, it does not always work*)StringSplit[importTeXDoc[id],"\\section"]
-
-
-sectionsTeXDoc[id_]:=ArXivExtractSections[id]
+(*download and extract the e-print archive; returns an association file name -> content,
+or $Failed when the e-print is not an extractable archive*)
+importTeXMembers[id_String] :=
+	Module[{tmp, dir, extracted, texFiles},
+			tmp = Quiet@Check[
+				URLDownload[arXivTeXLink[id],
+					FileNameJoin[{$TemporaryDirectory, "arxiv-eprint-" <> StringReplace[id, "/" -> "_"]}]],
+				$Failed];
+			If[tmp === $Failed,
+				$Failed,
+				dir = FileNameJoin[{$TemporaryDirectory, "arxiv-eprint-extract-" <> StringReplace[id, "/" -> "_"]}];
+				Quiet@DeleteDirectory[dir, DeleteContents -> True];
+				extracted = Quiet@Check[ExtractArchive[tmp, dir], $Failed];
+				If[!ListQ[extracted],
+					$Failed,
+					texFiles = FileNames["*.tex", dir, Infinity];
+					(*single-file gzip sources extract to one file without a .tex extension*)
+					If[texFiles === {},
+						texFiles = Select[FileNames["*", dir, Infinity], !DirectoryQ[#] &]];
+					Association@Map[
+						FileNameTake[#] -> Quiet@Check[Import[#, "Text"], ""] &,
+						texFiles]
+				]
+			]
+		]
 
 
-sectionsNone[id_]:=Block[{tex,texDoc},
-texDoc=Enclose@ConfirmQuiet[importTeXDoc[id],Part::partw];
-
-tex=If[!FailureQ[texDoc],texDoc,importTeX[id]];
-
-StringSplit[tex,{"\\end{abstract}","\\begin{thebibliography}"}]]
+(*inline \input{name} and \include{name} directives whose target is among the members*)
+memberContent[members_Association, name_String] :=
+	Lookup[members, FileNameTake[name],
+		Lookup[members, FileNameTake[name] <> ".tex", Missing["NotFound"]]];
 
 
-(* ::Input:: *)
-(**)
+inlineTeXInputs[main_String, members_Association] :=
+	FixedPoint[
+		StringReplace[#,
+			{
+				("\\input{" ~~ name : Except["}"] .. ~~ "}") :>
+					With[{content = memberContent[members, name]},
+						If[MissingQ[content], "\\input{" <> name <> "}", content]],
+				("\\include{" ~~ name : Except["}"] .. ~~ "}") :>
+					With[{content = memberContent[members, name]},
+						If[MissingQ[content], "\\include{" <> name <> "}", content]]
+			}] &,
+		main,
+		3];
 
 
-(*for debugging:*)
-(*splitTeX20[id_]:=StringPartition[#,Floor[StringLength[#]/20]]&@importTeX[id]
-splitTeX50[id_]:=StringPartition[#,Floor[StringLength[#]/50]]&@importTeX[id]
-splitTeX[id_,length_]:=StringPartition[#,length]&@importTeX[id]*)
+(*assemble a single TeX source string from the members of a multi-file archive:
+start from the main file and inline the other members it references*)
+assembleTeXSource[members_Association] :=
+	Module[{main},
+		main = SelectFirst[Values[members], StringContainsQ[#, "\\begin{document}"] &,
+			SelectFirst[Values[members], StringContainsQ[#, "\\documentclass"] &,
+				First@MaximalBy[Values[members], StringLength]]];
+		inlineTeXInputs[main, members]
+	];
+
+
+(* ::Subsubsection:: *)
+(*Unified source access*)
+
+
+(*the complete TeX source of an article as a single string:
+plain sources directly, archives extracted and assembled; Failure only for PDF-only articles*)
+texSource[id_String] :=
+	With[{tarFiles = importTARFileNames[id]},
+			Which[
+				ListQ[tarFiles],
+					With[{members = importTeXMembers[id]},
+						If[AssociationQ[members] && members =!= <||>,
+							assembleTeXSource[members],
+							Failure["TAR", <|
+								"MessageTemplate" -> "The TeX source of `1` is a TAR archive that could not be extracted.",
+								"MessageParameters" -> {id},
+								"Files" -> Select[tarFiles, StringEndsQ[#, ".tex"] &]
+							|>]
+						]
+					],
+				StringStartsQ[importTeX[id], "%PDF"],
+					Failure["PDF", <|"MessageTemplate" -> "No TeX source available for `1`, only PDF.", "MessageParameters" -> {id}|>],
+				True,
+					importTeX[id]
+			]
+		];
+
+
+arXivTeX[id_String] := texSource[id];
+
+
+importTeXDocument[id_String] :=
+	With[{source = texSource[id]},
+		If[FailureQ[source],
+			source,
+			First[
+				StringCases[source, "\\begin{document}" ~~ __ ~~ "\\end{document}"],
+				Failure["NoDocument", <|"MessageTemplate" -> "No \\begin{document}...\\end{document} found in the TeX source of `1`.", "MessageParameters" -> {id}|>]
+			]
+		]
+	];
+
+
+(*document body if present, otherwise the whole source (plain-TeX articles)*)
+texBody[id_String] :=
+	With[{document = importTeXDocument[id]},
+		If[!FailureQ[document],
+			document,
+			With[{source = texSource[id]},
+				If[StringQ[source], source, importTeX[id]]
+			]
+		]
+	];
+
+
+(* ::Subsubsection:: *)
+(*Document, preamble and sections*)
+
+
+ArXivTeXDocument[id_String] := importTeXDocument[id];
+
+
+ArXivTeXPreamble[id_String] :=
+	With[{source = texSource[id]},
+		First@StringSplit[
+			StringJoin @@ DeleteCases[
+				Map[
+					StringDelete[
+						StringJoin["\\documentclass", #],
+						"\\documentclass" ~~ RegularExpression["(?i)[a-z]|\\d"] ~~ __] &,
+					StringSplit[If[StringQ[source], source, importTeX[id]], "\\documentclass"]],
+				""],
+			"\\begin{document}"]
+	];
+
+
+(*split a TeX string at its section markers, LaTeX or plain-TeX*)
+texSectionsFromString[tex_String] :=
+	Which[
+		StringContainsQ[tex, "\\section"], StringSplit[tex, "\\section"],
+		StringContainsQ[tex, "\\newsec" | "\\sxn"], StringSplit[tex, {"\\newsec", "\\sxn"}],
+		True, {tex}
+	];
+
+
+ArXivTeXSections[id_String] := texSectionsFromString[texBody[id]];
 
 
 (* ::Subsection:: *)
 (*Introduction extraction*)
 
 
-(* ::Subsubsection::Closed:: *)
-(*Introduction main*)
+$introductionPatterns = {
+	"{Introduction}" ~~ __,
+	"{Introduction.}" ~~ __,
+	"{\\bf Introduction}" ~~ __,
+	"{\\bf Introduction.}" ~~ __,
+	"{\\label{" ~~ __ ~~ "}" <> "Introduction}" ~~ __,
+	"{\\label{" ~~ __ ~~ "}" ~~ Whitespace .. ~~ "Introduction}" ~~ __,
+	"{Introduction" ~~ __ ~~ "\\label{" ~~ __ ~~ "}}" ~~ __,
+	"{Summary}" ~~ __
+};
 
 
-(*about 10% success, can improve*)
+ArXivTeXIntroduction[id_String] := 
+Module[{members, memberIntro, tex, sections, sectionsNone, candidates},
 
+		(*multi-file sources often have a dedicated introduction file: use it directly*)
+		members = If[ListQ[importTARFileNames[id]], importTeXMembers[id], $Failed];
+		memberIntro = If[AssociationQ[members],
+			SelectFirst[Keys[members], StringContainsQ[ToLowerCase[#], "intro"] &, Missing[]],
+			Missing[]];
 
-(* ::Input::Initialization:: *)
-ArXivTeXIntroduction[id_]:=ArXivTeXIntroduction[id]=(*to improve, it does not always work*)
-Block[{
-tex,texSource,texDoc,
-sections,sectionsAlternative,sectionNone,
-casesIntro,casesIntroAlter(*obsolete*),
-ifSplitF,
-tryCases,trySecond},
+		If[!MissingQ[memberIntro] && StringLength[Lookup[members, memberIntro, ""]] > 200,
+			members[memberIntro],
 
-texSource=If[!FailureQ[arXivTeX[id]],arXivTeX[id],arXivTeX[id];importTeX[id]];
+			tex = texBody[id];
+			If[!StringQ[tex],
+				tex,
+				sections = texSectionsFromString[tex];
+				sectionsNone = StringSplit[tex, {"\\end{abstract}", "\\begin{thebibliography}"}];
 
-texDoc=Enclose@ConfirmQuiet[importTeXDoc[id],Part::partw];
+				candidates = Flatten@DeleteCases[
+					Which[
+						Length[sections] > 1, StringCases[sections, $introductionPatterns],
+						Length[sectionsNone] > 1, {sectionsNone[[2]]},
+						True, {}
+					],
+					{}];
 
-tex=If[!FailureQ[texDoc],texDoc,texSource];
-(*
-texUncomm=importTeXDocUncomm[id];*)
-(*
-EchoFunction["string length tex doc: ",StringLength[texDoc]];*)
-
-sections=StringSplit[tex,"\\section"];
-(*having a tex structured in section is not always the case*)
-
-(*other separators: *)
-sectionsAlternative=StringSplit[tex,{(*"\\emph",*)"\\sxn",(*"\\textbf",*)"\\newsec"}];
-
- (*no separators, only bibliography: *)
-sectionNone=StringSplit[tex,{"\\end{abstract}","\\begin{thebibliography}"}];
-
-
-casesIntro=
-{"{Introduction}"~~__,"{Introduction.}"~~__,"{\\bf Introduction}"~~__,"{\\bf Introduction.}"~~__,"{\\label{"~~__~~"}"<>"Introduction}"~~__,"{\\label{"~~__~~"}"~~Whitespace..~~"Introduction}"~~__,
-"{Introduction"~~__~~"\\label{"~~__~~"}}"~~__,
-
-"{Summary}"~~__};
-
-casesIntroAlter=casesIntro;
-
-tryCases=
-Flatten@
-DeleteCases[
-If[Echo[Length[sections],"length sections"]>1,
-StringCases[sections,casesIntro],
-If[Echo[Length[sectionsAlternative],"length sections alternative"]>1,
-	StringCases[sectionsAlternative,casesIntroAlter],{sectionNone[[2]]}]
-	]
-	,{}];
-
-trySecond=
-If[Length[sections]>1,
-sections[[2]],
-If[Length[sectionsAlternative]>1,
-	sectionsAlternative[[2]],tex]
+				Which[
+					Length[candidates] >= 1, First[candidates],
+					Length[sections] > 1, sections[[2]],
+					True, tex
+				]
+			]
+		]
 	];
 
-If[Echo[Length[tryCases],"length cases"]>=1,tryCases[[1]],trySecond]
 
-	]//QuietEcho
-
-
-(* ::Subsubsection::Closed:: *)
-(*Introduction list & cleaned*)
+(* ::Subsubsection:: *)
+(*Introduction lists*)
 
 
-(*arXivTeXIntroductionList[idL_List,thresh_:50000]:=Association@Cases[Map[Pause[1];(#->StringTake[ArXivTeXIntroduction[#],UpTo[thresh]])&,idL],HoldPattern[_->_String]]*)
+Options[arXivTeXIntroductionExtract] = {"RateLimit" -> 3, "TimeConstraint" -> 60};
 
 
-arXivTeXIntroductionExtract[idL_List]:=
+arXivTeXIntroductionExtract[idL_List, OptionsPattern[]] :=
+	Scan[
+		(
+			Pause[OptionValue["RateLimit"]];
+			TimeConstrained[ArXivTeXIntroduction[#], OptionValue["TimeConstraint"]];
+		) &,
+		idL
+	];
+
+
+(*arXivTeXIntroductionExtract[idL_List]:=
 	arXivTeXIntroductionExtract[idL]=
 	Block[{nb},
 		nb=CreateDocument[
@@ -166,24 +253,42 @@ arXivTeXIntroductionExtract[idL_List]:=
 							TimeConstrained[ArXivTeXIntroduction[id],60];]
 							]],"Input"]
 						,{i,idL}],Visible->False];
-		NotebookEvaluate@nb;]
+		NotebookEvaluate@nb;]*)
 
 
-arXivTeXIntroductionSafe[id_String]:=
-	(If[Head[#]===String,#,"none"]&@ArXivTeXIntroduction[id])
+arXivTeXIntroductionSafe[id_String] :=
+	With[{intro = ArXivTeXIntroduction[id]},
+		If[StringQ[intro], intro, "none"]
+	];
 
 
-arXivTeXIntroductionList[idL_List,thresh_:50000]:=
+Options[arXivTeXIntroductionList] = Options[arXivTeXIntroductionExtract];
+
+
+arXivTeXIntroductionList[idL_List, thresh_Integer : 50000, opts : OptionsPattern[]]:=
 	arXivTeXIntroductionList[idL,thresh]=
-	(arXivTeXIntroductionExtract[idL];Association@Map[
-		(*Pause[1];*)
-		(#->StringTake[
-			(If[Head[#]===String,#,"none"]&@ArXivTeXIntroduction[#]),
-						UpTo[thresh]])&,
-					idL])
+	(
+			arXivTeXIntroductionExtract[idL, opts];
+			Association@Map[
+				# -> StringTake[arXivTeXIntroductionSafe[#], UpTo[thresh]] &,
+				idL]
+		)
 
 
-arXivTeXIntroductionList[idL_List]:=arXivTeXIntroductionList[idL,50000]
+Options[arXivTeXIntroductionListClean] = Join[
+	{"Stopwords" -> True, "Dollar" -> True, "Parallelization" -> False},
+	Options[arXivTeXIntroductionList]
+];
+
+
+(*arXivTeXIntroductionListClean[idL_List, thresh_Integer : 50000, opts : OptionsPattern[]] :=
+	cleanWordLists[
+		mapParallel[
+			TextWords@*ToLowerCase,
+			arXivTeXIntroductionList[idL, thresh, filteredOptions[arXivTeXIntroductionList, opts]],
+			OptionValue["Parallelization"]],
+		OptionValue["Stopwords"], OptionValue["Dollar"], OptionValue["Parallelization"]
+	];*)
 
 
 (*more options for better cleaning could be allowed*)
@@ -206,50 +311,71 @@ arXivTeXIntroductionListClean[idL_List,thresh___:50000,OptionsPattern[arXivTeXIn
 			ParallelMap[DeleteCases[DeleteStopwords@#,"$"]&,introclean0]]]
 
 
-(*the following seems not used*)
-
-
-(*arXivTeXIntroductionAuthor[author_Entity]:=Association@Cases[Map[Pause[1];(#->StringTake[arXivTeXIntroductionSafe[#],UpTo[50000]])&,ArXivAuthorArticles[author]],HoldPattern[_->_String]]*)
-
-
-(*arXivTeXIntroductionAuthor[author_Entity,n_Integer,thresh_:50000]:=Association@Cases[Map[Pause[1];(#->StringTake[arXivTeXIntroductionSafe[#],UpTo[thresh]])&,RandomSample[ArXivAuthorArticles[author],UpTo[n]]],HoldPattern[_->_String]]*)
-
-
-(* ::Subsection::Closed:: *)
+(* ::Subsection:: *)
 (*Formulae extraction*)
 
 
-(*can improve*)
+$formulaEnvironments = {
+	"equation", "align", "aligned", "gather", "equation*", "align*", "aligned*", "gather*",
+	"eqnarray", "eqnarray*"
+};
 
 
-arXivTeXBeginEnd[tex_String]:=Module[{listbeg,listend,indexes1},
-listbeg=EchoFunction[Length]@StringPosition[tex,"\\begin"];
-listend=EchoFunction[Length]@StringPosition[tex,"\\end"];
-indexes1=Echo@Union[First/@listbeg,First/@listend];
-Join[Table[
-First@StringCases[
-StringTake[StringDrop[tex,indexes1[[i]]],UpTo[Min[indexes1[[i]]+14,indexes1[[i+1]]]]],
-Shortest["begin{"~~__~~"}"]|Shortest["end{"~~__~~"}"]],{i,Range[Length[indexes1]-1]}],{"end{document}"}]]
+texFormulaeFromString[tex_String, environment_String] :=
+	StringCases[tex, Shortest["\\begin{" <> environment <> "}" ~~ __ ~~ "\\end{" <> environment <> "}"]];
 
 
-arXivTeXPartVisualize[texlist_List,keyword_String]:=
-Association@DeleteCases[
-MapIndexed[First[#2]->TabView@StringCases[#,Shortest["\\begin{"<>keyword<>"}"~~__~~"\\end{"<>keyword<>"}"]]&,texlist],
-						HoldPattern[_Integer->TabView[{}]]]
+(*harvmac plain-TeX equations, \eqn\name{body}: the body may contain nested braces,
+which string patterns cannot match, so the closing brace is found by counting depth*)
+texEqnFormulae[tex_String] :=
+	Module[{chars = Characters[tex], extract},
+		extract[start_] :=
+			Module[{i = start, n = Length[chars], depth},
+				(*skip other macros sharing the prefix, like \eqno or \eqnalign*)
+				If[start <= n && StringMatchQ[chars[[start]], LetterCharacter], Return[Nothing, Module]];
+				(*move to the first opening brace after \eqn*)
+				While[i <= n && chars[[i]] =!= "{", i++];
+				If[i > n, Nothing,
+					depth = 1; i++;
+					While[i <= n && depth > 0,
+						Which[chars[[i]] === "{", depth++, chars[[i]] === "}", depth--];
+						i++];
+					StringJoin@chars[[start ;; i - 1]]
+				]
+			];
+		Map[extract[#[[2]] + 1] &, StringPosition[tex, "\\eqn"]]
+	];
 
 
-ArXivTeXFormulae[id_String,eqword_String]:=
-StringCases[ArXivTeXDocument[id],Shortest["\\begin{"<>eqword<>"}"~~__~~"\\end{"<>eqword<>"}"]]
+texFormulaeFromString[tex_String] :=
+	Module[{displayMath, inlineScan},
+		(*extract $$ ... $$ first and remove it before scanning single-$ pairs,
+		so display and inline math no longer overlap (they did in 1.1/1.2)*)
+		displayMath = StringCases[tex, Shortest["$$" ~~ Except["$"] .. ~~ "$$"]];
+		inlineScan = StringReplace[tex, Shortest["$$" ~~ Except["$"] .. ~~ "$$"] -> " "];
+		Association@DeleteCases[
+			Join[
+				{
+					"$$" -> displayMath,
+					"$" -> StringCases[inlineScan, Shortest["$" ~~ Except["$"] .. ~~ "$"]]
+				},
+				Table[env -> texFormulaeFromString[tex, env], {env, $formulaEnvironments}],
+				{
+					"\\eqn" -> texEqnFormulae[tex],
+					"\\be" -> StringCases[tex, Shortest["\\be" ~~ Whitespace ~~ __ ~~ "\\ee"]],
+					"\\bea" -> StringCases[tex, Shortest["\\bea" ~~ Whitespace ~~ __ ~~ "\\eea"]],
+					"\\ba" -> StringCases[tex, Shortest["\\ba" ~~ Whitespace ~~ __ ~~ "\\ea"]],
+					"\\[" -> StringCases[tex, Shortest["\\[" ~~ Whitespace ~~ __ ~~ "\\]"]]
+				}
+			],
+			HoldPattern[_String -> {}]
+		]
+	];
 
 
-ArXivTeXFormulae[id_String]:=
-Association@DeleteCases[Join[
-{"$"->StringCases[ArXivTeXDocument[id],Shortest["$"~~__~~"$"]]},
-Table[
-word->StringCases[ArXivTeXDocument[id],Shortest["\\begin{"<>word<>"}"~~__~~"\\end{"<>word<>"}"]],
-	{word,{"equation","align","aligned","gather","equation*","align*","aligned*","gather*"}}],
-{"\\be"->(*Rest@*)StringCases[ArXivTeXDocument[id],Shortest["\\be"~~Whitespace~~__~~"\\ee"]],
-"\\bea"->StringCases[ArXivTeXDocument[id],Shortest["\\bea"~~Whitespace~~__~~"\\eea"]],
-"\\ba"->StringCases[ArXivTeXDocument[id],Shortest["\\ba"~~Whitespace~~__~~"\\ea"]],
-"\\["->StringCases[ArXivTeXDocument[id],Shortest["\\["~~Whitespace~~__~~"\\]"]]}],
-HoldPattern[_String->{}]]
+(*the single-environment form only reads \[LongDash] it would register partial coverage*)
+ArXivTeXFormulae[id_String] :=
+	texFormulaeFromString[texBody[id]];
+
+ArXivTeXFormulae[id_String, environment_String] :=
+	texFormulaeFromString[texBody[id], environment];
