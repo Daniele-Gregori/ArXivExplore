@@ -13,12 +13,12 @@
 
 
 arXivTeXLink[id_]:="https://arxiv.org/e-print/"<>id
-importTeX[id_]:=Import[arXivTeXLink[id],"Text"]
+importTeX[id_]:=importTeX[id]=Import[arXivTeXLink[id],"Text"]
 importTeXDoc[id_]:=StringCases[importTeX[id],"\\begin{document}"~~__~~"\\end{document}"][[1]]
 
 
 importTARFileNames[id_String] :=
-	Import[arXivTeXLink[id], {"TAR", "FileNames"}]
+	Quiet@Check[Import[arXivTeXLink[id], {"TAR", "FileNames"}], $Failed]
 
 
 (* ::Subsubsection:: *)
@@ -133,6 +133,11 @@ texBody[id_String] :=
 		If[!FailureQ[document],
 			document,
 			With[{source = texSource[id]},
+				If[!StringQ[source],Return@source];
+				Which[StringStartsQ[source, "%!PS-Adobe"](*PS may be extracted from TAR*),
+					Return@Failure["PS", <|"MessageTemplate" -> "No TeX source available for `1`, only PS.", "MessageParameters" -> {id}|>]
+					
+				];
 				If[StringQ[source], source, importTeX[id]]
 			]
 		]
@@ -167,6 +172,9 @@ texSectionsFromString[tex_String] :=
 		StringContainsQ[tex, "\\newsec" | "\\sxn"], StringSplit[tex, {"\\newsec", "\\sxn"}],
 		True, {tex}
 	];
+
+
+texSectionsFromString[fail_Failure]:=fail
 
 
 ArXivTeXSections[id_String] := texSectionsFromString[texBody[id]];
@@ -323,6 +331,9 @@ $formulaEnvironments = {
 
 texFormulaeFromString[tex_String, environment_String] :=
 	StringCases[tex, Shortest["\\begin{" <> environment <> "}" ~~ __ ~~ "\\end{" <> environment <> "}"]];
+
+
+texFormulaeFromString[fail_Failure,___]:=fail
 
 
 (*harvmac plain-TeX equations, \eqn\name{body}: the body may contain nested braces,

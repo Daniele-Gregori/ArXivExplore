@@ -1,0 +1,870 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     38507,        862]
+NotebookOptionsPosition[     31802,        716]
+NotebookOutlinePosition[     32587,        742]
+CellTagsIndexPosition[     32508,        737]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["ArXivTeXDocument", "ObjectName",
+ CellID->603580745,ExpressionUUID->"1c4ea8fd-190b-435c-862e-7ac56071ef90"],
+
+Cell[TextData[{
+ Cell["   ", "ModInfo",ExpressionUUID->"836f15ac-5c3d-4d74-80a5-76af5858cff9"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivTeXDocument",
+    BaseStyle->"Link",
+    ButtonData->"paclet:DanieleGregoriArXivExplore/ref/ArXivTeXDocument"], 
+   "[", 
+   StyleBox["id", "TI"], "]"}]], "InlineFormula",ExpressionUUID->
+  "0ec789d0-cf1b-4888-b6b6-75fbc53f3757"],
+ "\[LineSeparator]scrapes the ",
+ Cell[BoxData[
+  FormBox[
+   StyleBox[
+    RowBox[{"T", 
+     AdjustmentBox["E",
+      BoxBaselineShift->0.5,
+      BoxMargins->{{-0.3, 0}, {0, 0}}], "X"}],
+    SingleLetterItalics->False], TraditionalForm]],ExpressionUUID->
+  "0945cead-3251-4b69-86a0-92d7fa212ea3"],
+ " source of a given article id."
+}], "Usage",
+ CellChangeTimes->{{3.9311492209598017`*^9, 3.931149226298934*^9}},
+ CellID->1816316434,ExpressionUUID->"0c347e96-29f4-4638-99f8-e5b421dd00e7"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "See Also",
+ Cell[BoxData[
+  TemplateBox[{"SeeAlso", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related reference (function) pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "8f514925-dc54-45a2-82ce-bc80847b8b3e"]
+}], "SeeAlsoSection",
+ CellID->636606904,ExpressionUUID->"5f78f20d-893a-4acb-9c5a-1cabfe619c8a"],
+
+Cell[TextData[{
+ Cell[BoxData[
+  TagBox[
+   FrameBox["\<\"XXXX\"\>"],
+   "FunctionPlaceholder"]], "InlineSeeAlsoFunction",
+  TaggingRules->{"PageType" -> "Function"},ExpressionUUID->
+  "86649736-2acf-47d0-af9d-9680fbd82546"],
+ Cell[BoxData[
+  RowBox[{
+  Cell[TextData[StyleBox[
+   " \[FilledVerySmallSquare] ", "InlineSeparator"]],ExpressionUUID->
+    "8dcd58c9-6ba9-41ff-9ca4-3e9fa71f74b4"], 
+   DynamicModuleBox[{$CellContext`nbobj$$ = NotebookObject[
+    "c9679f04-008c-4c90-989b-6c931c4cb75a", 
+     "65947816-4908-4247-bad2-abad7ca4683f"], $CellContext`cellobj$$ = 
+    CellObject[
+    "75f2da15-2a2d-41dc-8d3c-282b9a33ab58", 
+     "f8f2baa9-39e1-4f1e-bb57-00eccd7d6921"]}, 
+    TemplateBox[{
+      GraphicsBox[{{
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         CircleBox[{0, 0}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{0, 0.62}, {0, -0.62}}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{-0.62, 0}, {0.62, 0}}]}}, 
+       ImagePadding -> {{1., 1.}, {2.4, 1.}}, ImageSize -> 16, 
+       PlotRange -> {{-1.06, 1.06}, {-1.06, 1.06}}, 
+       BaselinePosition -> (Center -> 
+        Center)], $CellContext`nbobj$$, $CellContext`cellobj$$},
+     "InlineListingAddButton"],
+    Initialization:>($CellContext`nbobj$$ = 
+      EvaluationNotebook[]; $CellContext`cellobj$$ = EvaluationCell[])]}]], 
+  "InlineListingAddButton",ExpressionUUID->
+  "75f2da15-2a2d-41dc-8d3c-282b9a33ab58"]
+}], "SeeAlso",
+ CellID->688706174,ExpressionUUID->"fb1c9a53-5865-4829-ac3a-536a07400f91"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Tech Notes",
+ Cell[BoxData[
+  TemplateBox[{"TechNotes", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Insert links to related tech notes.", "MoreInfoText"], BaseStyle -> 
+       "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "45c35c2a-1556-4e8b-b8db-7327365195a9"]
+}], "TechNotesSection",
+ CellID->147809088,ExpressionUUID->"e8d440a8-e059-4e05-92d5-82fe43fe49db"],
+
+Cell["XXXX", "Tutorials",
+ CellID->1736246084,ExpressionUUID->"47789f7a-c02d-4092-b1d5-8666035c415f"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Related Guides", "MoreAboutSection",
+ CellID->1080138352,ExpressionUUID->"da940f84-30d0-4bfe-ad8c-3e7fdc8becaa"],
+
+Cell["XXXX", "MoreAbout",
+ CellID->1206013973,ExpressionUUID->"19ea8758-734c-4990-af16-e1b468475a3d"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Related Links",
+ Cell[BoxData[
+  TemplateBox[{"RelatedLinks", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related page, including web pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "88e43381-feb5-430d-a42f-fce4f24d7c53"]
+}], "RelatedLinksSection",
+ CellID->1526183825,ExpressionUUID->"1fa08678-2b61-4304-8685-7cd9912c5a1d"],
+
+Cell["XXXX", "RelatedLinks",
+ CellID->1026867007,ExpressionUUID->"ffdd0325-061e-48f4-8e6d-6e4cbd0a450a"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Examples Initialization",
+ Cell[BoxData[
+  TemplateBox[{"ExamplesInitialization", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Input that is to be evaluated before any examples are run, e.g. \
+Needs[\[Ellipsis]].", "MoreInfoText"], BaseStyle -> "IFrameBox"]], 
+     "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "93a36072-2f2f-4b29-84ae-0b8186f4c215"]
+}], "ExamplesInitializationSection",
+ CellID->1375199357,ExpressionUUID->"8079415c-ccf4-45fc-be13-e26dccb2a9f2"],
+
+Cell[BoxData[
+ RowBox[{"Needs", "[", "\"\<DanieleGregori`ArXivExplore`\>\"", 
+  "]"}]], "ExampleInitialization",
+ CellID->1756584085,ExpressionUUID->"9aa4ca66-802a-4b36-be2c-9c72da5b4366"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[GridBox[{
+    {
+     StyleBox[
+      RowBox[{"Basic", " ", "Examples"}], "PrimaryExamplesSection"], 
+     ButtonBox[
+      RowBox[{
+       RowBox[{"More", " ", "Examples"}], " ", "\[RightTriangle]"}],
+      BaseStyle->"ExtendedExamplesLink",
+      ButtonData:>"ExtendedExamples"]}
+   }],
+  $Line = 0; Null]], "PrimaryExamplesSection",
+ CellID->1451021286,ExpressionUUID->"492f981a-97cf-4477-85e1-4d50bd5e70e0"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"ArXivTeXDocument", "[", 
+   RowBox[{"Echo", "@", 
+    RowBox[{"RandomChoice", "[", 
+     RowBox[{"ArXivIDs", "[", "All", "]"}], "]"}]}], "]"}], "~", "Short", "~",
+   "200"}]], "Input",
+ CellChangeTimes->{{3.93114923003319*^9, 3.931149242671526*^9}, {
+  4.006573600211029*^9, 4.006573632018944*^9}},
+ CellLabel->"In[170]:=",
+ CellID->1703586990,ExpressionUUID->"2c5441c0-b8ac-4e04-94a8-e9d244775467"],
+
+Cell[BoxData["\<\"2106.05337\"\>"], "Echo",
+ CellChangeTimes->{4.006573638610012*^9},
+ CellID->903970294,ExpressionUUID->"645588ef-0c56-4243-ac9b-530b71c504c6"],
+
+Cell[BoxData[
+ TagBox[
+  RowBox[{"\<\"\\\\begin{document}\\n\\n\\n\\\\title{Dilepton production in \
+the SMEFT at $\\\\mathcal O(1/\\\\Lambda^4)$}\\n\\n\\n\\\\author{Radja \
+Boughezal}\\n\\\\email{rboughezal@anl.gov}\\n\\\\affiliation{High  Energy  \
+Physics  Division,  Argonne  National  Laboratory,  Argonne,  IL  60439,  \
+USA}\\n\\n\\\\author{Emanuele \
+Mereghetti}\\n\\\\email{emereghetti@lanl.gov}\\n\\\\affiliation{Theoretical  \
+Division,  Los  Alamos  National  Laboratory,  Los  Alamos,  NM  87545,  USA}\
+\\n\\n\\\\author{Frank \
+Petriello}\\n\\\\email{f-petriello@northwestern.edu}\\n\\\\affiliation{\
+Department  of  Physics  \\\\&  Astronomy,  Northwestern  University,  \
+Evanston,  IL  60208,  USA}\\n\\n\\\\begin{abstract}\\nWe study the inclusion \
+of $\\\\mathcal O(1/\\\\Lambda^4)$ effects in the Standard Model Effective \
+Field Theory in fits to the current Drell-Yan data at the LHC. Our analysis \
+includes the full set of dimension-6 and dimension-8 operators contributing \
+to the dilepton process, and is performed to next-to-leading-order in the QCD \
+coupling constant at both $\\\\mathcal O(1/\\\\Lambda^2)$ and $\\\\mathcal \
+O(1/\\\\Lambda^4)$. We find that the inclusion of dimension-6 squared terms \
+and certain dimension-8 operators has significant effects on fits to the \
+current data. Neglecting them leads to bounds on dimension-6 operators off by \
+large factors. We find that dimension-8 four-fermion operators can already be \
+probed to the several-TeV level by LHC results, and that their inclusion \
+significantly changes the limits found for dimension-6 operators. We discuss \
+which dimension-8 operators should be included in fits to the LHC data. Only \
+a manageable subset of two-derivative dimension-8 four-fermion operators need \
+to be included at this stage given current LHC \
+uncertainties.\\n\\\\end{abstract}\\n\\n\\n\\n\\\\maketitle\\n\\n\\n\\\\\
+section{Introduction}\\n\\nThe Standard Model (SM) of particle physics has \
+successfully withstood rigorous tests across a wide range of energies, from \
+low-energy nuclear decays to high-energy  collisions. Despite its elegance \
+and successes, the SM is not the final theory of nature, as it does not \
+accommodate neutrino masses~\\\\cite{Eguchi:2002dm,Ahmad:2001an}, it does not \
+have a dark matter candidate and it cannot explain the origin of the \
+matter-antimatter asymmetry in the \
+universe~\\\\cite{Gavela:1993ts,Gavela:1994ds,Gavela:1994dt,Huet:1994jb}. \
+\\nExperiments at the Large Hadron Collider (LHC) are probing the SM at the \
+TeV scale, looking for clues that might lead to solutions to these three \
+outstanding problems and to a better understanding of the mechanism of \
+electroweak symmetry breaking. \\nDespite a few tantalizing hints of \
+discrepancies~\\\\cite{LHCb:2021trn,Albahri:2021ixb,Abi:2021gix,Borsanyi:\
+2020mff,Seng:2018yzq}, no direct evidence for new particles has so far \
+emerged at the LHC, suggesting that the scale of new physics $\\\\Lambda$ is \
+larger than the electroweak scale. \\n\\nA powerful theoretical framework for \
+investigating indirect\\nsignatures of heavy new physics is the \
+SM\\nEffective Field Theory (SMEFT). The SMEFT is formed by augmenting the SM \
+Lagrangian with higher-dimensional operators consistent with the SM gauge \
+symmetries and formed only from SM fields. The higher-dimensional operators \
+in the SMEFT are suppressed by appropriate powers of a characteristic energy \
+scale $\\\\Lambda$ below which heavy new fields are integrated out. Complete, \
+non-redundant bases for the \
+dimension-6~\\\\cite{Buchmuller:1985jz,Arzt:1994gp,Grzadkowski:2010es} and \
+dimension-8 operators~\\\\cite{Murphy:2020rsh,Li:2020gnx} have been \
+constructed. Odd-dimensional operators violate lepton-number and will not be \
+considered here.\\nIt is an ongoing effort to analyze the numerous available \
+data within the SMEFT framework, primarily in partial analyses of individual \
+SMEFT sectors~\\\\cite{Han:2004az,Cirigliano:2012ab,Chen:2013kfa,Ellis:\
+2014dva,Wells:2014pga,Falkowski:2014tna,Cirigliano:2016nyn,deBlas:2016ojx,\
+Hartmann:2016pil,Falkowski:2017pss,Alioli:2017ces,Alioli:2017nzr,Alioli:\
+2018ljm,Biekotter:2018rhp,Grojean:2018dqj,Baglio:2020oqu,Boughezal:2020uwq,\
+Boughezal:2020klp,Ricci:2020xre,Boughezal:2021kla,Ethier:2021ydt}. Recent \
+work has been devoted to performing a global, simultaneous fit of all data \
+available~\\\\cite{Pomarol:2013zra,DiVita:2017eyz,Almeida:2018cld,Ellis:\
+2018gqa,Hartland:2019bjb,Brivio:2019ius,vanBeek:2019evb,Aoude:2020dwv,Ellis:\
+2020unq,Dawson:2020oco,Greljo:2021kvv,Ethier:2021bye},\\nand to study the \
+interplay between SMEFT fits and the extraction of parton distributions from \
+data \\\\cite{Carrazza:2019sec,Greljo:2021kvv}.\\n\\n\\nMost of these global \
+fits have focused on the truncation of the SMEFT expansion to dimension-6 \
+operators at ${\\\\cal O}(1/\\\\Lambda^2)$. An issue that must be addressed \
+with such an approach is the sensitivity of fits to  ${\\\\cal \
+O}(1/\\\\Lambda^4)$ effects from dimension-8 operators and the square of \
+dimension-6 terms. Intuitively their effects should be suppressed, but since \
+many measurements at the LHC probe high energies this assumption must be \
+tested. Furthermore, dimension-8 effects sometimes represent the leading \
+SMEFT contributions in models with certain approximate \
+symmetries~\\\\cite{Liu:2016idz,Contino:2016jqw}, and their identification \
+will be crucial to determine the UV model responsible for deviations from the \
+SM in LHC and low-energy data \
+\\\\cite{Adams:2006sv,Zhang:2018shp,Zhang:2020jyn}.\\nPrevious analyses of \
+the impact of dimension-8 operators can be found in the \
+literature~\\\\cite{Degrande:2013kka,Hays:2018zze,Bellazzini:2017bkb,\
+Bellazzini:2018paj,Ellis:2019zex,Alioli:2020kez,Murphy:2020cly,Hays:2020scx,\
+Ellis:2020ljj}, and there is\"\>", 
+   "\[Ellipsis]", "\<\"& $-5.43(6)\\\\cdot 10^{-7}$ & &  \\\\\\\\\\n   \
+150-175   & $-1.57(3)  \\\\cdot 10^{-7}$ &  $7.64(10) \\\\cdot 10^{-8}$  & \
+$-2.61(4)\\\\cdot 10^{-7}$ & &   \\\\\\\\\\n   175-200   & $-1.84(3)  \
+\\\\cdot 10^{-7}$ &  $8.61(13) \\\\cdot 10^{-8}$  & $-1.31(2)\\\\cdot \
+10^{-7}$  & &   \\\\\\\\\\n   200-230   & $-2.01(4)  \\\\cdot 10^{-7}$ &  \
+$9.05(13) \\\\cdot 10^{-8}$  & $-6.64(14)\\\\cdot 10^{-8}$ & &  \\\\\\\\\\n   \
+230-260   & $-2.11(4)  \\\\cdot 10^{-7}$ &  $9.15(14) \\\\cdot 10^{-8}$  & \
+$-3.37(10)\\\\cdot 10^{-8}$ & &  \\\\\\\\\\n   260-300   & $-2.17(5)  \
+\\\\cdot 10^{-7}$ &  $9.05(16) \\\\cdot 10^{-8}$  & $-1.56(7)\\\\cdot \
+10^{-8}$ & & \\\\\\\\\\n   300-380   & $-2.16(5)  \\\\cdot 10^{-7}$ &  \
+$8.57(16) \\\\cdot 10^{-8}$  & $-3.81(47)\\\\cdot 10^{-9}$ & &  \\\\\\\\\\n   \
+380-500   & $-2.04(5)  \\\\cdot 10^{-7}$ &  $7.52(17) \\\\cdot 10^{-8}$  & $ \
+1.23(26)\\\\cdot 10^{-9}$ & &  \\\\\\\\\\n   500-700   & $-1.71(5)  \\\\cdot \
+10^{-7}$ &  $5.83(15) \\\\cdot 10^{-8}$  & $ 1.62(13)\\\\cdot 10^{-9}$ & &  \
+\\\\\\\\\\n   700-1000  & $-1.19(4)  \\\\cdot 10^{-7}$ &  $3.76(12) \\\\cdot \
+10^{-8}$  & $8.53(56)\\\\cdot 10^{-10}$ & & \\\\\\\\\\n   1000-1500 & \
+$-6.13(22) \\\\cdot 10^{-8}$ &  $1.79(8)\\\\cdot 10^{-8}$ & $2.60(19)\\\\cdot \
+10^{-10}$& &   \\\\\\\\\\n   \\\\hline \\\\hline\\n    \\\\end{tabular}\\n \\\
+\\caption{Contributions to the differential cross section from \\n \
+two-derivative dimension-8 operators, in units of pb/GeV for the choice of  $\
+\\\\Lambda = 4$ TeV. \\n The last column gives the cross section for the \
+four-fermion two-Higgs operator $C^{(2)}_{q^2 e^2 H^2}$,  which cannot be \
+obtained by rescaling the $a^{(6)}$ term in Table \\\\ref{Vector6a}.\\n \
+}\\\\label{Vector8}\\n\\\\end{table}\\n\\\\endgroup\\n\\n\\\\begingroup\\n\\\\\
+squeezetable\\n\\\\begin{table}\\n\\\\center\\n \\\\begin{tabular}{|c||c | c| \
+c | c | c | c ||  }\\n \\\\hline\\n       & $C^{e}_{\\\\ell^2 H^2 D^3}$ \
+&$C^{(1)-(2)}_{q^2 H^2 D^3}$  & $C^{(3)-(4)}_{q^2 H^2 D^3}$  \\\\\\\\\\n   \
+bins       & $a^{(8)}_{}/\\\\Lambda^4$ & $a^{(8)}_{}/\\\\Lambda^4$ & \
+$a^{(8)}_{}/\\\\Lambda^4$ \\\\\\\\\\n   \\\\hline \\\\hline\\n   116-130   & \
+$7.79(7)  \\\\cdot 10^{-7}$ &  $ 6.73(81)  \\\\cdot 10^{-8}$  &               \
+           \\n               $7.16(6)  \\\\cdot 10^{-7}$    \\n               \
+ \\\\\\\\   \\n   130-150   & $ 4.11(4)  \\\\cdot 10^{-7}$ &  $2.63(43) \
+\\\\cdot 10^{-8}$  &\\n               $ 3.66(4)  \\\\cdot 10^{-7}$ \\n        \
+       \\\\\\\\\\n   150-175   & $ 2.34(3)  \\\\cdot 10^{-7}$ &  $1.19(22) \\\
+\\cdot 10^{-8}$  &\\n               $ 2.03(2)  \\\\cdot 10^{-7}$ \\\\\\\\\\n  \
+ 175-200   & $ 1.49(2)  \\\\cdot 10^{-7}$ &  $4.2(1.3) \\\\cdot 10^{-9}$  \
+&\\n               $ 1.25(2) \\\\cdot 10^{-7}$ \\n               \\\\\\\\\\n  \
+ 200-230   & $ 1.01(1)  \\\\cdot 10^{-7}$ &  $6.8(8.2) \\\\cdot 10^{-10}$  \
+&\\n               $ 8.37(11) \\\\cdot 10^{-8}$  \\n               \
+\\\\\\\\\\n   230-260   & $ 7.10(11)  \\\\cdot 10^{-8}$ &  $-2.9(5.9) \
+\\\\cdot 10^{-10}$  &\\n               $ 5.79(9)  \\\\cdot 10^{-8}$ \\n       \
+        \\\\\\\\\\n   260-300   & $ 4.97(8) \\\\cdot 10^{-8}$  &  $-7.3(4.0) \
+\\\\cdot 10^{-10}$  &\\n               $ 4.08(7) \\\\cdot 10^{-8}$  \\n       \
+        \\\\\\\\\\n   300-380   & $ 3.07(6) \\\\cdot 10^{-8}$  &   $-1.46(23) \
+\\\\cdot 10^{-9}$  &\\n               $ 2.46(5)  \\\\cdot 10^{-8}$  \\\\\\\\ \
+\\n   380-500   & $1.56(3)  \\\\cdot 10^{-8} $ &  $-1.13(11) \\\\cdot \
+10^{-9}$  &\\n               $ 1.26(3)  \\\\cdot 10^{-8}$\\n               \\\
+\\\\\\\\n   500-700   & $ 6.61(17)  \\\\cdot 10^{-9}$ &  $-6.74(54) \\\\cdot \
+10^{-10}$  &\\n               $ 5.28(13) \\\\cdot 10^{-9}$     \\\\\\\\\\n   \
+700-1000  & $ 2.21(6)  \\\\cdot 10^{-9}$  &   $-2.97(22) \\\\cdot 10^{-10}$  \
+&\\n               $ 1.76(5) \\\\cdot 10^{-9}$ \\\\\\\\\\n   1000-1500 & \
+$5.21(17) \\\\cdot 10^{-10}$ &  $-8.48(72) \\\\cdot 10^{-11}$ &\\n            \
+   $ 4.14 (14) \\\\cdot 10^{-10}$  \\\\\\\\\\n   \\\\hline\\n \\\\hline \\n   \
+ &  $C^{(1)-(2)}_{e^2 H^2 D^3}$ &  $C^{(1)-(2)}_{u^2 H^2 D^3}$ & \
+$C^{(1)-(2)}_{d^2 H^2 D^3}$ \\\\\\\\\\nbins & $a^{(8)}_{}/\\\\Lambda^4$ & \
+$a^{(8)}_{}/\\\\Lambda^4$ & $a^{(8)}_{}/\\\\Lambda^4$ \\\\\\\\\\n   \\\\hline \
+\\\\hline\\n   116-130   &  $-3.83(3)  \\\\cdot 10^{-7}$  &\\n                \
+$1.10(2) \\\\cdot 10^{-7}$ &  $-5.72(9) \\\\cdot 10^{-8}$    \\n              \
+  \\\\\\\\   \\n   130-150   &  $-1.73(2) \\\\cdot 10^{-7}$  &\\n             \
+  $ 5.32(9) \\\\cdot 10^{-8}$ &  $-2.70(5) \\\\cdot 10^{-8}$     \\n          \
+     \\\\\\\\\\n   150-175   &  $-8.54(9)  \\\\cdot 10^{-8}$  &\\n            \
+   $ 2.82(5) \\\\cdot 10^{-8}$  &  $-1.38(3) \\\\cdot 10^{-8}$   \\\\\\\\\\n  \
+ 175-200    &  $-4.82(7)  \\\\cdot 10^{-8}$  &\\n               $ 1.73(4)  \\\
+\\cdot 10^{-8}$ &  $-8.06(21) \\\\cdot 10^{-9}$    \\n               \\\\\\\\\
+\\n   200-230    &  $-2.97(4) \\\\cdot 10^{-8}$  &\\n               $ 1.11(2) \
+\\\\cdot 10^{-8}$  &  $-5.11(12) \\\\cdot 10^{-9}$ \\n               \\\\\\\\\
+\\n   230-260    &   $-1.94(3) \\\\cdot 10^{-8}$  &\\n               $ \
+7.80(24)  \\\\cdot 10^{-9}$  &  $-3.30(10) \\\\cdot 10^{-9}$\\n               \
+\\\\\\\\\\n   260-300    &  $-1.31(2) \\\\cdot 10^{-8}$  &\\n               $ \
+5.54(16) \\\\cdot 10^{-9}$  &  $-2.26(7) \\\\cdot 10^{-9}$  \\n               \
+\\\\\\\\\\n   300-380   &  $-7.59(13) \\\\cdot 10^{-9}$  &\\n               $ \
+3.37(7)  \\\\cdot 10^{-9}$ &  $-1.34(4) \\\\cdot 10^{-9}$  \\\\\\\\ \\n   \
+380-500    &  $-3.59(9) \\\\cdot 10^{-9}$  &\\n               $ 1.75(6)  \
+\\\\cdot 10^{-9}$ &  $-6.49(17) \\\\cdot 10^{-10}$ \\n               \\\\\\\\\
+\\n   500-700    &  $-1.44(4)  \\\\cdot 10^{-9}$ &\\n               $ \
+7.41(20) \\\\cdot 10^{-10}$ &  $-2.54(7) \\\\cdot 10^{-10}$   \\\\\\\\\\n   \
+700-1000  &  $-4.68(14) \\\\cdot 10^{-10}$  &\\n               $ 2.56(8)  \
+\\\\cdot 10^{-10}$ &  $-8.14(25) \\\\cdot 10^{-11}$\\\\\\\\\\n   1000-1500  & \
+ $-1.07(4) \\\\cdot 10^{-10}$ &\\n               $ 6.13(21) \\\\cdot \
+10^{-11}$ &  $-1.82(7) \\\\cdot 10^{-11}$ \\\\\\\\\\n   \\\\hline\\n \
+\\\\hline\\n    \\\\end{tabular}\\n \\\\caption{Contributions to the \
+differential cross section from \\n momentum-dependent $Z$ couplings in Eq. \
+\\\\eqref{qqphiphid3}, in units of pb/GeV for the choice of  $\\\\Lambda = 4$ \
+TeV. }\\\\label{ZFF8}\\n\\\\end{table}\\n\\\\endgroup\\n\\n%\\\\\
+bibliographystyle{JHEP} \
+\\n\\\\bibliography{bibliography}\\n\\n\\n\\\\end{document}\"\>"}],
+  Short[#, 200]& ]], "Output",
+ CellChangeTimes->{
+  3.931149251987013*^9, 4.006572931703785*^9, {4.0065729716410418`*^9, 
+   4.006572988244276*^9}, {4.006573054903298*^9, 4.0065730613358297`*^9}, {
+   4.006573526135065*^9, 4.0065735548055468`*^9}, {4.0065736077893867`*^9, 
+   4.006573639334354*^9}},
+ CellLabel->"Out[170]//Short=",
+ CellID->1729412380,ExpressionUUID->"ef03c31f-1ab7-4ed6-abe9-d8f6ca40f94b"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "More Examples",
+ Cell[BoxData[
+  TemplateBox[{"MoreExamples", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Extended examples in standardized sections.", "MoreInfoText"], 
+       BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "8db77920-7f1d-4e25-ac90-4ad2f1ed8a06"]
+}], "ExtendedExamplesSection",
+ CellTags->"ExtendedExamples",
+ CellID->490458470,ExpressionUUID->"181e8776-3602-41b8-a8f6-6001f30c4bef"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Scope", "ExampleSection",ExpressionUUID->
+   "6d779d1a-e3d8-42ab-8cae-ab7d3ca29187"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1093268104,ExpressionUUID->"3b48ed99-fbdc-4d69-80d5-2d0bd297429d"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Generalizations & Extensions", "ExampleSection",ExpressionUUID->
+   "d959786a-775e-41c5-80b8-ed1d1d64233a"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->686940196,ExpressionUUID->"40b3e78d-271d-4c5e-b22c-43feaa81c803"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Options", "ExampleSection",ExpressionUUID->
+   "62d78bd1-e31c-4834-987c-badb7686e88d"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->531787900,ExpressionUUID->"2bb9a0b2-6600-4d8b-a37d-ac244f147716"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "XXXX", "ExampleSubsection",ExpressionUUID->
+   "48f055bf-06a4-4d8d-bebd-3b7c65b3ed91"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->2079780133,ExpressionUUID->"c6111cf1-ede5-48cb-99c2-2fba6362c688"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "XXXX", "ExampleSubsection",ExpressionUUID->
+   "ac745d0a-7e83-41a4-8479-d7a8abd3728e"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->273373112,ExpressionUUID->"163f4f6e-e561-40b9-95a4-8f093a7e494d"]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Applications", "ExampleSection",ExpressionUUID->
+   "351ffbee-86eb-4273-9096-70a70aaab871"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1114372451,ExpressionUUID->"0954139c-bc2f-48c4-b586-c9ba4d099da0"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Properties & Relations", "ExampleSection",ExpressionUUID->
+   "1d9bbda4-8082-4c96-8ca4-134adf18d6ba"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1052898470,ExpressionUUID->"0c52bcfd-f696-40b6-8398-9944a91582ae"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Possible Issues", "ExampleSection",ExpressionUUID->
+   "dfd5c687-c34b-4c13-b81f-731bd409b580"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->799334010,ExpressionUUID->"49411df7-1aec-455d-99c1-d37c5396902f"],
+
+Cell[TextData[{
+ "Sometimes no ",
+ Cell[BoxData[
+  FormBox[
+   StyleBox[
+    RowBox[{"T", 
+     AdjustmentBox["E",
+      BoxBaselineShift->0.5,
+      BoxMargins->{{-0.3, 0}, {0, 0}}], "X"}],
+    SingleLetterItalics->False], TraditionalForm]],ExpressionUUID->
+  "6cfe1387-06d1-47b3-a2b8-4fbdce6bbab6"],
+ " is available:"
+}], "ExampleText",
+ CellChangeTimes->{{4.006573580374789*^9, 4.006573589861044*^9}},
+ CellID->982897646,ExpressionUUID->"a9968055-1446-49c4-8e58-aae0291ed8bd"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArXivTeXDocument", "[", "\"\<1703.07985\>\"", "]"}]], "Input",
+ CellChangeTimes->{{3.93114923003319*^9, 3.931149242671526*^9}, {
+  4.006572958934952*^9, 4.006572959365797*^9}},
+ CellLabel->"In[153]:=",
+ CellID->5815348,ExpressionUUID->"e5e1ecec-0afe-4286-a676-fcd2bf344281"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Import", "fmterr", 
+   "\"Cannot import data as \\!\\(\\*RowBox[{\\\"\\\\\\\"TAR\\\\\\\"\\\"}]\\) \
+format.\"", 2, 153, 3, 34388372826098853869, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{4.006572929835264*^9, 4.006572960424554*^9},
+ CellLabel->"During evaluation of In[153]:=",
+ CellID->1231604946,ExpressionUUID->"81b51953-8f15-491e-bbae-3ab9b8170377"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   TagBox["Failure",
+    "SummaryHead"], "[", 
+   DynamicModuleBox[{Typeset`open$$ = False, Typeset`embedState$$ = "Ready"}, 
+    
+    TemplateBox[{
+      PaneSelectorBox[{False -> GridBox[{{
+            FrameBox[
+             StyleBox["\"\[WarningSign]\"", 
+              Directive["Message", 35], StripOnInput -> False], 
+             ContentPadding -> False, FrameStyle -> None, 
+             FrameMargins -> {{0, 0}, {0, 0}}, StripOnInput -> False], 
+            GridBox[{{
+               TagBox[
+                GridBox[{{
+                   TagBox["\"Message: \"", "SummaryItemAnnotation"], 
+                   "\[InvisibleSpace]", 
+                   TagBox[
+                   "\"No TeX source available for \
+\\!\\(\\*TagBox[\\\"\\\\\\\"1703.07985\\\\\\\"\\\", Function[Short[Slot[1], \
+5]]]\\), only PDF.\"", "SummaryItem"]}}, 
+                 GridBoxItemSize -> {"Columns" -> {6.5, All, Automatic}}, 
+                 GridBoxAlignment -> {"Columns" -> {{Left}}}, 
+                 GridBoxSpacings -> {"Columns" -> {{0}}}], "SummaryItem"]}, {
+               TagBox[
+                GridBox[{{
+                   TagBox["\"Tag: \"", "SummaryItemAnnotation"], 
+                   "\[InvisibleSpace]", 
+                   TagBox["\"PDF\"", "SummaryItem"]}}, 
+                 GridBoxItemSize -> {"Columns" -> {6.5, All, Automatic}}, 
+                 GridBoxAlignment -> {"Columns" -> {{Left}}}, 
+                 GridBoxSpacings -> {"Columns" -> {{0}}}], "SummaryItem"]}}, 
+             GridBoxAlignment -> {
+              "Columns" -> {{Left}}, "Rows" -> {{Automatic}}}, AutoDelete -> 
+             False, GridBoxItemSize -> {
+              "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+             GridBoxSpacings -> {"Columns" -> {{2}}, "Rows" -> {{Automatic}}},
+              BaseStyle -> {
+              ShowStringCharacters -> False, NumberMarks -> False, 
+               PrintPrecision -> 3, ShowSyntaxStyles -> False}]}}, 
+          GridBoxAlignment -> {"Columns" -> {{Left}}, "Rows" -> {{Top}}}, 
+          AutoDelete -> False, 
+          GridBoxItemSize -> {
+           "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+          BaselinePosition -> {1, 1}], True -> GridBox[{{
+            FrameBox[
+             StyleBox["\"\[WarningSign]\"", 
+              Directive["Message", 35], StripOnInput -> False], 
+             ContentPadding -> False, FrameStyle -> None, 
+             FrameMargins -> {{0, 0}, {0, 0}}, StripOnInput -> False], 
+            GridBox[{{
+               TagBox[
+                GridBox[{{
+                   TagBox["\"Message: \"", "SummaryItemAnnotation"], 
+                   "\[InvisibleSpace]", 
+                   TagBox[
+                   "\"No TeX source available for \
+\\!\\(\\*TagBox[\\\"\\\\\\\"1703.07985\\\\\\\"\\\", Function[Short[Slot[1], \
+5]]]\\), only PDF.\"", "SummaryItem"]}}, 
+                 GridBoxItemSize -> {"Columns" -> {6.5, All, Automatic}}, 
+                 GridBoxAlignment -> {"Columns" -> {{Left}}}, 
+                 GridBoxSpacings -> {"Columns" -> {{0}}}], "SummaryItem"]}, {
+               TagBox[
+                GridBox[{{
+                   TagBox["\"Tag: \"", "SummaryItemAnnotation"], 
+                   "\[InvisibleSpace]", 
+                   TagBox["\"PDF\"", "SummaryItem"]}}, 
+                 GridBoxItemSize -> {"Columns" -> {6.5, All, Automatic}}, 
+                 GridBoxAlignment -> {"Columns" -> {{Left}}}, 
+                 GridBoxSpacings -> {"Columns" -> {{0}}}], "SummaryItem"]}}, 
+             GridBoxAlignment -> {
+              "Columns" -> {{Left}}, "Rows" -> {{Automatic}}}, AutoDelete -> 
+             False, GridBoxItemSize -> {
+              "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+             GridBoxSpacings -> {"Columns" -> {{2}}, "Rows" -> {{Automatic}}},
+              BaseStyle -> {
+              ShowStringCharacters -> False, NumberMarks -> False, 
+               PrintPrecision -> 3, ShowSyntaxStyles -> False}]}}, 
+          GridBoxAlignment -> {"Columns" -> {{Left}}, "Rows" -> {{Top}}}, 
+          AutoDelete -> False, 
+          GridBoxItemSize -> {
+           "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+          BaselinePosition -> {1, 1}]}, 
+       Dynamic[Typeset`open$$], ImageSize -> Automatic]},
+     "SummaryPanel"],
+    DynamicModuleValues:>{}], "]"}],
+  Failure[
+  "PDF", <|"MessageTemplate" -> "No TeX source available for `1`, only PDF.", 
+    "MessageParameters" -> {"1703.07985"}|>],
+  Editable->False,
+  SelectWithContents->True,
+  Selectable->False]], "Output",
+ CellChangeTimes->{3.931149251987013*^9, 4.006572931703785*^9, 
+  4.006572962417348*^9},
+ CellLabel->"Out[153]=",
+ CellID->2136937636,ExpressionUUID->"74fd2749-ffde-4e8b-9505-10e45aefdd5b"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Interactive Examples", "ExampleSection",ExpressionUUID->
+   "bd5811b7-e7bb-4c50-84e6-0f4869d844f3"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1896494085,ExpressionUUID->"a365dba4-dcb5-4493-a436-de7d4ff41200"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Neat Examples", "ExampleSection",ExpressionUUID->
+   "7b97efb9-9606-46f3-ab26-a9a738989a7c"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1423797821,ExpressionUUID->"248ef229-d4db-458e-8b49-f7aee58cf1d2"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Metadata", "MetadataSection",
+ CellID->359699026,ExpressionUUID->"b502fd74-b5fc-463c-9021-5e907c703a32"],
+
+Cell[TextData[{
+ "New in: ",
+ Cell["XX", "HistoryData",
+  CellTags->"New",ExpressionUUID->"ff89b352-7e84-4df1-8a8f-aa00f3c63307"],
+ " | Modified in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Modified",ExpressionUUID->"c4a91666-1299-4a84-88c4-ef8bddddce96"],
+ " | Obsolete in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Obsolete",ExpressionUUID->
+  "59b0a73b-c8f6-4368-be79-0b637f860e77"]
+}], "History",
+ CellID->295063677,ExpressionUUID->"865286aa-e3cc-49fb-9da7-1ba12c448f14"],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Categorization",
+ Cell[BoxData[
+  TemplateBox[{"Metadata", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Metadata such as page URI, context, and type of documentation page.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "124b05c1-d5c3-4a54-8d47-4d949421f0d8"]
+}], "CategorizationSection",
+ CellID->595478416,ExpressionUUID->"9a03233c-986f-4284-ad30-a82fed385bf4"],
+
+Cell["Symbol", "Categorization",
+ CellLabel->"Entity Type",
+ CellID->931942692,ExpressionUUID->"885da850-bb95-489d-b796-0c03a1deafca"],
+
+Cell["DanieleGregori/ArXivExplore", "Categorization",
+ CellLabel->"Paclet Name",
+ CellID->1038291654,ExpressionUUID->"7bd1d511-6d50-439d-8615-0162fde54310"],
+
+Cell["DanieleGregori`ArXivExplore`", "Categorization",
+ CellLabel->"Context",
+ CellID->115713256,ExpressionUUID->"6b6851aa-631a-47ba-ae56-c7437b3c51e6"],
+
+Cell["DanieleGregori/ArXivExplore/ref/ArXivTeXDocument", "Categorization",
+ CellLabel->"URI",
+ CellID->1319993057,ExpressionUUID->"7528be90-2bed-4ae1-959f-cb1e4e5f83a6"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Keywords", "KeywordsSection",
+ CellID->1354835550,ExpressionUUID->"786a2db5-1c9a-42c9-a33b-1b93c0eaf7d4"],
+
+Cell["XXXX", "Keywords",
+ CellID->951979709,ExpressionUUID->"a96e4fb4-f196-4059-9f8a-7012709b1e53"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Syntax Templates", "TemplatesSection",
+ CellID->1169799013,ExpressionUUID->"e4b8fe01-867b-4f64-b2be-ce04b6837371"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Additional Function Template",
+ CellID->599223206,ExpressionUUID->"473c44eb-0f2f-45b9-87b2-9b099407f0f5"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Arguments Pattern",
+ CellID->1593602459,ExpressionUUID->"d357b9ee-79f0-49bc-8bb2-de8b03d27491"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Local Variables",
+ CellID->260483029,ExpressionUUID->"904478e8-59d9-4624-8928-83ed6ba0cd3c"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Color Equal Signs",
+ CellID->1366595817,ExpressionUUID->"ebc74330-6fc2-4e8f-aa18-efc394e03280"]
+}, Closed]]
+}, Open  ]]
+},
+WindowSize->{700, 770},
+WindowMargins->{{5, Automatic}, {Automatic, 0}},
+TaggingRules-><|"Paclet" -> "DanieleGregori/ArXivExplore"|>,
+CellContext->"Global`",
+FrontEndVersion->"15.0 for Mac OS X x86 (64-bit) (July 2, 2026)",
+StyleDefinitions->FrontEnd`FileName[{"Wolfram"}, "FunctionPageStylesExt.nb", 
+  CharacterEncoding -> "UTF-8"],
+ExpressionUUID->"c9679f04-008c-4c90-989b-6c931c4cb75a"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{
+ "ExtendedExamples"->{
+  Cell[19914, 403, 487, 13, 56, "ExtendedExamplesSection",ExpressionUUID->"181e8776-3602-41b8-a8f6-6001f30c4bef",
+   CellTags->"ExtendedExamples",
+   CellID->490458470]}
+ }
+*)
+(*CellTagsIndex
+CellTagsIndex->{
+ {"ExtendedExamples", 32314, 730}
+ }
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 113, 1, 72, "ObjectName",ExpressionUUID->"1c4ea8fd-190b-435c-862e-7ac56071ef90",
+ CellID->603580745],
+Cell[692, 25, 863, 23, 76, "Usage",ExpressionUUID->"0c347e96-29f4-4638-99f8-e5b421dd00e7",
+ CellID->1816316434]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1592, 53, 458, 13, 38, "SeeAlsoSection",ExpressionUUID->"5f78f20d-893a-4acb-9c5a-1cabfe619c8a",
+ CellID->636606904],
+Cell[2053, 68, 1653, 42, 21, "SeeAlso",ExpressionUUID->"fb1c9a53-5865-4829-ac3a-536a07400f91",
+ CellID->688706174]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3743, 115, 435, 12, 39, "TechNotesSection",ExpressionUUID->"e8d440a8-e059-4e05-92d5-82fe43fe49db",
+ CellID->147809088],
+Cell[4181, 129, 101, 1, 17, "Tutorials",ExpressionUUID->"47789f7a-c02d-4092-b1d5-8666035c415f",
+ CellID->1736246084]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4319, 135, 118, 1, 37, "MoreAboutSection",ExpressionUUID->"da940f84-30d0-4bfe-ad8c-3e7fdc8becaa",
+ CellID->1080138352],
+Cell[4440, 138, 101, 1, 17, "MoreAbout",ExpressionUUID->"19ea8758-734c-4990-af16-e1b468475a3d",
+ CellID->1206013973]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4578, 144, 473, 13, 38, "RelatedLinksSection",ExpressionUUID->"1fa08678-2b61-4304-8685-7cd9912c5a1d",
+ CellID->1526183825],
+Cell[5054, 159, 104, 1, 17, "RelatedLinks",ExpressionUUID->"ffdd0325-061e-48f4-8e6d-6e4cbd0a450a",
+ CellID->1026867007]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5195, 165, 531, 14, 68, "ExamplesInitializationSection",ExpressionUUID->"8079415c-ccf4-45fc-be13-e26dccb2a9f2",
+ CellID->1375199357],
+Cell[5729, 181, 188, 3, 46, "ExampleInitialization",ExpressionUUID->"9aa4ca66-802a-4b36-be2c-9c72da5b4366",
+ CellID->1756584085]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5954, 189, 443, 12, 70, "PrimaryExamplesSection",ExpressionUUID->"492f981a-97cf-4477-85e1-4d50bd5e70e0",
+ CellID->1451021286],
+Cell[CellGroupData[{
+Cell[6422, 205, 434, 10, 26, "Input",ExpressionUUID->"2c5441c0-b8ac-4e04-94a8-e9d244775467",
+ CellID->1703586990],
+Cell[6859, 217, 160, 2, 21, "Echo",ExpressionUUID->"645588ef-0c56-4243-ac9b-530b71c504c6",
+ CellID->903970294],
+Cell[7022, 221, 12843, 176, 5059, "Output",ExpressionUUID->"ef03c31f-1ab7-4ed6-abe9-d8f6ca40f94b",
+ CellID->1729412380]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[19914, 403, 487, 13, 56, "ExtendedExamplesSection",ExpressionUUID->"181e8776-3602-41b8-a8f6-6001f30c4bef",
+ CellTags->"ExtendedExamples",
+ CellID->490458470],
+Cell[20404, 418, 242, 5, 32, "ExampleSection",ExpressionUUID->"3b48ed99-fbdc-4d69-80d5-2d0bd297429d",
+ CellID->1093268104],
+Cell[20649, 425, 264, 5, 20, "ExampleSection",ExpressionUUID->"40b3e78d-271d-4c5e-b22c-43feaa81c803",
+ CellID->686940196],
+Cell[CellGroupData[{
+Cell[20938, 434, 243, 5, 20, "ExampleSection",ExpressionUUID->"2bb9a0b2-6600-4d8b-a37d-ac244f147716",
+ CellID->531787900],
+Cell[21184, 441, 247, 5, 23, "ExampleSubsection",ExpressionUUID->"c6111cf1-ede5-48cb-99c2-2fba6362c688",
+ CellID->2079780133],
+Cell[21434, 448, 246, 5, 19, "ExampleSubsection",ExpressionUUID->"163f4f6e-e561-40b9-95a4-8f093a7e494d",
+ CellID->273373112]
+}, Open  ]],
+Cell[21695, 456, 249, 5, 32, "ExampleSection",ExpressionUUID->"0954139c-bc2f-48c4-b586-c9ba4d099da0",
+ CellID->1114372451],
+Cell[21947, 463, 259, 5, 20, "ExampleSection",ExpressionUUID->"0c52bcfd-f696-40b6-8398-9944a91582ae",
+ CellID->1052898470],
+Cell[CellGroupData[{
+Cell[22231, 472, 251, 5, 20, "ExampleSection",ExpressionUUID->"49411df7-1aec-455d-99c1-d37c5396902f",
+ CellID->799334010],
+Cell[22485, 479, 479, 14, 23, "ExampleText",ExpressionUUID->"a9968055-1446-49c4-8e58-aae0291ed8bd",
+ CellID->982897646],
+Cell[CellGroupData[{
+Cell[22989, 497, 298, 5, 26, "Input",ExpressionUUID->"e5e1ecec-0afe-4286-a676-fcd2bf344281",
+ CellID->5815348],
+Cell[23290, 504, 426, 9, 24, "Message",ExpressionUUID->"81b51953-8f15-491e-bbae-3ab9b8170377",
+ CellID->1231604946],
+Cell[23719, 515, 4782, 97, 53, "Output",ExpressionUUID->"74fd2749-ffde-4e8b-9505-10e45aefdd5b",
+ CellID->2136937636]
+}, Open  ]]
+}, Open  ]],
+Cell[28528, 616, 257, 5, 32, "ExampleSection",ExpressionUUID->"a365dba4-dcb5-4493-a436-de7d4ff41200",
+ CellID->1896494085],
+Cell[28788, 623, 250, 5, 20, "ExampleSection",ExpressionUUID->"248ef229-d4db-458e-8b49-f7aee58cf1d2",
+ CellID->1423797821]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[29075, 633, 110, 1, 71, "MetadataSection",ExpressionUUID->"b502fd74-b5fc-463c-9021-5e907c703a32",
+ CellID->359699026],
+Cell[29188, 636, 476, 12, 25, "History",ExpressionUUID->"865286aa-e3cc-49fb-9da7-1ba12c448f14",
+ CellID->295063677],
+Cell[CellGroupData[{
+Cell[29689, 652, 484, 13, 20, "CategorizationSection",ExpressionUUID->"9a03233c-986f-4284-ad30-a82fed385bf4",
+ CellID->595478416],
+Cell[30176, 667, 134, 2, 70, "Categorization",ExpressionUUID->"885da850-bb95-489d-b796-0c03a1deafca",
+ CellID->931942692],
+Cell[30313, 671, 156, 2, 70, "Categorization",ExpressionUUID->"7bd1d511-6d50-439d-8615-0162fde54310",
+ CellID->1038291654],
+Cell[30472, 675, 152, 2, 70, "Categorization",ExpressionUUID->"6b6851aa-631a-47ba-ae56-c7437b3c51e6",
+ CellID->115713256],
+Cell[30627, 679, 169, 2, 70, "Categorization",ExpressionUUID->"7528be90-2bed-4ae1-959f-cb1e4e5f83a6",
+ CellID->1319993057]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[30833, 686, 111, 1, 20, "KeywordsSection",ExpressionUUID->"786a2db5-1c9a-42c9-a33b-1b93c0eaf7d4",
+ CellID->1354835550],
+Cell[30947, 689, 99, 1, 70, "Keywords",ExpressionUUID->"a96e4fb4-f196-4059-9f8a-7012709b1e53",
+ CellID->951979709]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[31083, 695, 120, 1, 20, "TemplatesSection",ExpressionUUID->"e4b8fe01-867b-4f64-b2be-ce04b6837371",
+ CellID->1169799013],
+Cell[31206, 698, 148, 2, 70, "Template",ExpressionUUID->"473c44eb-0f2f-45b9-87b2-9b099407f0f5",
+ CellID->599223206],
+Cell[31357, 702, 138, 2, 70, "Template",ExpressionUUID->"d357b9ee-79f0-49bc-8bb2-de8b03d27491",
+ CellID->1593602459],
+Cell[31498, 706, 135, 2, 70, "Template",ExpressionUUID->"904478e8-59d9-4624-8928-83ed6ba0cd3c",
+ CellID->260483029],
+Cell[31636, 710, 138, 2, 70, "Template",ExpressionUUID->"ebc74330-6fc2-4e8f-aa18-efc394e03280",
+ CellID->1366595817]
+}, Closed]]
+}, Open  ]]
+}
+]
+*)
+

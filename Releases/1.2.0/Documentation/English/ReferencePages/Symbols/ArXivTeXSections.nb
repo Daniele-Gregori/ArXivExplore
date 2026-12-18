@@ -1,0 +1,2056 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[    127600,       2048]
+NotebookOptionsPosition[    121227,       1910]
+NotebookOutlinePosition[    122019,       1936]
+CellTagsIndexPosition[    121938,       1931]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["ArXivTeXSections", "ObjectName",
+ CellID->1133709796,ExpressionUUID->"a5be542e-9801-4d1f-b95a-d9abe8fa210f"],
+
+Cell[TextData[{
+ Cell["   ", "ModInfo",ExpressionUUID->"280953cd-c2af-4d3a-85ff-527e92315d5f"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivTeXSections",
+    BaseStyle->"Link",
+    ButtonData->"paclet:DanieleGregoriArXivExplore/ref/ArXivTeXSections"], 
+   "[", 
+   StyleBox["id", "TI"], "]"}]], "InlineFormula",ExpressionUUID->
+  "6e4b9aa0-223c-4e23-bb57-7b1b274e53f4"],
+ "\[LineSeparator]scrapes from the ",
+ Cell[BoxData[
+  FormBox[
+   StyleBox[
+    RowBox[{"T", 
+     AdjustmentBox["E",
+      BoxBaselineShift->0.5,
+      BoxMargins->{{-0.3, 0}, {0, 0}}], "X"}],
+    SingleLetterItalics->False], TraditionalForm]],ExpressionUUID->
+  "95162c6a-cb22-4db1-916b-9dd7b4cca407"],
+ " source the sections of a given article id."
+}], "Usage",
+ CellChangeTimes->{
+  3.931148382770129*^9, {3.931148837582111*^9, 3.931148845305529*^9}, {
+   3.931148922148383*^9, 3.931148923125742*^9}},
+ CellID->1785625188,ExpressionUUID->"2cd37853-8f3e-43a4-9b6c-a602dd718af4"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "See Also",
+ Cell[BoxData[
+  TemplateBox[{"SeeAlso", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related reference (function) pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "31fc4d4f-a3e6-4978-9366-3c2346debcc6"]
+}], "SeeAlsoSection",
+ CellID->1465110823,ExpressionUUID->"364cff40-436f-4dcd-b8f4-c57165c343d6"],
+
+Cell[TextData[{
+ Cell[BoxData[
+  TagBox[
+   FrameBox["\<\"XXXX\"\>"],
+   "FunctionPlaceholder"]], "InlineSeeAlsoFunction",
+  TaggingRules->{"PageType" -> "Function"},ExpressionUUID->
+  "a075441b-9221-48ad-b8c4-92e230aa2c44"],
+ Cell[BoxData[
+  RowBox[{
+  Cell[TextData[StyleBox[
+   " \[FilledVerySmallSquare] ", "InlineSeparator"]],ExpressionUUID->
+    "63489a3d-dd21-43f3-b4a3-561d7cf9f4d3"], 
+   DynamicModuleBox[{$CellContext`nbobj$$ = NotebookObject[
+    "822ce435-c70a-46e3-b6a4-2c08813c64f2", 
+     "8ad03a21-23e2-4cd4-9368-a5a876744f97"], $CellContext`cellobj$$ = 
+    CellObject[
+    "17c86643-9c6d-4413-acf2-4b34a2b3346a", 
+     "85f539e3-b2b8-49ef-8176-677d0e0d272d"]}, 
+    TemplateBox[{
+      GraphicsBox[{{
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         CircleBox[{0, 0}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{0, 0.62}, {0, -0.62}}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{-0.62, 0}, {0.62, 0}}]}}, 
+       ImagePadding -> {{1., 1.}, {2.4, 1.}}, ImageSize -> 16, 
+       PlotRange -> {{-1.06, 1.06}, {-1.06, 1.06}}, 
+       BaselinePosition -> (Center -> 
+        Center)], $CellContext`nbobj$$, $CellContext`cellobj$$},
+     "InlineListingAddButton"],
+    Initialization:>($CellContext`nbobj$$ = 
+      EvaluationNotebook[]; $CellContext`cellobj$$ = EvaluationCell[])]}]], 
+  "InlineListingAddButton",ExpressionUUID->
+  "17c86643-9c6d-4413-acf2-4b34a2b3346a"]
+}], "SeeAlso",
+ CellID->1070105659,ExpressionUUID->"5057eaa2-71a6-4ff7-bf0b-c06485dbb5e8"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Tech Notes",
+ Cell[BoxData[
+  TemplateBox[{"TechNotes", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Insert links to related tech notes.", "MoreInfoText"], BaseStyle -> 
+       "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "b0e4429f-0337-4f38-8289-5628e273749c"]
+}], "TechNotesSection",
+ CellID->90267188,ExpressionUUID->"cf8f97d6-8435-472d-9ba2-0ede7f06987c"],
+
+Cell["XXXX", "Tutorials",
+ CellID->997173934,ExpressionUUID->"353b3a31-5274-465e-9196-d93f50c70d3d"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Related Guides", "MoreAboutSection",
+ CellID->539927550,ExpressionUUID->"30d2ba0e-1ace-49ca-8aa3-b003caa8b5b1"],
+
+Cell["XXXX", "MoreAbout",
+ CellID->1443924275,ExpressionUUID->"0a1806b2-0570-4b75-aea8-38b5f80fbc25"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Related Links",
+ Cell[BoxData[
+  TemplateBox[{"RelatedLinks", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related page, including web pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "551ec6f7-80b0-4831-8f06-2e3c188c4be4"]
+}], "RelatedLinksSection",
+ CellID->1470078825,ExpressionUUID->"86ec46df-82ad-4af7-b638-2ea3d6bf639c"],
+
+Cell["XXXX", "RelatedLinks",
+ CellID->815453040,ExpressionUUID->"ba283bff-2737-4f67-ae58-d3a369377f6b"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Examples Initialization",
+ Cell[BoxData[
+  TemplateBox[{"ExamplesInitialization", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Input that is to be evaluated before any examples are run, e.g. \
+Needs[\[Ellipsis]].", "MoreInfoText"], BaseStyle -> "IFrameBox"]], 
+     "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "30077f1c-0322-4333-b7ce-3375625380aa"]
+}], "ExamplesInitializationSection",
+ CellID->78608126,ExpressionUUID->"835ed685-f837-4189-b8e2-4ba21092505d"],
+
+Cell[BoxData[
+ RowBox[{"Needs", "[", "\"\<DanieleGregori`ArXivExplore`\>\"", 
+  "]"}]], "ExampleInitialization",
+ CellID->464330777,ExpressionUUID->"1571d95b-2ea5-41cc-aa8d-e4d9312430c9"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[GridBox[{
+    {
+     StyleBox[
+      RowBox[{"Basic", " ", "Examples"}], "PrimaryExamplesSection"], 
+     ButtonBox[
+      RowBox[{
+       RowBox[{"More", " ", "Examples"}], " ", "\[RightTriangle]"}],
+      BaseStyle->"ExtendedExamplesLink",
+      ButtonData:>"ExtendedExamples"]}
+   }],
+  $Line = 0; Null]], "PrimaryExamplesSection",
+ CellID->51795841,ExpressionUUID->"b3b9ebd4-bfca-4fab-bde4-5742cec86fd9"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"ArXivTeXSections", "[", 
+   RowBox[{"Echo", "@", 
+    RowBox[{"RandomChoice", "[", 
+     RowBox[{"ArXivIDs", "[", "All", "]"}], "]"}]}], "]"}], "//", 
+  RowBox[{
+   RowBox[{"TabView", "[", 
+    RowBox[{"#", ",", 
+     RowBox[{"ImageSize", "->", "Automatic"}]}], "]"}], "&"}]}]], "Input",
+ CellChangeTimes->{{3.930416079819147*^9, 3.930416103816791*^9}, {
+  3.931148475956662*^9, 3.9311484764589157`*^9}, {4.006574244255405*^9, 
+  4.006574252093186*^9}},
+ CellLabel->"In[195]:=",
+ CellID->2057254462,ExpressionUUID->"58df7bb6-7b10-4f2e-9ba0-f303662d0a9d"],
+
+Cell[BoxData["\<\"2310.20046\"\>"], "Echo",
+ CellChangeTimes->{4.006574487488839*^9},
+ CellID->829627057,ExpressionUUID->"1ee1c99f-66b9-46ba-b557-c66f4d775ca8"],
+
+Cell[BoxData[
+ TabViewBox[{{1,
+  "1"->"\<\"\\\\begin{document}\\n\\n\\n\\\\maketitle\\n\\n\\\\begin{abstract}\
+\\n Large Language Models (LLMs) can adapt to new tasks via in-context \
+learning (ICL). ICL is efficient as it does not require any parameter updates \
+to the trained LLM, but only few annotated examples as input for the LLM. In \
+this work, we investigate an active learning approach for ICL, where there is \
+a limited budget for annotating examples. We propose a model-adaptive \
+optimization-free algorithm, termed \\\\adaicl, which identifies examples \
+that the model is uncertain about, and performs semantic diversity-based \
+example selection. Diversity-based sampling improves overall effectiveness, \
+while uncertainty sampling improves budget efficiency and helps the LLM learn \
+new information. Moreover, \\\\adaicl poses its sampling strategy as a \
+Maximum Coverage problem, that dynamically adapts based on the model's \
+feedback and can be approximately solved via greedy algorithms. Extensive \
+experiments on nine datasets and seven LLMs show that \\\\adaicl improves \
+performance by 4.4\\\\% accuracy points over SOTA (7.7\\\\% relative \
+improvement), is up to $3\\\\times$ more budget-efficient than performing \
+annotations uniformly at random, while it outperforms SOTA with $2 \\\\times$ \
+fewer ICL examples. Our code is available at \\\\url{ \
+https://github.com/amazon-science/adaptive-in-context-learning}.\\n\\n\\\\end{\
+abstract}\\n\\n\"\>"}, {2,
+  "2"->"\<\"{Introduction} \\\\label{sec:intro}\\n\\nLarge Language Models \
+(LLMs) have shown remarkable performance in various natural language tasks.  \
+One of the LLMs' advantages is their ability to perform few-shot \
+learning~\\\\citep{brown2020fewshot}, where they can adapt to new tasks, \
+e.g., topic classification or sentiment prediction, via in-context learning \
+(ICL).  ICL uses few-shot labeled examples $\\\\{(x_i, y_i)\\\\}_{i=1}^k$, \
+e.g., $(x_i, y_i)=$ \\\\texttt{\\\\footnotesize (Amazing movie!, positive)}, \
+to construct a prompt $P$.\\nPrompt $P$ is used as a new input to the LLM, \
+e.g., \\n``\\\\texttt{\\\\footnotesize Amazing movie!: positive \
+\\\\textbackslash n Awful acting: negative \\\\textbackslash n Terrible \
+movie:}'', before making predictions for the query $x_{\\\\text{test}}$. \
+\\nThe new input enables the LLM to infer the missing label \
+$y_{\\\\text{test}}$ by conditioning the generation on the few-shot examples. \
+As semantically similar demonstrations to the test query improve ICL \
+performance~\\\\citep{liu2021makes}, it is common practice that a $k$-NN \
+retriever is used to determine the $k$-nearest examples for each test query. \
+\\n\\n\\nICL is efficient as it does not require any parameter updates or \
+fine-tuning, wherein users can leverage ICL to generate task-adaptive \
+responses from black-box LLMs.\\nHowever, ICL is sensitive to the input \
+prompt~\\\\citep{lu2021fantastically} (the art of constructing successful \
+prompts is referred to as prompt engineering),  where acquiring ground-truth \
+labeling of the input demonstrations is important\\nfor good ICL performance~\
+\\\\citep{yoo2022ground}. Ground-truth labeling requires expert annotators \
+and can be costly, especially for tasks in which the annotators need to \
+provide elaborate responses~\\\\citep{wei2022chain}. Apart from lowering the \
+labeling cost, carefully reducing the number of the ICL examples can benefit \
+inference costs and the LLM's input context length \
+requirements.\\nConsequently, we study the following problem: \
+\\\\textit{Given a budget $B$, which examples do we select to annotate and \
+include in the prompt of ICL?} \\n\\n\\n\\nGiven an unlabeled set (pool) \
+where we can draw ICL examples from, the  above selection problem resembles a \
+typical active learning \
+setting~\\\\cite{settles2009active,zhang-etal-2022-survey}.\\nActive learning \
+selects \\\\textit{informative} examples, e.g., via uncertainty \
+sampling~\\\\citep{Lewis1994ASA}, which are used to improve the model's \
+performance. \\nAlthough traditional active learning involves model parameter \
+updates, uncertainty sampling has been explored in an optimization-free \
+manner for ICL with black-box \
+LLMs~\\\\citep{diao2023active,pitis2023boosted}. Yet, recent studies show \
+that  uncertainty sampling yields inferior performance in comparison to other \
+approaches~\\\\citep{margatina2023active} and thus, current methods rely on \
+semantic diversity to determine which examples are the most informative. For \
+example, AutoCoT~\\\\citep{zhang2022automatic} performs clustering based on \
+semantic similarity and selects the most representative examples of each \
+cluster. In order to adapt the selection based on the LLM used,  \
+Vote$k$~\\\\citep{su2022selective} selects diverse examples with respect to \
+the LLM's feedback, i.e., examples that the model is both uncertain and \
+confident about.  However, these approaches do not consider which examples \
+help the LLM learn new information and may waste resources for annotating \
+examples whose answers are already within the model's \
+knowledge.\\n\\n\\\\begin{wrapfigure}{r}{0.5\\\\textwidth} %\\n    \
+\\\\centering\\n    \\\\vspace{-0.2in}\\n    \
+\\\\includegraphics[width=0.4\\\\textwidth]{figs/illustrations/AdaICL-intro-\
+all.pdf}\\n    \\\\vspace{-0.1in}\\n    \\\\caption{\\\\adaicl effectively \
+combines diversity and uncertainty sampling, outperforming other strategies \
+in the low-resource scenario, averaged over seven datasets. Here, the budget \
+is 20 annotations for retrieval-based 5-shot ICL.}\\n    \
+\\\\vspace{-0.17in}\\n    \\\\label{fig:ada_intro}\\n\\\\end{wrapfigure}\\n  \
+\\nTo overcome the aforementioned limitations of active learning for ICL, we \
+pair uncertainty-based sampling with diversity-based sampling.  \\nTo best \
+combine the two sampling strategies, we propose a model-adaptive \
+optimization-free method, termed \\\\adaicl, which is tailored to \
+retrieval-based $k$-shot\\nICL. \\\\adaicl uses the LLM's feedback (output \
+probabilities) to identify the examples that the  model is most uncertain \
+about (\\\\emph{hard examples}). The algorithm then identifies different \
+semantic regions of hard examples, with the goal to select the most \
+representative examples within each region. Diversity-based sampling is posed \
+as the well-studied Maximum Coverage problem (\\\\mcp), which can be \
+approximately solved via greedy algorithms.\\n\\nBy selecting representative \
+examples of diverse hard regions, \\\\adaicl aims for \
+\\\\emph{effectiveness}, so that it helps the LLM learn information that it \
+does not already know. Moreover,  \\\\adaicl is \\\\emph{efficient} and \
+results in budget savings by omitting the selection of examples that the \
+model already knows how to tackle (easy examples). Finally, we show that \
+\\\\adaicl's uncertainty sampling improves the LLM's \
+calibration~\\\\citep{jiang2021can, zhao2021calibrate}, i.e., how model's \
+confidence aligns with epistemic uncertainty, which measures how well the \
+model understands the task.\\n\\nWe conduct experiments on nine datasets \
+across five NLP tasks (topic classification, sentiment analysis, natural \
+language inference, summarization, and math reasoning) with seven LLMs of \
+varying sizes (1.3B to 65B parameters), including LLMs such as \
+GPT-J~\\\\citep{wang2021gpt-j}, Mosaic~\\\\citep{MosaicML2023Introducing}, \
+Falcon~\\\\citep{penedo2023falcon}, and LLaMa~\\\\citep{touvron2023llama}. \
+Experimental results show that (i) \\\\adaicl is effective with an average \
+performance improvement of 4.4\\\\% accuracy points over SOTA \
+(\\\\Figref{fig:ada_intro}),  (ii) \\\\adaicl is robust and achieves up to $3\
+\\\\times$ budget savings over random annotation, while it needs $2 \
+\\\\times$ fewer ICL examples than SOTA (\\\\Secref{sec:res2}), and (iii) \
+\\\\adaicl improves the calibration of the LLM's predictions \
+(\\\\Secref{sec:res-calib}). \\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\"\>"}, {
+  3,"3"->"\<\"{Related Work} \\\\label{sec:related}\\n\\n\\\\textbf{ICL \
+Mechanism}. In-context learning (ICL), also referred to as few-shot learning~\
+\\\\citep{brown2020fewshot}, has been shown to elicit reasoning capabilities \
+of LLMs without any \
+fine-tuning~\\\\citep{wei2022emergent,bommasani2021opportunities,\
+dong2022survey-icl}.\\nWhile ICL performance correlates to the pretraining \
+data distribution~\\\\citep{xie2021explanation,hahn2023theory,shin2022effect,\
+razeghi2022impact,chan2022data} and improves with larger \
+LMs~\\\\citep{bansal2022rethinking,wei2023larger}, recent works study how the \
+transformer architecture~\\\\citep{vaswani2017attention} enables in-context \
+learning~\\\\citep{akyurek2022learning,olsson2022context}. Theoretical \
+analyses and empirical studies show that ICL is a learning algorithm that \
+acts as a linear \
+regression~\\\\citep{akyurek2022learning,garg2022icl-linear,\
+von2023transformers,zhang2023trained} and ridge (kernel) \
+regression~\\\\citep{han2023icl-kernel,bai2023statisticians} classifier. In \
+this work, we leverage the recent connections of ICL with kernel regression \
+to highlight the challenges of active learning for \
+ICL.\\n\\n\\n\\\\textbf{Prompt Influence for ICL}. Although ICL is widely \
+used with LLMs, its success is not guaranteed as it is sensitive to the input \
+prompts~\\\\citep{lu2021fantastically,chen2022relation}. ICL tuning improves \
+stability~\\\\cite{min2021metaicl,chen2021meta,xu2023knn} but requires \
+additional training data, while other works analyze how the prompt design and \
+the semantics of the \
+labels~\\\\cite{min2022rethinking,yoo2022ground,wang2022towards,wei2023larger}\
+ affect ICL performance. More related to our setting, \
+\\\\citet{liu2021makes},\\\\citet{Rubin2021LearningTR}, \
+\\\\citet{margatina2023active}, and \\\\citet{su2022selective} illustrate the \
+importance of the $k$-NN retriever for ICL. Our work also highlights the \
+importance of the $k$-NN retriever and provides new insights for improving \
+ICL performance. \\n\\n\\n\\\\textbf{Active Learning for NLP}. Active \
+learning~\\\\citep{settles2009active} for NLP has been \
+well-studied~\\\\citep{zhang-etal-2022-survey} with applications to text \
+classification~\\\\citep{schr\[ODoubleDot]der2020survey}, machine \
+translation~\\\\citep{haffari2009active}, and name entity \
+recognition~\\\\citet{erdmann-etal-2019-practical}, among others. \
+\\\\citet{ein-dor-etal-2020-active} studied the application of traditional \
+active learning techniques~\\\\citep{Lewis1994ASA,sener2018active} for BERT \
+pretrained models~\\\\citep{devlin2019bert}, with many works following \
+up~\\\\citep{margatina-etal-2021-active, schroder2021revisiting}. However, \
+these approaches rely on LM fine-tuning, which can be more difficult to scale \
+for larger models with tens of billions of parameters. Furthermore, most of \
+the current approaches of active learning for \
+ICL~\\\\citep{zhang2022activeICL,li2023finding,nguyen2023context,\
+shum2023automatic,ma2023fairness} assume a high-resource setting, where a \
+large set of ICL examples is already annotated.  This limits the \
+applicability in practical low-resource scenarios~\\\\citep{perez2021true}, \
+where annotations are costly to obtain.\\n\\n\\n\\n\\n\\n\"\>"}, {4,
+  "4"->"\<\"{Problem Statement \\\\& Motivation} \\\\label{sec:challenges}\\n\
+\\n\\nGiven an unlabeled set $\\\\gU = \\\\{x_i\\\\}_{i=1}^N$ and a fixed \
+budget $B \\\\in \\\\mathbb{Z}^+$, the goal is to select a subset $\\\\gL \
+\\\\subset \\\\gU$, where $\\\\gL = \\\\{ (x_i, y_i)\\\\}_{i=1}^B$ contains \
+$B$ selected examples that are annotated.\\n Due to token-length limits or \
+inference cost considerations, we consider a $k$-shot ICL inference, where \
+\\nset $\\\\gL$ is used to draw $k$-shot ICL examples from ($k < B$). The \
+$k$-shot examples are used to construct a new prompt $P$ as input to the LLM \
+by\\n\\\\begin{equation}\\nP = \\\\pi (x_1, y_1) \\\\oplus \\\\pi (x_2, y_2)  \
+\\\\oplus \\\\cdots  \\\\oplus \\\\pi(x_k, y_k) \\\\oplus \
+\\\\pi(x_\\\\text{test}, *).\\n\\\\end{equation}\\nTemplate $\\\\pi$ denotes \
+a natural language verbalization for each demonstration $(x,y)$ and it also \
+expresses how the labels $y$ map to the target tokens.\\nThe selected $B$ \
+examples for set $\\\\gL$ should maximize the ICL model performance on the \
+testing set.\\n\\nTo determine which ICL examples to use (and in which \
+order), a $k$-NN retriever selects the top-$k$ examples from $\\\\gL$, e.g., \
+$(x_k, y_k)$, for a test instance $x_{\\\\text{test}}$ based on the \
+similarity between $x_i \\\\in \\\\gL$ and $x_{\\\\text{test}}$ over a \
+semantic space $\\\\gS$ (the order is determined by similarity scores). \
+Employing a $k$-NN retriever for ICL example selection has demonstrated \
+superior performance over random or fixed example selection \
+~\\\\citep{su2022selective,margatina2023active,liu2021makes}. We illustrate \
+the overall problem setting in \\\\Figref{fig:setting}. %\\n\\n\\nTo \
+understand the impact of the ICL examples on model predictions, we express \
+ICL inference as a non-parametric kernel regression, following the \
+theoretical works from~\\\\citet{han2023icl-kernel, bai2023statisticians}. \
+The prediction for the test instance $x_{\\\\text{test}}$ is related \
+to\\n\\\\begin{equation}\\n    \\\\tilde{y}_{\\\\text{test}} = \
+\\\\frac{\\\\sum_{i=1}^k y_i K_\\\\gD (x_{\\\\text{test}}, \
+x_i)}{\\\\sum_{i=1}^k K_\\\\gD (x_{\\\\text{test}},x_i)},\\n    \
+\\\\label{eq:kernel}\\n\\\\end{equation}\\nwhere \
+$K_\\\\gD(x_{\\\\text{test}}, x_i)$ is a kernel that measures the similarity \
+between  $x_{\\\\text{test}}$ with each of the $k$-shot retrieved instance \
+$x_i$, which depends on the pretraining data distribution $\\\\gD$ for model \
+$M$. \\nThe importance of the $k$-NN retriever in the lens of \
+\\\\Eqref{eq:kernel} becomes clear: it fetches \\\\emph{semantically similar} \
+examples to compute  $\\\\tilde{y}_{\\\\text{test}}$ by regressing over their \
+labels $y_i$. However, it does not account for which examples help the model \
+learn the task to a larger extent, which depends on $K_\\\\gD$ and is \
+infeasible to determine for pre-trained LLMs as there is usually no direct \
+access to $\\\\gD$. \\n\\n\\n\\n\\\\begin{figure*}[t]\\n    \\\\centering\\n  \
+  \\\\includegraphics[width=1.0\\\\linewidth]{figs/illustrations/prob_figure.\
+pdf}\\n    \\\\caption{Our studied problem setting. Given an unlabeled set \
+$\\\\gU$ and a fixed budget $B$, the goal is to select the $B$ most \
+informative examples for annotation (set $\\\\gL$), which are used to \
+maximize ICL performance with an LLM $M$.  During ICL inference, a $k$-NN \
+retriever based on a similarity space $\\\\gS$ determines the $k$-shot \
+demonstrations for each test instance.  \\n    }\\n    \\\\label{fig:setting}\
+\\n\\\\end{figure*}\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\"\>"}, {5,
+  "5"->"\<\"{Adaptive Example Annotation for ICL} \
+\\\\label{sec:adaicl}\\n\\n{\\\\em Can we improve example selection for ICL \
+motivated by the aforementioned challenges?} We answer affirmatively by \
+putting forth a \\\\textbf{diversity-based uncertainty sampling} strategy, \
+termed \\\\adaicl, which adaptively identifies semantically different \
+examples that help the model learn new information about the task.\\n\\nThe \
+\\\\adaicl algorithm works as follows (see \\\\Figref{fig:framework} for an \
+overview). First, it uses the LLM's feedback to determine which examples the \
+model is most uncertain about, which we refer to as \\\\emph{hard examples}. \
+Then, it builds different regions of hard examples and the goal is to select \
+the most representative example for each region. The regions are determined \
+based on the semantic similarity space $\\\\gS$, apart from the LLM's \
+feedback, and denser regions are considered as more important.\\n\\nBy \
+selecting representative examples of dense hard regions, we seek \
+\\\\textbf{effectiveness} by assuming that (i) these examples are informative \
+for the hard examples that are close in the semantic space, and (ii) these \
+examples will likely be retrieved during inference to improve predictions for \
+similar hard examples (\\\\Eqref{eq:kernel}).\\nMoreover, by focusing on hard \
+examples, we are interested in examples that the model is uncertain about in \
+order to fill two needs. First, we seek \\\\textbf{budget-efficiency} by \
+avoiding annotating examples that the model already knows how to tackle, \
+i.e., if $K_\\\\gD(x_{\\\\text{test}}, \\\\cdot)$ is high. Second, we seek \
+examples that the model is \\\\emph{truly uncertain} for and can help the \
+model learn the task. \\n\\n\\n\\n\\n\\\\subsection{\\\\adaiclb: A $k$means \
+Approach} \\\\label{sec:base}\\n\\nA straightforward solution is to perform \
+$k$means clustering~\\\\citep{macqueen1967kmeans} over the identified hard \
+examples for the model, where different clusters represent regions of hard \
+examples.\\n\\nTo determine the set $\\\\gU_h$ of hard examples, we use the \
+LLM's feedback as follows. We assume we are given a small initially annotated \
+pool $\\\\gL_0$ for $k$-shot ICL (if $\\\\gL_0 = \\\\emptyset$, we perform \
+zero-shot ICL) and use the LLM $M$ to generate a prediction for each $x_i \
+\\\\in \\\\gU$. For classification problems, we compute the\\nconditional \
+probability of each class $y \\\\in \\\\gY$, and the label $\\\\tilde{y}_i$ \
+with the maximum conditional probability is returned as the prediction for \
+$x_i$. Then, the probability score of the predicted label is regarded as the \
+model's confidence score $u_i$, where lower probability means that the model \
+is less certain for its prediction \
+$\\\\tilde{y}_i$~\\\\citep{min2021metaicl}. For generation problems, we \
+average the log-probabilities of the generated tokens as the model's \
+confidence score $u_i$.  \\nWe sort the examples $x_i \\\\in \\\\gU$ based on \
+their uncertainty scores $u_i$, and select the top-$N_\\\\theta$ out of $N$ \
+total examples, which are collected to $\\\\gU_h$. Here, $N_\\\\theta = \
+\\\\lfloor \\\\theta N \\\\rfloor$ and $\\\\theta \\\\in [0, 1]$ is a \
+hyperparameter  with default value $\\\\theta = 0.5$, which is the portion of \
+the examples that we consider as hard ones.\\n\\nThen, we can select \
+representative examples for each region by sampling the example closest to \
+each of the cluster centroids. Here, the number of clusters for $k$means is \
+$B$, so we sample as many examples as the budget $B$ allows.\\nWe refer to \
+that approach as \\\\adaiclb and its algorithm is summarized in \
+Appendix~\\\\ref{app:adaiclbase}. Yet, \\\\adaiclb suffers from the known \
+limitations of $k$means clustering. It is sensitive to outlier examples, \
+which may be selected to be annotated, under the assumption that the $B$ \
+regions formed by $k$means are equally important, and it does not account for \
+the effect of overlapping clusters. We provide a failing case that the \
+selected examples may not help the model understand the task in \
+Appendix~\\\\ref{app:adaiclbase}.\\n\\n\\n\\\\begin{figure*}[t]\\n    \
+\\\\centering\\n    \
+\\\\includegraphics[width=1.0\\\\linewidth]{figs/illustrations/adaicl.pdf}\\n \
+   \\\\caption{\\\\adaicl algorithm. \\\\adaicl uses $k$-shot ICL to \
+determine which examples the model $M$ is uncertain for (hard examples). \
+Then, it performs diversity-based uncertainty sampling over $\\\\gS$ by \
+optimizing the \\\\mcp problem in \\\\Eqref{eq:mcp-1} via \
+\\\\Algref{alg:greedy} to identify the examples that help the model learn new \
+information. The process is repeated until the budget $B$ is exhausted, and \
+when done, it returns the annotated set $\\\\gL$.}\\n    \
+\\\\label{fig:framework}\\n\\\\end{figure*}\\n\\n\\\\subsection{\\\\adaicl: \
+Selection by Maximum Coverage } \\\\label{sec:sub-adaicl}\\n\\n\\\\adaicl \
+overcomes the aforementioned limitations of \\\\adaiclb by quantifying \
+whether each each example can convey new information to the model. \\\\adaicl \
+constructs semantic regions $S_i$ \\\\emph{around every} hard example $x_i$ \
+and solves a Maximum Coverage (\\\\mcp) problem that accounts for information \
+overlaps between different regions. \\\\mcp aims to select regions that cover \
+the hardest examples, giving  importance to denser regions and disregarding \
+regions already covered (see \\\\Figref{fig:framework} for an overview). \
+\\n\\n\\nFormally, \\\\mcp takes $m$ sets $\\\\{S_1, \\\\dots, S_m\\\\}$ \
+(regions that contain semantically similar examples) and a number $B$ as \
+input. Each set includes some examples, e.g., $S_i=\\\\{x_1,x_2, \\\\dots \
+,x_n\\\\}$ and different sets may have common examples, while the goal is to \
+select the $B$ most representative sets that include (cover) as many examples \
+as possible. We assume that if an example is marked as covered by another \
+selected set, it conveys little new information to the model. \\nIn our \
+setting, we are interested in hard examples, which we collect in the set \
+$\\\\gU_h$ as previously explained. First, we discuss how we construct the \
+regions and then we provide the \\\\mcp problem.\\n\\n\\\\textbf{Set \
+Construction.} \\\\label{sec:sets}\\nWe represent the region $S_i$ around \
+each example $x_i$ as its egonet. Initially, we build a global graph \
+$\\\\gG_m$ %\\nas the $m$-nearest neighbors graph. The nearest neighbors are  \
+ determined based on a semantic space $\\\\gS$ given by off-the-self \
+encoders, such as SBERT~\\\\citep{reimers2019sentence}. We compute SBERT \
+embeddings of each query $x_i$ and determine its neighbors based on cosine \
+similarity of the embeddings.\\nGraph $\\\\gG_m$ depends on the similarity \
+space, while \\nderiving sets $S_i$ from the global graph $\\\\gG_m$ depends \
+on the LLM's feedback as we are interested in hard examples $x_i \\\\in \
+\\\\gU_h$ for the model. \\n\\nFor every hard node $v \\\\in \\\\gU_h$, we \
+construct its 1-hop egonet. We consider edges that \\\\emph{direct towards} \
+$v$ from other hard nodes $v' \\\\in \\\\gU_h$. This ensures that \
+representative examples $x_i$, that are likely to be retrieved during ICL \
+inference, have denser egonets. We experiment with both 1-hop and 2-hop set \
+constructions. In the latter case, each node $v$ is represented by its egonet \
+along with union of the egonets of its neighbors. \\nOne hyperparameter that \
+controls the quality of the generated egonets is $m$, which is used during \
+the construction of graph $\\\\gG_m$. In order to determine $m$, we employ a \
+heuristic rule based on the desired maximum iterations $\\\\hat{T}$ until the \
+budget $B$ is exhausted, as well as the minimum number of hard examples \
+$N_{\\\\hat{\\\\theta}}$ to be covered at each iteration. Due to space \
+limitations, additional analysis of our approach are provided in \
+Appendices~\\\\ref{app:Adaicl-A} and~\\\\ref{app:Abla-D}. \
+\\n\\n\\\\textbf{Greedy Optimization.}\\nThe \\\\mcp problem is expressed as \
+\\n\\\\begin{align}\\n    \\\\text{maximize} \\\\; &  \\\\sum_{x_i \\\\in \
+\\\\gU_h} c_i, \\\\label{eq:mcp-1}\\n    \\\\end{align}\\n\\\\begin{align}\\n \
+   \\\\text{where} \\\\; & c_j \\\\in \\\\{0,1\\\\},  s_i \\\\in \
+\\\\{0,1\\\\}, \\\\label{eq:mcp-2}\\n    \\\\end{align}\\n\\\\begin{align}\\n \
+   \\\\text{subject to} & \\\\; \\\\sum s_i \\\\leq B, \\\\sum_{x_j \\\\in \
+S_i} s_i \\\\geq c_j. \
+\\\\label{eq:mcp-3}\\n\\\\end{align}\\n\\\\Eqref{eq:mcp-1} maximizes the \
+coverage of the hard examples $\\\\gU_h$, indicator variable $c_j$ denotes if \
+example $x_j$ is covered, and $s_i$ denotes if set $S_i$ is selected. The \
+goal is to select the examples that convey new information to the model \
+(measured by the indicator $c_j$).\\n\\\\Eqref{eq:mcp-3} ensures that we \
+select at most $B$ sets and covered examples belong to at least one selected \
+set (the hard examples covered in more sets are selected before others). \
+\\nTo adjust the problem in our scenario, selecting set $S_i$, i.e., \\\\mcp \
+marks $s_i = 1$, means that we select example $x_i$ for the annotated set $\\\
+\\gL$. \\n\\nThe \\\\mcp problem is known to be NP-hard \
+\\\\citep{vazirani2001approximation}. A natural greedy solution for the \
+\\\\mcp chooses sets according to one rule: at each stage, choose a set that \
+contains the largest number of uncovered elements. This approximation \
+algorithm is summarized below in \\\\Algref{alg:greedy}, and is well-known to \
+approximately solve \\\\mcp and can be further improved due to its \
+submodularity~\\\\citep{krause2005note} \
+.\\n\\\\begin{wrapfigure}{R}{0.62\\\\textwidth}\\n\\\\vspace{-0.3in}\\n    \\\
+\\begin{minipage}{0.62\\\\textwidth}\\n     \
+\\\\begin{algorithm}[H]\\n\\\\centering\\n\\\\caption{Greedy approximation \
+for \\\\mcp.} \\\\label{alg:greedy}\\n\\\\begin{algorithmic}[1]\\n   \
+\\\\STATE {\\\\bfseries Input:} Examples $\\\\gU_h$, Sets $\\\\{S_1, \
+\\\\dots, S_m\\\\}$, Budget $B$.\\n   \\\\WHILE{$B$ not exhausted}\\n    \
+\\\\STATE Pick the set that covers the most uncovered examples.\\n    \
+\\\\STATE Mark examples of the chosen set as covered.\\n   \
+\\\\ENDWHILE\\n\\\\end{algorithmic}\\n\\\\end{algorithm}\\n    \
+\\\\end{minipage}\\n\\\\vspace{-0.1in}\\n \\\\end{wrapfigure}\\n\\n\\nNote \
+that the greedy algorithm is terminated when every hard example is covered, \
+regardless of whether the budget $B$ is exhausted. In this case, the selected \
+examples are added to the annotation set $\\\\gL$, and the model's feedback \
+is re-evaluated to define the new hard set $\\\\gU'_h$. The iterative process \
+is terminated when the total budget $B$ is exhausted. The overall framework \
+is summarized in \\\\Figref{fig:framework}, and the algorithm is summarized \
+in Appendix~\\\\ref{app:algs}.\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\\\\
+subsection{\\\\adaiclp: Dynamically Re-Weighted \\\\mcp}\\nThe greedy \
+\\\\Algref{alg:greedy} for \\\\adaicl may cover all hard examples if the \
+budget allows. However, this might include selecting sets that contain very \
+few hard examples, e.g., outliers, or sets that belong to isolated sparse \
+regions. \\n\\n\\\\adaiclp tackles this pitfall by a re-weighting schema for \
+the \\\\mcp problem. Whenever a hard example is covered, instead of being \
+marked as covered, \\\\adaiclp reduces its weight. By having new weights, \
+dense regions with hard examples are preferred over sparse regions if their \
+total weight is greater. We provide such a case in \
+Appendix~\\\\ref{app:algs}.\\n\\nUnfortunately, \\\\emph{dynamically} \
+updating the weights of each example does not satisfy the submodularity \
+property of \\\\mcp, which is satisfied for \\\\emph{fixed} weights. \
+Nevertheless, such that we can use the greedy algorithm to approximate the \
+optimal solution, we propose a re-weighting trick by reusing $\\\\gU_h$ \
+multiple times. Specifically, we copy the set $\\\\gU_h$ multiple times, \
+i.e., to $\\\\gU^0_h, \\\\gU^1_h$, etc., where different sets have different \
+weights for their elements. If hard example $x_i$ is covered in $\\\\gU^0_h$, \
+then we use its weights from the other sets. Formally, we optimize \
+\\n\\\\begin{align}\\n    \\\\argmax  \\\\sum_{t=0}^{\\\\lfloor B/T \
+\\\\rfloor}\\\\sum_{x^{t}_i \\\\in U^{t}_h} w^t c^t_i,\\n    \
+\\\\label{eq:wmcp}\\n\\\\end{align}\\nWe set the weights $w^t$, so that $w^t \
+\\\\approx w^t + w^{t+1} + w^{t+2} + \\\\cdots$, which can be achieved by \
+exponentially reducing the weights. In our case, we set $w^t = 10^{-t}$. In \
+the beginning, every hard example of $\\\\gU^0_h$ has weight $w^0 = 1$ . If \
+one example is covered in $\\\\gU^0_h$, i.e., $c^0_i = 1$, then its new \
+weight is obtained from $\\\\gU^1_h$, where $w^1 = 0.1$. We introduce a new \
+hyperparameter $T$, which denotes the desired total number of iterations \
+until we exhaust the budget. At each iteration, we can annotate $\\\\lfloor \
+B/T \\\\rfloor$ new examples by solving \\\\Eqref{eq:wmcp} and then, the \
+model $M$ re-evaluates its predictions. \\\\adaiclp algorithm is summarized \
+in Appendix~\\\\ref{app:algs}.\\n\\n\\n\\n\\n\\n\"\>"}, {6,
+  "6"->"\<\"{Experimental Setting}\\nWith our experimental analysis, we \
+address the following research questions \
+(RQs):\\n\\\\begin{itemize}[leftmargin=*]\\n    \\\\item {RQ1}. How does \
+\\\\adaicl compare with SOTA active learning strategies for ICL?\\n    \
+\\\\item {RQ2}. How efficient is \\\\adaicl regarding labeling and inference \
+costs? \\n    \\\\item {RQ3}. How robust is \\\\adaicl under different setups \
+of the problem (\\\\Figref{fig:setting})? \\n    \\\\item {RQ4}. Does \
+\\\\adaicl help the LLM understand the task? \
+\\n\\\\end{itemize}\\n\\n\\n\\n\\\\textbf{Datasets.}\\nWe performed empirical \
+evaluation  with nine NLP datasets that cover well-studied tasks, such as \
+topic classification (AGNews~\\\\citep{zhang2015agnews}, \
+TREC~\\\\citep{hovy2001trec}), sentiment analysis \
+(SST2~\\\\citep{socher2013sst2}, Amazon~\\\\citep{mcauley2013amazon}), \
+natural language inference (RTE~\\\\citep{bentivogli2009rte}, \
+MRPC~\\\\citep{dolan2004mrpc}, MNLI~\\\\citep{williams2018mnli}), text \
+summarization (XSUM~\\\\citep{narayan2018xsum}) and math reasoning \
+(GSM8K~\\\\citep{cobbe2021gsm8k}). We provide examples of these datasets and \
+additional details in Appendix~\\\\ref{app:Setting-B}. \
+\\n\\n\\\\textbf{Baselines.}\\nWe use the following approaches as baselines \
+for comparison: (i) \\\\textbf{Random} performs random example selection for \
+annotation. (ii) \\\\textbf{Pseudo-labeling} uses the LLM to generate \
+pseudo-labels for the unlabeled instances as additional annotated data. (iii) \
+\\\\textbf{Fast-vote$k$} \\\\citep{su2022selective} is a diversity-based \
+sampling strategy that selects representative examples in the similarity \
+space. (iv) \\\\textbf{Vote$k$} \\\\citep{su2022selective} additionally  \
+accounts for the model's feedback. It sorts the examples based on the model's \
+confidence scores and  stratifies them into $B$ equally-sized buckets. It \
+selects the top-scoring fast-vote$k$ example from each bucket.  (v) \
+\\\\textbf{Hardest} resembles the uncertainty sampling strategy of active \
+learning. The examples that the model is the most uncertain for are selected. \
+Additionally, we include (vi) \\\\textbf{\\\\adaiclb} method \
+(\\\\Secref{sec:base}) as further ablations. \\n\\n\\n\\\\begin{figure}\\n  \
+\\\\centering\\n  \\\\begin{subfigure}[b]{0.4\\\\textwidth}\\n  \
+\\n\\n\\n\\\\pgfplotstableread[row sep=\\\\\\\\,col sep=&]{\\nDataset & Ada  \
+& BB & Ran \\\\\\\\\\nGPT-J    & 65.2  & 62.1  & 59.1 \\\\\\\\\\nGPT-Neo   & \
+64.6  & 59.2  & 57.1 \\\\\\\\\\n}\\\\tcdata\\n\\n\\\\pgfplotstableread[row \
+sep=\\\\\\\\,col sep=&]{\\nDataset & Ada  & BB & Ran \\\\\\\\\\nGPT-J    & \
+88.4 & 87.6  & 84.8 \\\\\\\\\\nGPT-Neo    & 78.7 & 76.8 & 71.2 \\\\\\\\\\n}\\\
+\\sadata\\n\\n\\\\pgfplotstableread[row sep=\\\\\\\\,col sep=&]{\\nDataset & \
+Ada  & BB & Ran \\\\\\\\\\nGPT-J & 55.8 & 54.0 & 53.8 \\\\\\\\\\nGPT-Neo & \
+54.4 & 52.2 & 51.3 \\\\\\\\\\n}\\\\nlidata\\n\\n\\\\pgfplotstableread[row \
+sep=\\\\\\\\,col sep=&]{\\nDataset & Ada  & BB & Ran \\\\\\\\\\nGPT-J   & \
+69.8 & 67.9 & 65.9 \\\\\\\\\\nGPT-Neo   & 65.9 & 62.7 & 59.9 \
+\\\\\\\\\\n}\\\\alldata\\n\\n\\n\\n\\\\begin{tikzpicture}\\n\\\\tikzstyle{\
+every node}=[font=\\\\scriptsize]\\n    \\\\begin{axis}[\\n            \
+ybar=.2cm,\\n            bar width=.3cm,\\n            enlarge x \
+limits={0.4},\\n            width=\\\\textwidth,\\n            \
+height=0.6\\\\textwidth,\\n            legend style={at={(1,1.3)},\\n         \
+       anchor=north,legend columns=-1},\\n            symbolic x coords={ \
+GPT-J, GPT-Neo},\\n            xtick=data,\\n            nodes near \
+coords,\\n            nodes near coords align={vertical},\\n            \
+ymin=55,ymax=70,\\n            ylabel={Accuracy \\\\%},\\n            ylabel \
+near ticks,\\n            compat=1.5, \\n        ]\\n\\t\\\\addplot \
+table[x=Dataset,y=Ada]{\\\\tcdata};\\n        \\\\addplot \
+table[x=Dataset,y=BB]{\\\\tcdata};\\n        \\\\addplot \
+table[x=Dataset,y=Ran]{\\\\tcdata};\\n        \\\\legend{\\\\adaicl, Best \
+Base., Random}\\n    \\\\end{axis}\\n\\n\\n    \
+\\n\\\\end{tikzpicture}\\n\\n\\n\\n    \\\\caption{Topic Classif. (AGNews, \
+TREC)}\\n     \\\\label{fig:maina}\\n    \\\\vspace{0.1in}\\n  \
+\\\\end{subfigure}\\n  \\\\begin{subfigure}[b]{0.4\\\\textwidth}\\n  \
+\\n\\n\\n\\\\pgfplotstableread[row sep=\\\\\\\\,col sep=&]{\\nDataset & Ada  \
+& BB & Ran \\\\\\\\\\nGPT-J    & 65.2  & 61.7  & 59.1 \\\\\\\\\\nGPT-Neo   & \
+64.6  & 59.2  & 57.1 \\\\\\\\\\n}\\\\tcdata\\n\\n\\\\pgfplotstableread[row \
+sep=\\\\\\\\,col sep=&]{\\nDataset & Ada  & BB & Ran \\\\\\\\\\nGPT-J    & \
+88.4 & 87.6  & 84.8 \\\\\\\\\\nGPT-Neo    & 78.7 & 76.8 & 71.2 \\\\\\\\\\n}\\\
+\\sadata\\n\\n\\\\pgfplotstableread[row sep=\\\\\\\\,col sep=&]{\\nDataset & \
+Ada  & BB & Ran \\\\\\\\\\nGPT-J & 55.8 & 54.0 & 53.8 \\\\\\\\\\nGPT-Neo & \
+54.4 & 52.2 & 51.3 \\\\\\\\\\n}\\\\nlidata\\n\\n\\\\pgfplotstableread[row \
+sep=\\\\\\\\,col sep=&]{\\nDataset & Ada  & BB & Ran \\\\\\\\\\nGPT-J   & \
+69.8 & 67.9 & 65.9 \\\\\\\\\\nGPT-Neo   & 65.9 & 62.7 & 59.9 \
+\\\\\\\\\\n}\\\\alldata\\n\\n\\n\\n\\\\begin{tikzpicture}\\n\\\\tikzstyle{\
+every node}=[font=\\\\scriptsize]\\n    \\\\begin{axis}[\\n            \
+ybar=.2cm,\\n            bar width=.3cm,\\n            enlarge x \
+limits={0.45},\\n            width=\\\\textwidth,\\n            \
+height=0.6\\\\textwidth,\\n            legend style={at={(1,1)},\\n           \
+     anchor=north,legend columns=-1},\\n            symbolic x coords={ \
+GPT-J, GPT-Neo},\\n            xtick=data,\\n            nodes near \
+coords,\\n            nodes near coords align={vertical},\\n            \
+ymin=70,ymax=95,\\n            compat=1.5, \\n        ]\\n\\t\\\\addplot \
+table[x=Dataset,y=Ada]{\\\\sadata};\\n        \\\\addplot \
+table[x=Dataset,y=BB]{\\\\sadata};\\n        \\\\addplot \
+table[x=Dataset,y=Ran]{\\\\sadata};\\n    \
+\\\\end{axis}\\n\\n\\\\end{tikzpicture}\\n\\n\\n\\n  \\\\caption{Sentim. \
+Analysis (SST2, Amazon)}\\n   \\\\label{fig:mainb}\\n    \\\\vspace{0.1in}\\n \
+ \\\\end{subfigure}\\n  \\n  \\\\begin{subfigure}[b]{0.4\\\\textwidth}\\n  \
+\\n\\n\\n\\\\pgfplotstableread[row sep=\\\\\\\\,col sep=&]{\\nDataset & Ada  \
+& BB & Ran \\\\\\\\\\nGPT-J    & 65.2  & 61.7  & 59.1 \\\\\\\\\\nGPT-Neo   & \
+64.6  & 59.2  & 57.1 \\\\\\\\\\n}\\\\tcdata\\n\\n\\\\pgfplotstableread[row \
+sep=\\\\\\\\,col sep=&]{\\nDataset & Ada  & BB & Ran \\\\\\\\\\nGPT-J    & \
+88.4 & 87.6  & 84.8 \\\\\\\\\\nGPT-Neo    & 78.7 & 76.8 & 71.2 \\\\\\\\\\n}\\\
+\\sadata\\n\\n\\\\pgfplotstableread[row sep=\\\\\\\\,col sep=&]{\\nDataset & \
+Ada  & BB & Ran \\\\\\\\\\nGPT-J & 55.8 & 54.0 & 53.8 \\\\\\\\\\nGPT-Neo & \
+54.4 & 52.2 & 51.3 \\\\\\\\\\n}\\\\nlidata\\n\\n\\\\pgfplotstableread[row \
+sep=\\\\\\\\,col sep=&]{\\nDataset & Ada  & BB & Ran \\\\\\\\\\nGPT-J   & \
+69.8 & 67.9 & 65.9 \\\\\\\\\\nGPT-Neo   & 65.9 & 62.7 & 59.9 \
+\\\\\\\\\\n}\\\\alldata\\n\\n\\n\\n\\\\begin{tikzpicture}\\n\\\\tikzstyle{\
+every node}=[font=\\\\scriptsize]\\n    \\\\begin{axis}[\\n            \
+ybar=.2cm,\\n            bar width=.3cm,\\n            enlarge x \
+limits={0.4},\\n            width=\\\\textwidth,\\n            \
+height=0.6\\\\textwidth,\\n            legend style={at={(1,1)},\\n           \
+     anchor=north,legend columns=-1},\\n            symbolic x coords={ \
+GPT-J, GPT-Neo},\\n            xtick=data,\\n            nodes near \
+coords,\\n            nodes near coords align={vertical},\\n            \
+ymin=50,ymax=60,\\n            ylabel={Accuracy \\\\%},\\n            ylabel \
+near ticks,\\n            compat=1.5, \\n        ]\\n\\t\\\\addplot \
+table[x=Dataset,y=Ada]{\\\\nlidata};\\n        \\\\addplot \
+table[x=Dataset,y=BB]{\\\\nlidata};\\n        \\\\addplot \
+table[x=Dataset,y=Ran]{\\\\nlidata};\\n    \
+\\\\end{axis}\\n\\n\\\\end{tikzpicture}\\n\\n\\n\\n  \\\\caption{Nat. Lang. \
+Inf. (RTE, MRPC, MNLI)}\\n   \\\\label{fig:mainc}\\n  \\\\end{subfigure}\\n  \
+\\\\begin{subfigure}[b]{0.4\\\\textwidth}\\n  \\\\hspace{.2in}\\n  \
+\\\\resizebox{0.7\\\\linewidth}{!}{\\n  \\\\centering\\n  \
+\\n\\n\\n\\n\\\\centering\\n\\\\begin{tabular}{l|rr}\\n    \\\\toprule\\n    \
+& \\\\multicolumn{1}{c}{Falcon-40B} & \\\\multicolumn{1}{c}{LLaMa-65B} \\\\\\\
+\\\\n    \\\\midrule\\n    & \\\\multicolumn{2}{c}{\\\\textbf{Summarization} \
+(RougeL)} \\\\\\\\\\n    Zero-shot & $18.50_{\\\\pm 0.61}$ & $15.26_{\\\\pm \
+0.69}$ \\\\\\\\\\n    Vote$k$ & $20.83_{\\\\pm 0.05}$ & $23.38_{\\\\pm 0.84}$ \
+\\\\\\\\\\n   \\\\adaicl & $21.42_{\\\\pm 0.68}$ & $24.67_{\\\\pm 0.45}$ \\\\\
+\\\\\\n    \\\\midrule\\n    & \\\\multicolumn{2}{c}{\\\\textbf{Math \
+Reasoning} (Accuracy)} \\\\\\\\\\n    Zero-shot &  $36.58_{\\\\pm 3.14}$ & \
+$32.54_{\\\\pm 1.86}$ \\\\\\\\\\n    Vote$k$ &  $37.23_{\\\\pm 1.75}$ & \
+$45.04_{\\\\pm 1.47}$ \\\\\\\\ \\n   \\\\adaicl &  $39.58_{\\\\pm 3.01}$ & \
+$49.08_{\\\\pm 2.89}$  \\\\\\\\\\n    \
+\\\\bottomrule\\n\\\\end{tabular}%\\n}\\n  \\\\caption{Generation Tasks \
+(XSUM, GSM8K)}\\n   \\\\label{fig:maind}\\n  \\\\end{subfigure}\\n  \
+\\\\caption{Performance comparison across different tasks with GPT-J (6B) and \
+GPT-Neo (1.3B). ``\\\\textit{Best Base.}'' denotes the \\\\underline{best} \
+baseline for the task. \\\\adaicl performs the best, while for the \
+classification tasks \\\\adaiclb is the second-best (full results in \
+Appendix~\\\\ref{app:full_res}).\\n  }\\n    \
+\\\\label{fig:main}\\n\\\\end{figure} \\n\\n\\\\textbf{Design Space.}\\nAs \
+summarized in \\\\Figref{fig:setting}, the design space includes the \
+unlabeled set $\\\\gU$, the number of ICL examples $k$, the similarity space \
+$\\\\gS$, the budget $B$, and the LLM $M$.\\nWe experiment with seven LLMs of \
+varying sizes (1.3B to 65B parameters), including GPT, Mosaic, Falcon, and \
+LLaMa model families,  all of which are open-source and allow the \
+reproducibility of our research.\\nUnless otherwise stated, we set $k=5$, \
+$B=20$ and we obtain embeddings in the similarity space via \
+SBERT~\\\\citep{reimers2019sentence}.\\nWe experiment with inductive \
+settings, where test instances come from an \\\\emph{unseen} set \
+$\\\\gU_{\\\\text{test}}$, but also for transductive settings, where test \
+instances come from $\\\\gU$. \\n\\n\\n\\\\textbf{\\\\adaicl}.\\n For the \
+default problem setup, we construct 2-hop sets with $m=5$ for \\\\adaicl, and \
+1-hop sets with $m=15$ for \\\\adaiclp via \\\\Eqref{eq:heuristic}.  The \
+default number of iterations $T$ for \\\\adaiclp is $T=2$, while in the \
+additive budget scenario we have $T=1$. As the threshold hyper-parameter \
+$\\\\theta$, we have $\\\\theta=0.5$, i.e., 50\\\\% of the examples are \
+considered as hard. Hyper-parameter sensitivity studies that show \
+\\\\adaicl's robustness are presented in \
+Appendix~\\\\ref{app:Abla-D}.\\n\\n\\n\\n\"\>"}, {7,
+  "7"->"\<\"{Results \\\\& Analysis}\\n\\n\\\\subsection{RQ1: \\\\adaicl is \
+Effective} \
+\\\\label{sec:res1}\\n\\n\\nFigures~\\\\ref{fig:maina},~\\\\ref{fig:mainb}, \
+and ~\\\\ref{fig:mainc} show performance results for classification tasks \
+with two different models GPT-J (6B) and GPT-Neo (1.3B). \\\\adaicl is the \
+method that achieves the best performance, with an improvement of up to 7.5\\\
+\\%  accuracy points over random selection. The overall improvement over the \
+best baseline is 1.9\\\\% points for GPT-J and 3.2\\\\% for GPT-Neo, which \
+shows that \\\\adaicl is important for smaller sized LMs. \\nThe second best \
+performing method for topic classification and sentiment analysis is \
+\\\\adaiclb, which shows the  importance of diversity-based uncertainty \
+sampling for ICL.\\nFigure~\\\\ref{fig:maind} provides results for generation \
+tasks. On the challenging reasoning tasks, \\\\adaicl outperforms Vote$k$ and \
+zero-shot ICL by 4.04\\\\% and 16.54\\\\% in accuracy, respectively.\\n\\n\\n\
+\\n\\n\\n\\\\begin{wrapfigure}{r}{0.5\\\\textwidth}\\n  \\\\centering\\n    \
+\\\\resizebox{0.5\\\\columnwidth}{!}{\\\\definecolor{col1}{rgb}{0.60, 0.31, \
+0.64}\\n\\\\definecolor{col2}{rgb}{0.30, 0.69, \
+0.29}\\n\\\\definecolor{col3}{rgb}{0.22, 0.49, \
+0.72}\\n\\\\definecolor{col4}{rgb}{0.89, 0.10, \
+0.11}\\n\\\\definecolor{col5}{rgb}{1, 1, \
+0.8}\\n\\n\\n\\\\begin{tikzpicture}\\n\\\\tikzstyle{every \
+node}=[font=\\\\Huge]\\n\\n\\n\\\\begin{axis}[legend \
+style={at={(.9,0.9),anchor=north east}},\\n             legend style={legend \
+pos=outer north east,},  title={Topic Classif.},ylabel={Accuracy (\\\\%)}, \
+xlabel={Budget $B$ }, every axis plot/.append style={ultra thick}, ymin=25, \
+ymax=72, compat=1.5, \
+xtick={5,15,25,35,45}\\n]\\n\\n\\\\addplot[mark=square*,col2, error bars/.cd, \
+y dir=both, y explicit] coordinates {\\n    (5, 38.89) +- (5, 8.81) \\n    \
+(15, 52.40) +- (15, 5.51)\\n    (25, 62.57) +- (25, 5.72)\\n    (35, 65.88) \
++- (35, 4.94)\\n    (45, 67.95) +- (45, 3.91)\\n};\\n\\n\\\\addplot[dashed, \
+orange] coordinates {(5, 52.40)(45,52.40)};\\n\\n\\n\\\\addplot[mark=*,col4, \
+error bars/.cd, y dir=both, y explicit] coordinates {\\n    (5, 35.81) +- (5, \
+8.23)\\n    (15, 40.16) +- (15, 5.20)\\n    (25, 42.76) +- (25, 3.20)\\n    \
+(35, 46.22) +- (35, 1.39)\\n    (45, 51.58) +- (45, \
+3.77)\\n};\\n\\n\\n\\\\addplot[mark=*,col1, error bars/.cd, y dir=both, y \
+explicit] coordinates {\\n    (5, 41.2) +- (5, 5.40)\\n    (15, 42.44) +- \
+(15, 2.61)\\n    (25, 50.25) +- (25, 6.19)\\n    (35, 56.96) +- (35, 5.85)\\n \
+   (45, 61.38) +- (45, 4.77)\\n};\\n\\n\\\\addplot[only marks, \
+mark=asterisk,orange, mark size=10] \\ncoordinates {\\n(15, \
+52.40)\\n};\\n\\\\end{axis}\\n\\n\\n\\n\\n\\n\\\\begin{axis}[legend \
+columns=-1,legend style={at={(2,1.45),anchor=north east,}},  \
+title={Sentiment}, xlabel={Budget $B$ }, ymin=55, ymax=85,  every axis \
+plot/.append style={ultra thick},  xshift=8cm, compat=1.5, \
+xtick={5,15,25,35,45}\\n]\\n\\\\addplot[mark=square*,col2, error bars/.cd, y \
+dir=both, y explicit] coordinates {\\n    (5, 61.38) +- (5, 4.01) \\n    (15, \
+79.35) +- (15, 2.15)\\n    (25, 80.51) +- (25, 2.51)\\n    (35, 81.70) +- \
+(35, 1.82)\\n    (45, 82.16) +- (45, \
+1.10)\\n};\\n\\\\addlegendentry{\\\\adaiclp \\\\; \\\\; } \
+\\n\\n\\n\\n\\\\addplot[mark=*,col4, error bars/.cd, y dir=both, y explicit] \
+coordinates {\\n    (5, 60.99) +- (5, 5.96)\\n    (15, 67.76) +- (15, \
+5.05)\\n    (25, 69.26) +- (25, 3.20)\\n    (35, 73.69) +- (35, 2.79)\\n    \
+(45, 72.97) +- (45, 2.31)\\n};\\n\\\\addlegendentry{Random \\\\; \\\\; } \
+\\n\\n\\\\addplot[mark=*,col1, error bars/.cd, y dir=both, y explicit] \
+coordinates {\\n    (5, 63.99) +- (5, 6.60)\\n    (15, 69.00) +- (15, \
+5.17)\\n    (25, 75.97) +- (25, 3.72)\\n    (35, 79.28) +- (35, 1.79)\\n    \
+(45, 81.44) +- (45, 1.59)\\n};\\n\\\\addlegendentry{Best Base. \\\\; \\\\; } \
+\\n\\n\\n\\n\\\\addplot[only marks, mark=asterisk,orange, mark size=10] \
+\\ncoordinates {\\n(15, 79.35)\\n};\\n\\\\addlegendentry{Sweet Point} \
+\\n\\n\\n\\n\\n\\\\addplot[dashed, orange] coordinates {(5, \
+79.35)(45,80.51)};\\n\\n\\\\end{axis}\\n\\n\\n\\n\\n\\\\begin{axis}[legend \
+style={at={(.9,0.9),anchor=north east}},\\n             legend style={legend \
+pos=outer north east,},  title={Nat. Lang. Inf.}, xlabel={Budget $B$ }, every \
+axis plot/.append style={ultra thick}, ymin=45, ymax=61, xshift=16cm, \
+xtick={5,15,25,35,45}, compat=1.5, \\n]\\n\\\\addplot[mark=square*,col2, \
+error bars/.cd, y dir=both, y explicit] coordinates {\\n    (5, 53.05) +- (5, \
+1.84) \\n    (15, 52.94) +- (15, 1.81)\\n    (25, 54.95) +- (25, 1.58)\\n    \
+(35, 57.23) +- (35, 2.50)\\n    (45, 58.18) +- (45, \
+2.33)\\n};\\n\\n\\\\addplot[dashed, orange] coordinates {(5, \
+57.23)(45,57.23)};\\n\\n\\\\addplot[mark=*,col4, error bars/.cd, y dir=both, \
+y explicit] coordinates {\\n    (5, 47.61) +- (5, 3.61)\\n    (15, 52.39) +- \
+(15, 2.77)\\n    (25, 54.20) +- (25, 2.81)\\n    (35, 55.03) +- (35, 2.80)\\n \
+   (45, 56.20) +- (45, 2.71)\\n};\\n\\n\\n\\\\addplot[mark=*,col1, error \
+bars/.cd, y dir=both, y explicit] coordinates {\\n    (5, 47.32) +- (5, 4.37)\
+\\n    (15, 54.12) +- (15, 2.16)\\n    (25, 53.03) +- (25, 2.11)\\n    (35, \
+55.28) +- (35, 2.52)\\n    (45, 54.80) +- (45, 2.73)\\n};\\n\\\\addplot[only \
+marks, mark=asterisk,orange, mark size=10] \\ncoordinates {\\n(35, \
+57.23)\\n};\\n\\\\end{axis}\\n\\n\\\\end{tikzpicture}}\\n      \
+\\\\caption{Multi-step results with GPT-Neo. Sweet point: the point at which \
+we exceed the best performance achieved by random selection. \\n      }\\n    \
+  \\\\label{fig:phases}\\n    \\\\vspace{-0.17in}\\n\\\\end{wrapfigure}\\n\\n\
+\\n\\n\\n\\n\\n\\n\\n\\\\subsection{RQ2 \\\\& RQ3: \\\\adaicl is Efficient \
+and Robust} \
+\\\\label{sec:res2}\\n\\n\\n\\n\\n\\n\\\\textbf{Budget-Efficiency}. We \
+experiment with a scenario similar to mini-batch active learning, where the \
+budget increases in different steps\\nand the retriever uses as many ICL \
+annotated examples as the context-length limit allows. \\\\Figref{fig:phases} \
+shows results when incrementing the budget with 10 more annotations (for 4 \
+steps). \\\\adaicl performs the best in all cases, where the average accuracy \
+improvement over the best baseline is 7.09\\\\% for topic classification, \
+3.08\\\\% for sentiment analysis, and 2.36\\\\% for natural language \
+inference. \\\\Figref{fig:phases}  also shows that for topic classification \
+and sentiment analysis \\\\adaicl exceeds the best performance achieved by \
+random annotation with $3\\\\times$ less budget. \
+\\n\\n\\n\\\\begin{wraptable}{r}{0.5 \\\\textwidth} \
+%\\n\\\\centering\\n\\\\caption{Impact of the number of ICL \
+examples.}\\n\\\\label{tab:kshot}%\\n\\\\resizebox{\\\\linewidth}{!}{\\n\\\\\
+begin{threeparttable}\\n    \\\\vspace{-0.17in}\\n    \
+\\\\begin{tabular}{l|cc|cc}\\n        \\\\toprule\\n         & \
+\\\\multicolumn{2}{c|}{GPT-J (6B)} & \\\\multicolumn{2}{c}{Mosaic (7B)}  \\\\\
+\\\\\\n        & AGNews & SST2 & AGNews & SST2 \\\\\\\\\\n        \\\\midrule\
+\\n        Vote$k$ 5-shot & $53.61_{\\\\pm 7.72}$ & $72.89_{\\\\pm 11.67}$ & \
+$71.04_{\\\\pm 8.12}$  & $\\t80.98_{\\\\pm 5.26}$ \\\\\\\\\\n        Vote$k$ \
+10-shot & $58.32_{\\\\pm 2.74}$ & $80.08_{\\\\pm 7.43}$& $76.09_{\\\\pm \
+3.37}$ & $90.23_{\\\\pm 0.31}$\\\\\\\\\\n        \\\\adaicl 5-shot & $67.44_{\
+\\\\pm 4.57}$& $83.98_{\\\\pm 1.10}$ & $77.20_{\\\\pm 3.42}$& $89.58_{\\\\pm \
+1.75}$\\\\\\\\\\n        \\n        \\\\bottomrule\\n    \\\\end{tabular}%\\n\
+\\t\\t\\\\begin{tablenotes}\\n  \\\\item $B=5$ and $B=10$ for 5-shot and \
+10-shot ICL, respectively.\\n        \\\\end{tablenotes}\\n    \
+\\\\end{threeparttable}\\n}\\n\\n    \\\\vspace{-0.1in}\\n\\\\end{wraptable}%\
+\\n\\n\\\\textbf{Impact of ICL examples}. Table~\\\\ref{tab:kshot} \
+investigates \\\\adaicl's efficiency with respect to the number of ICL \
+examples used during inference (and annotated). As shown, \\\\adaicl \
+outperforms vote$k$ although it uses and annotates $2 \\\\times$ fewer ICL \
+examples. This indicates that \\\\adaicl identifies examples that help the \
+LLM learn the task, while it can reduce the inference costs due to shorter \
+input prompts.  We provide a visualization of \\\\adaicl's process in \
+Appendix~\\\\ref{app:visual}.\\n\\n\\n\\n\\n\\n\\n\\\\textbf{Retriever \
+Effect}. Table~\\\\ref{tab:sbert} shows results when we use different \
+off-the-shelf encoders for the similarity space $\\\\gS$, such as \
+BERT~\\\\citep{devlin2019bert} and RoBERTa~\\\\citep{liu2019roberta}. As \
+discussed in \\\\Secref{sec:challenges}, it is difficult to approximate the \
+true similarity between examples based on the pretraining distribution \
+$\\\\gD$, and thus different encoders lead to different results. \\nFor \
+example, SBERT achieves a maximum average performance of 55.33\\\\% and 77.73\
+\\\\% for TREC and Amazon, respectively, while BERT achieves 44.06\\\\% and \
+85.80\\\\%. Despite the encoder choice, \\\\adaicl performs overall the best \
+as its diversity-based uncertainty sampling mitigates this \
+effect.\\n\\n\\n\\n\\n\\\\begin{wrapfigure}{r}{0.7\\\\textwidth}\\n  \
+\\\\centering\\n    \
+\\\\resizebox{0.7\\\\textwidth}{!}{\\\\definecolor{col1}{rgb}{0.60, 0.31, \
+0.64}\\n\\\\definecolor{col2}{rgb}{0.30, 0.69, \
+0.29}\\n\\\\definecolor{col3}{rgb}{0.22, 0.49, \
+0.72}\\n\\\\definecolor{col4}{rgb}{0.89, 0.10, \
+0.11}\\n\\\\definecolor{col5}{rgb}{1, 1, \
+0.8}\\n\\n\\n\\\\begin{tikzpicture}\\n\\\\tikzstyle{every \
+node}=[font=\\\\Huge]\\n\\n\\n\\\\begin{axis}[legend \
+style={at={(.9,0.9),anchor=north east}},\\n             legend style={legend \
+pos=outer north east,},  title={GPT-J (6B)},ylabel={Accuracy (\\\\%)}, \
+xlabel={Budget $B$ }, every axis plot/.append style={ultra thick}, ymin=46, \
+ymax=87, compat=1.5, \
+xtick={5,10,15,20}\\n]\\n\\n\\\\addplot[mark=square*,col2, error bars/.cd, y \
+dir=both, y explicit] coordinates {\\n    (5, 68.42) +- (5, 5.62)\\n    (10, \
+73.79) +- (10, 2.33)\\n    (15, 79.31)  +- (15, 1.66)\\n    (20, 80.49) +- \
+(20, 1.88)\\n};\\n\\n\\\\addplot[dashed, gray] coordinates {(5, \
+78.06)(20,78.06)};\\n\\n\\\\addplot[mark=*,col4, error bars/.cd, y dir=both, \
+y explicit] coordinates {\\n    (5, 61.80) +- (5, 7.49)\\n    (10, 66.78) +- \
+(10, 6.09)\\n    (15, 72.24) +- (15, 5.78)\\n    (20, 73.83) +- (20, \
+3.12)\\n};\\n\\n\\n\\\\addplot[only marks, mark=*,gray, error bars/.cd, y \
+dir=both, y explicit] \\ncoordinates {\\n(20, 78.06) +- (20, 2.64)\\n};\\n\\n\
+\\\\end{axis}\\n\\n\\n\\n\\n\\n\\\\begin{axis}[legend columns=-1,legend \
+style={at={(2,1.45),anchor=north east,}},  title={Mosaic-7B}, xlabel={Budget \
+$B$ }, ymin=46, ymax=87,  every axis plot/.append style={ultra thick},  \
+xshift=8cm, compat=1.5, \
+xtick={5,10,15,20}\\n]\\n\\\\addplot[mark=square*,col2, error bars/.cd, y \
+dir=both, y explicit] coordinates {\\n    (5, 72.29) +- (5, 5.44)\\n    (10, \
+80.89) +- (10, 1.13)\\n    (15, 82.50) +- (15, 1.59)\\n    (20, 83.90) +- \
+(20, 2.02)\\n    \\n};\\n\\\\addlegendentry{\\\\adaiclp \\\\; \\\\; } \
+\\n\\n\\n\\n\\\\addplot[mark=*,col4, error bars/.cd, y dir=both, y explicit] \
+coordinates {\\n    (5, 69.71) +- (5, 6.17)\\n    (10, 74.71) +- (10, \
+4.36)\\n    (15, 79.43) +- (15, 2.80)\\n    (20, 79.52) +- (20, 2.09)\\n};\\n\
+\\\\addlegendentry{Random \\\\; \\\\; } \\n\\n\\n\\\\addplot[dashed, gray] \
+coordinates {(5, 78.15)(20,78.15)};\\n\\\\addlegendentry{Vote$k$} \
+\\n\\n\\\\addplot[only marks, mark=*,gray, error bars/.cd, y dir=both, y \
+explicit] \\ncoordinates {\\n(20, 78.15) +- (20, \
+3.49)\\n};\\n\\n\\n\\\\end{axis}\\n\\n\\\\begin{axis}[legend \
+style={at={(.9,0.9),anchor=north east}},\\n             legend style={legend \
+pos=outer north east,},  title={Falcon-7B}, xlabel={Budget $B$ }, every axis \
+plot/.append style={ultra thick}, ymin=46, ymax=87, xshift=16cm, \
+xtick={5,10,15,20}, compat=1.5, \\n]\\n\\\\addplot[mark=square*,col2, error \
+bars/.cd, y dir=both, y explicit] coordinates {\\n    (5, 70.41) +- (5, 3.77)\
+\\n    (10, 75.50) +- (10, 1.85)\\n    (15, 74.06) +- (15, 2.97)\\n    (20, \
+75.03) +- (20, 3.60)\\n};\\n\\n\\n\\\\addplot[mark=*,col4, error bars/.cd, y \
+dir=both, y explicit] coordinates {\\n    (5, 66.73) +- (5, 7.60)\\n    (10, \
+70.99) +- (10, 6.00)\\n    (15, 73.63) +- (15, 3.62)\\n    (20, 72.39) +- \
+(20, 4.64)\\n    \\n};\\n\\n\\\\addplot[only marks, mark=*,gray, error \
+bars/.cd, y dir=both, y explicit] \\ncoordinates {\\n(20, 73.50) +- (20, \
+2.29)\\n};\\n\\\\addplot[dashed, gray] coordinates {(5, 73.50)(20, \
+73.50)};\\n\\n\\\\end{axis}\\n\\n\\n\\\\begin{axis}[legend \
+style={at={(.9,0.9),anchor=north east}},\\n             legend style={legend \
+pos=outer north east,},  title={LLaMa-7B}, xlabel={Budget $B$ }, every axis \
+plot/.append style={ultra thick}, ymin=46, ymax=87, xshift=24cm, \
+xtick={5,10,15,20}, compat=1.5, \\n]\\n\\\\addplot[mark=square*,col2, error \
+bars/.cd, y dir=both, y explicit] coordinates {\\n\\n    (5, 54.16) +- (5, \
+7.04)\\n    (10, 58.65) +- (10, 3.12)\\n    (15, 60.12) +- (15, 3.87)\\n    \
+(20, 61.38) +- (20, 4.90)\\n};\\n\\n\\n\\\\addplot[mark=*,col4, error \
+bars/.cd, y dir=both, y explicit] coordinates {\\n    (5, 53.60) +- (5, 7.16)\
+\\n    (10, 54.43) +- (10, 3.52)\\n    (15, 54.20) +- (15, 3.75)\\n    (20, \
+52.75) +- (20, 2.97)\\n};\\n\\n\\\\addplot[only marks, mark=*,gray, error \
+bars/.cd, y dir=both, y explicit] \\ncoordinates {\\n(20, 58.33) +- (20, \
+1.91)\\n};\\n\\\\addplot[dashed, gray] coordinates {(5, 58.33)(20, \
+58.33)};\\n\\n\\\\end{axis}\\n\\n\\\\end{tikzpicture}}\\n    \
+\\\\vspace{-0.17in}\\n     \\\\caption{Average results over AGNews, TREC, \
+SST2, and Amazon datasets for four LLMs with similar size.}\\n     \
+\\\\label{fig:llms}\\n     \
+\\\\vspace{-0.17in}\\n\\\\end{wrapfigure}\\n\\\\textbf{LLM Effect}. \
+\\\\Figref{fig:llms} shows results when using different LLMs of similar sizes \
+(6-7B parameters). The best performance is achieved for the Mosaic and GPT-J \
+models. LLaMa does not display effective ICL capabilities and Falcon does not \
+substantially improve with more annotated examples. For Mosaic and GPT-J \
+models, \\\\adaicl outperforms Vote$k$ by 4.09\\\\% accuracy points, while \
+the average accuracy improvement over random annotation for different budgets \
+is 5.45\\\\%  \
+points.\\n\\n\\n\\n\\n\\\\begin{table}[tb]\\n\\\\centering\\n\\n\\\\caption{\
+Performance comparison across different retrieval and semantic similarity \
+configurations.}\\n\\\\label{tab:sbert}%\\n\\\\resizebox{\\\\linewidth}{!}{\\\
+n\\\\begin{threeparttable}\\n\\\\vspace{-0.17in}\\n    \
+\\\\begin{tabular}{l|ccc|ccc|ccc|c}\\n        \\\\toprule\\n         \
+Retriever, $\\\\gS \\\\xrightarrow{}$ & \
+\\\\multicolumn{3}{c|}{SBERT-all-mpnet-base-v2} & \
+\\\\multicolumn{3}{c|}{RoBERTa-nli-large-mean-tokens} & \
+\\\\multicolumn{3}{c|}{BERT-nli-large-cls-pool} & Avg. \\\\\\\\\\n        & \
+TREC & SST2 & Amazon & TREC & SST2 & Amazon & TREC & SST2 & Amazon &  \
+\\\\\\\\\\n        \\\\midrule\\n        Pseudo-labeling & $48.56_{\\\\pm \
+6.33}$& $69.13_{\\\\pm 3.87}$ & $70.96_{\\\\pm 3.35}$ & $33.98_{\\\\pm 3.68}$ \
+& $74.08_{\\\\pm 4.40}$& $81.11_{\\\\pm 4.14}$ & $41.27_{\\\\pm 4.24}$ & \
+$77.47_{\\\\pm 1.60}$ & $81.63_{\\\\pm 2.49}$ & $64.24$\\\\\\\\\\n        \
+Random &  $54.68_{\\\\pm 1.68}$ & $68.48_{\\\\pm 1.87}$ & $73.95_{\\\\pm \
+2.03}$ & $37.23_{\\\\pm 2.30}$ & $74.21_{\\\\pm 3.50}$ & $84.46_{\\\\pm \
+3.21}$ & $34.75_{\\\\pm 2.41}$ & $72.65_{\\\\pm 5.82}$ & $80.20_{\\\\pm \
+3.34}$ & $64.51$\\\\\\\\\\n        Vote$k$ & $54.81_{\\\\pm 0.49}$ & $73.69_{\
+\\\\pm 9.05}$ & $ 75.13_{\\\\pm 0.98}$ & $37.77_{\\\\pm 4.65}$ \
+&$76.16_{\\\\pm 2.23}$ & $84.11_{\\\\pm 1.28}$& $42.43_{\\\\pm 3.34}$ & \
+$80.85_{\\\\pm 2.09}$& $83.59_{\\\\pm 1.77}$ & $67.61$\\\\\\\\\\n        \
+\\\\adaiclb &  $48.24_{\\\\pm 0.98}$ & $77.86_{\\\\pm 1.02}$ & $75.77_{\\\\pm \
+3.63}$ & $38.12_{\\\\pm 5.74}$ & $78.12_{\\\\pm 5.30}$ & \
+$\\\\underline{85.93}_{\\\\pm 2.30}$ & $\\t38.15_{\\\\pm 3.10}$ & \
+$78.64_{\\\\pm 2.78}$ & $\\\\underline{85.80}_{\\\\pm 1.75}$ & \
+$67.40$\\\\\\\\ \\n       \\\\textbf{\\\\adaicl} &    $\\\\underline{55.33}_{\
+\\\\pm 2.57}$ & $\\\\underline{79.68}_{\\\\pm 2.47}$ & \
+$\\\\underline{77.73}_{\\\\pm 2.23}$ & $\\\\underline{39.06}_{\\\\pm 3.37}$ & \
+$\\\\underline{81.11}_{\\\\pm 1.50}$ & $ 85.15_{\\\\pm 0.55}$ & \
+$\\\\underline{44.06}_{\\\\pm 2.49}$ & $\\\\underline{80.85}_{\\\\pm 2.83}$ & \
+$84.65_{\\\\pm 3.52}$ & $\\\\textbf{69.74}$\\\\\\\\\\n        \
+\\\\bottomrule\\n    \\\\end{tabular}%\\n    \\\\end{threeparttable}\\n}\\n\\\
+\\vspace{-0.17in}\\n\\n\\\\end{table}%\\n\\n\\n\\n\\n\\n\\\\subsection{RQ3: \
+\\\\adaicl improves Calibration} \\\\label{sec:res-calib}\\n\\nOne motivation \
+behind uncertainty sampling is that it helps the LLM understand the task. Our \
+hypothesis is that selecting examples that the LLM is over-confident for, \
+i.e., easy examples, might not convey new information for the LLM to truly \
+understand the task. We test our hypothesis by introducing a new variant of \
+our method, termed \\\\adaicl-easy, which constructs regions of hard examples \
+\\\\emph{around easy examples} for \\\\mcp. To compare \\\\adaicl-easy with \
+our original \\\\adaicl-hard, we compute the expected calibration error \
+(ECE)~\\\\citep{guo2017calibration} which quantifies the discrepancy between \
+a model's predicted probabilities (how well it believes it understands the \
+task) and observed outcomes (how well it actually solves the task). In \
+addition, we visualize the discrepancy across probability bins by reliability \
+plots, where any deviation from the straight diagonal indicates \
+miscalibration and misunderstanding of the task.\\n\\nAs shown in \
+\\\\Figref{fig:calibr}, ``phase changes'' in ECE could be observed for \
+\\\\adaicl-hard at different iterations and thus, improved calibration. We \
+conjecture that the over-confident examples selected using \\\\adaicl-easy \
+lead to the bias towards making over-confident ICL predictions that are not \
+always true. This is verified by the reliability plots for two snapshots: at \
+iteration=7 for AGNews and at iteration=2 for SST2, where \\\\adaicl-hard \
+reduces the ECE from 0.20-0.30 to approximately 0.1.\\n\\\\adaicl-easy tends \
+to make over-confident predictions (heavily skewed towards the right of the \
+x-axis and large deviation from the diagonal), whereas \\\\adaicl-hard \
+produces more calibrated predictions, with more uniform probability \
+distributions. We provide additional calibration analysis in \
+Appendix~\\\\ref{app:calibr2}.\\n\\n\\n\\\\begin{figure*}[h]\\n    \
+\\\\centering\\n    \
+\\\\includegraphics[width=\\\\linewidth]{figs/calibration/AdaICL-calibr-1.pdf}\
+\\n    \\\\caption{Expected calibration errors (ECE -- the lower the better) \
+and reliability plots for \\\\adaicl when selecting easy (\\\\adaicl-easy) \
+and  selecting hard (\\\\adaicl-hard) examples.}\\n    \
+\\\\label{fig:calibr}\\n\\\\end{figure*}\\n\\n\"\>"}, {8,
+  "8"->"\<\"{Conclusions}\\nIn this work, we investigated budgeted example \
+selection for annotation for ICL, a previously under-explored area. Seeking \
+for an effective and efficient selection, we introduce \\\\adaicl, a \
+diversity-based uncertainty selection strategy. Diversity-based sampling \
+improves effectiveness, while uncertainty sampling improves budget efficiency \
+and helps the LLM learn new information about the task. \\nExtensive \
+experiments in low-resource settings show that \\\\adaicl outperforms other \
+approaches in five NLP tasks using seven different LLMs. Moreover, \\\\adaicl \
+can result into considerable budget savings, while it also needs fewer ICL \
+examples during inference to achieve a given level of performance, reducing \
+inference costs. Finally, our calibration analysis showed that \\\\adaicl \
+selects examples that lead to well-calibrated \
+predictions.\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\"\>"}, {9,
+  "9"->"\<\"{Reproducibility Statement}\\nThe code of our \\\\adaicl \
+algorithm is at \
+\\\\url{https://github.com/amazon-science/adaptive-in-context-learning}. \
+\\\\adaicl's algorithmic steps are extensively summarized in \
+Appendix~\\\\ref{app:Adaicl-A}. For the datasets used, a complete description \
+of the data processing steps is given in Appendices~\\\\ref{app:data} \
+and~\\\\ref{app:prompt-data}. Details of the experimental configurations are \
+given in Appendix~\\\\ref{app:conf}.\\n\\n\\\\bibliography{ICL}\\n\\\\\
+bibliographystyle{iclr2023_conference}\\n\\n\\\\clearpage\\n\\n\\\\appendix\\\
+n\\n\"\>"}, {10,"10"->"\<\"*{Appendix}\\n\\n\"\>"}, {11,
+  "11"->"\<\"{\\\\adaicl Details} \
+\\\\label{app:Adaicl-A}\\n\\n\\\\subsection{\\\\adaiclb} \
+\\\\label{app:adaiclbase}\\n\\\\Algref{alg:adaiclbase} presents the overall \
+\\\\adaiclb algorithm. First, \\\\adaiclb uses the LLM's feedback to identify \
+hard examples for the model based on their uncertainty scores. Then, it \
+performs $k$means clustering where different clusters represent regions of \
+hard examples and selects representative examples for each region by sampling \
+the example closest to each of the cluster centroids. Here, the number of \
+clusters for $k$means is $B$, so that we sample as many examples as the \
+budget $B$ allows.\\n\\n\\\\begin{wrapfigure}{r}{0.5\\\\textwidth} %\\n    \\\
+\\centering\\n    \\\\vspace{-0.2in}\\n    \
+\\\\includegraphics[width=0.5\\\\textwidth]{figs/appendix/cluster_fail.pdf}\\\
+n    \\\\vspace{-0.25in}\\n    \\\\caption{Failing case for $k$means \
+clustering.}\\n    \\\\vspace{-0.17in}\\n    \
+\\\\label{fig:fail_case_clust}\\n\\\\end{wrapfigure}\\n\\n \\\\adaiclb \
+suffers from the known limitations of $k$means clustering. It is sensitive to \
+outlier examples, which may be selected to be annotated, assumes that the $B$ \
+formed regions are equally important, and does not account for the effect of \
+overlapping clusters. We provide such a failing case in \
+\\\\Figref{fig:fail_case_clust}. Here, the annotated examples (with $B=2$) do \
+not effectively represent the semantic space and may not help the model \
+understand the \
+task.\\n\\n\\\\begin{algorithm}[H]\\n\\\\centering\\n\\\\caption{\\\\adaiclb \
+Algorithm.} \\\\label{alg:adaiclbase}\\n\\\\begin{algorithmic}[1]\\n   \
+\\\\STATE {\\\\bfseries Input:} Model $M$, Unlabeled Set $\\\\gU$, Budget \
+$B$, Similarity Space $\\\\gS$ for $k$-NN Retriever.\\n   \\\\STATE \
+{\\\\bfseries Optional:} Initial set $\\\\gL_0$, else $\\\\gL_0 = \
+\\\\emptyset $.\\n   \\\\STATE {\\\\bfseries Hyperparameters:} threshold \
+$\\\\theta$.\\n   \\\\STATE {\\\\bfseries Output:} Annotated Set $\\\\gL$.\\n \
+   \\\\newline\\n   \\n   \\\\FOR{ $x_i \\\\in \\\\gU$}\\n    \\\\STATE \
+Retrieve (at most) $k$ examples from $\\\\gL$ based on similarity \
+$\\\\gS$.\\n    \\\\STATE Use model $M$ to obtain an uncertainty score $u_i$ \
+for $x_i$ with $k$-shot ICL.\\n    \\\\ENDFOR\\n    \\n    \\\\STATE \
+Determine hard set $\\\\gU_h$ given scores $\\\\{u_i\\\\}$ and threshold \
+$\\\\theta$.\\n    \\\\STATE Perform $k$means clustering of $\\\\gU_h$ into \
+$B$ clusters with centroids $\\\\{ \\\\mu_j\\\\}_{j=1}^B$.\\n    \\\\FOR{ \
+$j=1, \\\\dots, B$}\\n    \\\\STATE $ x^\\\\ast_i= \\\\argmin_{x_i \\\\in  \\\
+\\gU_h} || \\\\mu_j - x_i ||$.\\n    \\\\STATE Add the selected $x^\\\\ast_i$ \
+to $\\\\gL=\\\\gL \\\\cup \\\\{ x^\\\\ast_i \\\\}$ and remove it from \
+$\\\\gU_h=\\\\gU_h \\\\setminus \\\\{ x^\\\\ast_i \\\\}$.\\n   \
+\\\\ENDFOR\\n\\\\end{algorithmic}\\n\\\\end{algorithm}\\n\\n\\\\subsection{\\\
+\\adaicl Algorithms} \\\\label{app:algs}\\n\\\\Algref{alg:adaicl} summarizes \
+the overall \\\\adaicl algorithm, and \\\\Algref{alg:adaiclp} summarizes the \
+overall \\\\adaiclp algorithm. Their key differences are the following. \
+First, \\\\adaicl solves a \\\\mcp problem (Line~\\\\ref{alg:line:mcp}), \
+while \\\\adaicl solves a weighted \\\\mcp problem \
+(Line~\\\\ref{alg:line:wmcp}). Second, \\\\adaiclp performs a predefined \
+number of iterations $T$ (Line~\\\\ref{alg:line:tloop}), sampling a fixed \
+number of examples $B_{cur} = \\\\frac{B}{T}$ (Line~\\\\ref{alg:line:wmcp}) \
+per iteration. \\\\adaicl is repeated until termination \
+(Line~\\\\ref{alg:line:loop}), where the number of selected examples per \
+iteration is determined by the \\\\mcp (Line~\\\\ref{alg:line:mcp}) solution. \
+\\n\\n\\\\begin{algorithm}[H]\\n\\\\centering\\n\\\\caption{\\\\adaicl \
+Algorithm.} \\\\label{alg:adaicl}\\n\\\\begin{algorithmic}[1]\\n   \\\\STATE \
+{\\\\bfseries Input:} Model $M$, Unlabeled Set $\\\\gU$, Budget $B$, \
+Similarity Space $\\\\gS$ for $k$-NN Retriever.\\n   \\\\STATE {\\\\bfseries \
+Optional:} Initial set $\\\\gL_0$, else $\\\\gL_0 = \\\\emptyset $.\\n   \
+\\\\STATE {\\\\bfseries Hyperparameters:} threshold $\\\\theta$, number of \
+neighbors $m$.\\n   \\\\STATE {\\\\bfseries Output:} Annotated Set \
+$\\\\gL$.\\n    \\\\newline\\n\\n   \\\\STATE $B_{cur} = 0, \\\\gL = \
+\\\\gL_0$.\\n    \\\\STATE Create global graph $\\\\gG_m$.\\n   \
+\\\\WHILE{$B_{cur} < B$} \\\\label{alg:line:loop}\\n   \\\\FOR{ $x_i \\\\in \
+\\\\gU$}\\n    \\\\STATE Retrieve (at most) $k$ examples from $\\\\gL$ based \
+on similarity $\\\\gS$.\\n    \\\\STATE Use model $M$ to obtain an \
+uncertainty score $u_i$ for $x_i$ with $k$-shot ICL.\\n    \\\\ENDFOR\\n    \
+\\n    \\\\STATE Determine hard set $\\\\gU_h$ given scores \
+$\\\\{u_i\\\\}_{i=1}^N$ and threshold $\\\\theta$.\\n    \\\\STATE Create \
+sets $S_i$ given $\\\\gU_h$ and $\\\\gG_m$.\\n    \\\\STATE $\\\\{x^\\\\ast_i\
+\\\\}_{i=1}^{B^\\\\ast}$ = Greedy-\\\\mcp\\\\Big($\\\\gU_h, \\\\{S_i\\\\}, B- \
+B_{cur}$\\\\Big).\\n    \\\\label{alg:line:mcp}\\n    \\\\STATE Add the \
+selected $\\\\{x^\\\\ast_i\\\\}_{i=1}^{B^\\\\ast}$ to $\\\\gL=\\\\gL \\\\cup \
+\\\\{x^\\\\ast_i\\\\}_{i=1}^{B^\\\\ast}$ and remove them from $\\\\gU=\\\\gU \
+\\\\setminus \\\\{x^\\\\ast_i\\\\}_{i=1}^{B^\\\\ast}$.\\n    \\\\STATE \
+$B_{cur} = B_{cur} + B^\\\\ast$.\\n   \
+\\\\ENDWHILE\\n\\\\end{algorithmic}\\n\\\\end{algorithm}\\n\\n\\n\\\\begin{\
+algorithm}[H]\\n\\\\centering\\n\\\\caption{\\\\adaiclp Algorithm.} \
+\\\\label{alg:adaiclp}\\n\\\\begin{algorithmic}[1]\\n   \\\\STATE \
+{\\\\bfseries Input:} Model $M$, Unlabeled Set $\\\\gU$, Budget $B$, \
+Similarity Space $\\\\gS$ for $k$-NN Retriever.\\n   \\\\STATE {\\\\bfseries \
+Optional:} Initial set $\\\\gL_0$, else $\\\\gL_0 = \\\\emptyset$.\\n   \
+\\\\STATE {\\\\bfseries Hyperparameters:} threshold $\\\\theta$, number of \
+neighbors $m$, iterations $T$.\\n   \\\\STATE {\\\\bfseries Output:} \
+Annotated Set $\\\\gL$.\\n    \\\\newline\\n\\n\\n   \\\\STATE $B_{cur} = \
+\\\\frac{B}{T}, \\\\gL = \\\\gL_0$.\\n   \\\\STATE Create global graph \
+$\\\\gG_m$.\\n   \\\\FOR{$t \\\\in [1, T]$} \\\\label{alg:line:tloop}\\n   \\\
+\\FOR{ $x_i \\\\in \\\\gU$}\\n    \\\\STATE Retrieve (at most) $k$ examples \
+from $\\\\gL$ based on similarity $\\\\gS$.\\n    \\\\STATE Use model $M$ to \
+obtain an uncertainty score $u_i$ for $x_i$ with $k$-shot ICL.\\n    \
+\\\\ENDFOR\\n    \\n    \\\\STATE Determine hard set $\\\\gU_h$ given scores \
+$\\\\{u_i\\\\}_{i=1}^N$ and threshold $\\\\theta$.\\n    \\\\STATE Create \
+sets $S_i$ given $\\\\gU_h$ and $\\\\gG_m$.\\n    \\\\STATE $\\\\{x^\\\\ast_i\
+\\\\}_{i=1}^{B_{cur}}$ = Greedy-weighted-\\\\mcp\\\\Big($\\\\gU_h, \\\\{S_i\\\
+\\}, B_{cur}$\\\\Big). \\\\label{alg:line:wmcp}\\n    \\\\STATE Add the \
+selected $\\\\{x^\\\\ast_i\\\\}_{i=1}^{B_{cur}}$ to $\\\\gL=\\\\gL \\\\cup \\\
+\\{x^\\\\ast_i\\\\}_{i=1}^{B_{cur}}$ and remove them from $\\\\gU=\\\\gU \
+\\\\setminus \\\\{x^\\\\ast_i\\\\}_{i=1}^{B_{cur}}$.\\n   \
+\\\\ENDFOR\\n\\\\end{algorithmic}\\n\\\\end{algorithm}\\n\\n\\\\begin{\
+wrapfigure}{r}{0.5\\\\textwidth} %\\n    \\\\centering\\n    \
+\\\\vspace{-0.2in}\\n    \
+\\\\includegraphics[width=0.5\\\\textwidth]{figs/appendix/AdaICL-plus-example.\
+pdf}\\n    \\\\vspace{-0.25in}\\n    \\\\caption{A beneficial case for \
+\\\\adaiclp.}\\n    \\\\vspace{-0.17in}\\n    \
+\\\\label{fig:adaiclp_case}\\n\\\\end{wrapfigure}\\nWe provide an example of \
+\\\\adaiclp's advantage in \\\\Figref{fig:adaiclp_case}. In this example, \
+\\\\adaiclp's re-weighting schema scores Sets A and B higher than Set C, \
+which contains only a single hard example. On the contrary, if Set A is \
+selected by \\\\adaicl, all the examples of Set B would be marked as covered \
+resulting in a zero total score. The next best scoring set would be Set C, \
+which does not effectively represent the hardness of the examples. In \
+\\\\adaiclp, Set B is scored higher than Set C due to its new weight $w=0.2$.\
+\\n\\n\\n\\n\\\\subsection{Set Construction} \\\\label{app:set}\\nIn this \
+work, we represent the region $S_i$ around each example $x_i$ as its egonet. \
+Initially, we build a global graph $\\\\gG_m$ as the $m$-nearest neighbors \
+graph. The nearest neighbors are obtained with similarity metrics based on \
+the space $\\\\gS$, i.e., via cosine similarity.  For example, we can have \
+the following edge sets for two nodes $v_1$ and $v_2$ with $m=4$:\\n$\\n     \
+\\\\{ v_1 \\\\xrightarrow[]{} v_2, \\\\; v_1 \\\\xrightarrow[]{} v_3, \\\\; \
+v_1 \\\\xrightarrow[]{} v_4, \\\\; v_1 \\\\xrightarrow[]{} v_5 \\\\}, \
+\\\\text{ and } \\n     \\\\{ v_2 \\\\xrightarrow[]{} v_3, \\\\; v_2 \
+\\\\xrightarrow[]{} v_6, \\\\; v_2 \\\\xrightarrow[]{} v_7, \\\\; v_2 \
+\\\\xrightarrow[]{} v_1 \\\\}.\\n$\\n\\nDeriving sets $S_i$ from the global \
+graph $\\\\gG_m$ depends on the LLM's feedback as we are interested in hard \
+examples $x_i \\\\in \\\\gU_h$ for the model. Thus, we \\\\emph{color} each \
+node as a hard or an easy node based on whether they belong to $\\\\gU_h$. \
+For example, we can have $\\\\gU_h = \\\\{ v_1, v_2, v_3, v_4\\\\}$ and \
+$\\\\{v_5, v_6, v_7\\\\} \\\\notin U_h$ for the case above.\\n\\nFor every \
+hard node $v \\\\in \\\\gU_h$, we construct its 1-hop egonet. We consider \
+edges that \\\\emph{direct towards} $v$ from other hard nodes $v' \\\\in \
+\\\\gU_h$. This ensures that representative examples $x_i$, that are likely \
+to be retrieved during ICL inference, have denser egonets. For example, if we \
+have $v_2 \\\\xrightarrow[]{} v_1, v_3 \\\\xrightarrow[]{} v_1$ (we exclude \
+links from easy nodes, e.g., $v_5 \\\\xrightarrow[]{} v_1$), we obtain $S_1 = \
+\\\\text{egonet}(v_1) = \\\\{v_2, v_3\\\\}$. Similarly, we obtain egonets for \
+other nodes, e.g., $S_2 = \\\\text{egonet}(v_2) = \\\\{v_1, v_4\\\\}$, while \
+some nodes might have empty egonets if only easy nodes directs towards them, \
+e.g., $S_3 = \\\\text{egonet}(v_3) =\\\\emptyset$. We experiment with both \
+1-hop and 2-hop set constructions. In the latter case, each node $v$ is \
+represented by its egonet along with union of the egonets of its neighbors, \
+e.g., $S^{(2)}_1 = \\\\text{ego}(v_1) \\\\cup \\\\{ \\\\text{ego}(v'): v'  \\\
+\\in \\\\text{ego}(v_1) \\\\} = \\\\{ v_2, v_3\\\\}\\\\cup \\\\text{ego}(v_2) \
+\\\\cup  \\\\text{ego}(v_3) = \\\\{v_2, v_3, v_4\\\\}.$\\n\\n\\nOne \
+hyperparameter that controls the quality of the generated egonets is $m$, \
+which is used during the construction of graph $\\\\gG_m$. In order to \
+determine $m$, we employ a heuristic rule based on the desired maximum \
+iterations $\\\\hat{T}$ until the budget $B$ is exhausted, as well as the \
+minimum number of hard examples $N_{\\\\hat{\\\\theta}}$ to be covered at \
+each iteration, where $N_{\\\\hat{\\\\theta}} = \\\\lfloor \\\\hat{\\\\theta} \
+N_{\\\\theta} \\\\rfloor$ and $\\\\hat{\\\\theta} \\\\in [0,1]$ is a \
+hyper-parameter with default value $\\\\hat{\\\\theta} = 0.5$. Assuming the \
+graph has reciprocal edges, each node has approximately $\\\\theta m$  and \
+$\\\\theta^2 m^2$ hard examples as neighbors for 1-hop and 2-hop sets, \
+respectively. If at each iteration we annotate $\\\\frac{B}{\\\\hat{T}}$ \
+examples, and we wish to cover at least $N_{\\\\hat{\\\\theta}}$ hard \
+examples, we need to satisfy $N_{\\\\hat{\\\\theta}} \\\\leq \
+\\\\frac{B}{\\\\hat{T}} \\\\theta m$ (for 1-hop sets) and \
+$N_{\\\\hat{\\\\theta}} \\\\leq \\\\frac{B}{\\\\hat{T}} \\\\theta^2 m^2$ (for \
+2-hop sets). Thus, the heuristic-based rule is given by \
+\\n\\\\begin{equation}\\n  \\\\begin{cases}\\n    \\\\frac{\\\\hat{T} \
+N_{\\\\hat{\\\\theta}}}{\\\\theta B} \\\\leq m \\\\leq  \\\\frac{\\\\hat{T} \
+N_{\\\\theta}}{\\\\theta B} & \\\\text{for 1-hop sets},  \\\\\\\\\\n    \
+\\\\frac{\\\\hat{T} N_{\\\\hat{\\\\theta}}}{\\\\theta^2 B} \\\\leq m^2 \
+\\\\leq  \\\\frac{\\\\hat{T} N_{\\\\theta}}{\\\\theta^2 B} & \\\\text{for \
+2-hop sets}, \\n  \\\\end{cases}\\n  \
+\\\\label{eq:heuristic}\\n\\\\end{equation}\\nwhich is adjustable to the \
+portion of the examples that we account as hard ones (the right hand side is \
+derived due to constraint of maximum iterations $\\\\hat{T}$).  Moreover, \
+instead of having a $m$-nn graph $\\\\gG_m$, we experiment with a \
+threshold-based $\\\\delta$-graph $\\\\gG_{\\\\delta}$, where we set the \
+threshold accordingly.\\n\\n\\n\\n\"\>"}, {12,
+  "12"->"\<\"{Experimental Setting Details}  \\\\label{app:Setting-B}\\n\\n\\\
+\\subsection{Datasets}  \\\\label{app:data}\\n\\nWe performed empirical \
+evaluation  with nine NLP datasets that cover well-studied tasks, such as \
+topic classification (AGNews~\\\\citep{zhang2015agnews}, \
+TREC~\\\\citep{hovy2001trec}), sentiment analysis \
+(SST2~\\\\citep{socher2013sst2}, Amazon~\\\\citep{mcauley2013amazon}), \
+natural language inference (RTE~\\\\citep{bentivogli2009rte}, \
+MRPC~\\\\citep{dolan2004mrpc}, MNLI~\\\\citep{williams2018mnli}), text \
+summarization (XSUM~\\\\citep{narayan2018xsum}) and math reasoning \
+(GSM8K~\\\\citep{cobbe2021gsm8k}). We provide examples of these datasets in \
+Table~\\\\ref{tab:Datasets}, which we access via Hugging Face \
+package~\\\\citep{lhoest-etal-2021-datasets}.\\n\\n\\\\begin{table}[h]\\n\\\\\
+centering\\n\\\\caption{Dataset examples. $<S_1>$ denotes the input \
+sequences. }\\n\\\\label{tab:Datasets}%\\n\\\\resizebox{\\\\linewidth}{!}{\\n\
+\\\\begin{threeparttable}\\n    \
+\\\\begin{tabular}{p{1.2cm}|p{2cm}|p{7cm}|p{4cm}}\\n        \\\\toprule\\n    \
+     \\\\textbf{Dataset} & \\\\textbf{Task} & \\\\textbf{Example} $x$ & \
+\\\\textbf{Labels/Annotations} $y$ \\\\\\\\\\n         \\\\midrule\\n        \
+AGNews & Topic Classification & $<S_1>$: ``Amazon Updates Web Services Tools, \
+Adds Alexa Access The Amazon Web Services (AWS) division of online retail \
+giant Amazon.com yesterday released Amazon E-Commerce Service 4.0 and the \
+beta version of Alexa Web Information Service.'' & World, Sport, Business, \\\
+\\underline{Sci-Tech} \\\\\\\\\\n        \\\\hline\\n        TREC & Answer \
+Type Classification & $<S_1>$: ``What is the date of Boxing Day?'' & \
+Abbreviation, Entity, Description, Human, Location, \\\\underline{Numeric} \\\
+\\\\\\\\n        \\\\midrule\\n        \\\\midrule\\n        SST2 & Sentiment \
+Analysis & $<S_1>$: ``covers this territory with wit and originality , \
+suggesting that with his fourth feature'' & \\\\underline{Positive}, Negative \
+\\\\\\\\\\n        \\\\hline\\n        Amazon & Sentiment Analysis & \
+$<S_{1a}>$:``Very Not Worth Your Time'', $<S_{1b}>$:``The book was written \
+very horribly. I would never in my life recommend such a book...\\\" & \
+Positive, \\\\underline{Negative} \\\\\\\\ \\n        \\\\midrule\\n        \
+\\\\midrule\\n        RTE & Natural Language Inference & $<S_1>$:``In a bowl, \
+whisk together the eggs and sugar until completely blended and frothy.'', \
+$<S_2>$:``In a bowl, whisk together the egg, sugar and vanilla until light in \
+color.'' & Entailment, \\\\underline{Not Entailment} \\\\\\\\\\n        \
+\\\\hline\\n        MRPC &Paraphrase Detection & $<S_1>$:``He said the \
+foodservice pie business doesn't fit the company's long-term growth \
+strategy.'', $<S_2>$:``The foodservice pie business does not fit our \
+long-term growth strategy.'' & \\\\underline{Equivalent}, Not Equivalent \\\\\
+\\\\\\n        \\\\hline\\n        MNLI & Natural Language Inference& \
+$<S_1>$:``The new rights are nice enough'', $<S_2>$: ``Everyone really likes \
+the newest benefits'' & Entailment, \\\\underline{Neutral}, Contradiction \
+\\\\\\\\\\n        \\\\midrule \\n        \\\\midrule \\n        XSUM & \
+Summarization & $<S_1>$:``The 3kg (6.6lb) dog is set to become part of a \
+search-and-rescue team used for disasters such as earthquakes. Its small size \
+means it will be able to squeeze into places too narrow for dogs such as \
+German Shepherds. Chihuahuas, named after a Mexican state, are one of the the \
+smallest breeds of dog. \\\"It's quite rare for us to have a chihuahua work \
+as a police dog (said a police spokeswoman in Nara, western Japan). We would \
+like it to work hard by taking advantage of its small size. Momo, aged seven, \
+will begin work in January.'' & ``A chihuahua named Momo (Peach) has passed \
+the exam to become a dog in the police force in western Japan, in what seems \
+to be a first.'' \\\\\\\\\\n        \\\\hline\\n        GSM8K & Math \
+Reasoning & $<S_1>$:``James writes a 3-page letter to 2 different friends \
+twice a week. How many pages does he write a year?'' & ``He writes each \
+friend 3*2=6 pages a week So he writes 6*2=12 pages every week That means he \
+writes 12*52=624 pages a year. Thus, the answer is 624.'' \\\\\\\\\\n        \
+\\\\bottomrule\\n    \\\\end{tabular}%\\n    \
+\\\\end{threeparttable}\\n}\\n\\n\\\\end{table}%\\n\\nEach dataset contains \
+official train/dev/test splits. We follow Vote$k$ and sample 256 examples \
+randomly from the test set (if it is publicly available, otherwise from the \
+dev set) as test data. For the train data, we remove the annotations before \
+our active learning setup. As it is infeasible to evaluate the LLM's feedback \
+on all instances due to computational constraints, e.g., Amazon dataset has \
+more than 1 million instances, we randomly subsample 3,000 instances, which \
+we cluster into 310 groups, and we select the 310 examples closest to the \
+centroids as candidate examples for annotation. We repeat the above processes \
+for both the train and test sets three times with different seeds and report \
+mean and standard deviation results. In transductive settings, we only \
+consider the test data for annotation. In this case, we evaluate performance \
+on all test examples, but we also exclude retrieving examples that lead to \
+self-label leakage issues.\\n\\n\\n\\\\subsection{Prompts} \
+\\\\label{app:prompt-data}\\n\\nAs a design choice of the input prompts, we \
+slightly modify the templates proposed \
+by~\\\\citet{gao-etal-2021-making-prompt} to transform them as a continuation \
+task. We find that these are more challenging prompts for the large LMs,  \
+which we present in Table~\\\\ref{tab:prompts} (top). In \
+\\\\Secref{app:prompt}, we also experiment with alternative prompt templates \
+similar to~\\\\citet{su2022selective}, as shown in  \
+Table~\\\\ref{tab:prompts} (bottom).\\n\\n\\\\begin{table}[h]\\n\\\\centering\
+\\n\\\\caption{Prompt templates for the ICL demonstrations. \
+}\\n\\\\label{tab:prompts}%\\n\\\\resizebox{\\\\linewidth}{!}{\\n\\\\begin{\
+threeparttable}\\n    \\\\begin{tabular}{lll}\\n        \\\\toprule\\n        \
+ \\\\textbf{Task} & \\\\textbf{Template} & \\\\textbf{Continuation (label \
+word)}  \\\\\\\\\\n         \\\\midrule\\n         & \\\\textbf{Default}  & \
+\\\\\\\\\\n        AGNews & Content: $<S_1> \\\\backslash n$ &  World, Sport, \
+Business, Sci-Tech \\\\\\\\\\n        TREC & Content: $<S_1> \\\\backslash n$ \
+&  Abbreviation, Entity, Description, Human, Location, Numeric \\\\\\\\\\n    \
+    SST2 & $ <S_1>$. It was & great, terrible\\\\\\\\\\n        Amazon & $ \
+<S_{1a}> <S_{1b}>$. It was & great, terrible\\\\\\\\\\n        RTE & $ \
+<S_1>$? [MASK], $ <S_2>$ & [MASK]: Yes, [MASK]: No\\\\\\\\\\n        MRPC & $ \
+<S_1>$? [MASK], $ <S_2>$ & [MASK]: Yes, [MASK]: No\\\\\\\\\\n        MNLI & $ \
+<S_1>$? [MASK], $ <S_2>$ & [MASK]: Yes, [MASK]: Maybe, [MASK]: No\\\\\\\\\\n  \
+      \\\\midrule\\n        & \\\\textbf{Alternative} & \\\\\\\\\\n        \
+AGNews & Content: $<S_1>$ Topic: &  World, Sport, Business, Sci-Tech \\\\\\\\\
+\\n        TREC & Content: $<S_1>$ Answer Type: &  Abbreviation, Entity, \
+Description, Human, Location, Numeric \\\\\\\\\\n        SST2 &  Content: $ \
+<S_1>$ Sentiment: & Positive, Negative\\\\\\\\\\n        Amazon & Title: \
+$<S_{1a}>$ Review: $<S_{1b}>$ Sentiment: & Positive, Negative\\\\\\\\\\n      \
+  RTE & $ <S_1>$. Question: $ <S_2>$. True or False? Answer: & True, \
+False\\\\\\\\\\n        MRPC & Are the following sentences equivalent or not \
+equivalent? $ <S_1> \\\\backslash n <S_2>$ & equivalent, not equivalent\\\\\\\
+\\\\n        MNLI & $<S_1>$. Based on that information, is the claim $<S_2>$ \
+True, False, or Inconclusive? Answer: & True, Inconclusive, False\\\\\\\\\\n  \
+      \\\\bottomrule\\n    \\\\end{tabular}%\\n    \
+\\\\end{threeparttable}\\n}\\n\\n\\\\end{table}%\\n\\n\\\\subsection{\
+Configurations} \\\\label{app:conf}\\nAs summarized in \
+\\\\Figref{fig:setting}, the design space includes the unlabeled set \
+$\\\\gU$, the number of ICL examples $k$, the similarity space $\\\\gS$, the \
+budget $B$, and the LLM $M$. We use the default hyper-parameters of the \
+Transformers library~\\\\citep{wolf-etal-2020-transformers}  for each LLM. We \
+obtain the initial pool of annotated examples $\\\\gL_0$ via $k$means so that \
+we reduce randomness.\\nWe summarize the experimental configurations in \
+Table~\\\\ref{tab:setting-all}.\\n\\n\\\\begin{table}[h]\\n\\\\centering\\n\\\
+\\caption{Experimental setting configurations. \
+}\\n\\\\label{tab:setting-all}%\\n\\\\resizebox{\\\\linewidth}{!}{\\n\\\\\
+begin{threeparttable}\\n    \\\\begin{tabular}{l|cccccc}\\n        \
+\\\\toprule\\n         Setting & Models $M$ & Train/Test $\\\\gU$ & Budget \
+$B$ & $k$-shot & Retriever, $\\\\gS$ & Init. \\\\\\\\\\n         \
+\\\\toprule\\n         \\\\textbf{Main} & \\\\\\\\\\n        \
+\\\\Figref{fig:main} & GPTJ, GPT-Neo & Inductive & 20 & 5 & SBERT & \
+$|\\\\gL_0|=10$ \\\\\\\\\\n        \\n        XSUM & Falcon-40B, LLaMa-65B & \
+Transductive & 10 & Context-limit & SBERT & Zero-shot \\\\\\\\\\n        \
+GSM8K & Falcon-40B, LLaMa-65B & Transductive & 20 & 5 & BERT,SBERT & \
+Zero-shot \\\\\\\\\\n        Table~\\\\ref{tab:kshot} & GPT-J, MPT & \
+Transductive & 5,10 & 5,10 & SBERT & Zero-shot\\\\\\\\\\n        \
+Table~\\\\ref{tab:sbert} & GPT-Neo & Inductive & 20 & 5 & SBERT, RoBERTa, \
+BERT & $|\\\\gL_0|=10$\\\\\\\\\\n        \\n        \\\\Figref{fig:phases} & \
+GPT-Neo & Transductive & 0-45 & Context-limit  & SBERT & Zero-shot \
+\\\\\\\\\\n        \\n         \\\\Figref{fig:llms} & GPT-J, MPT, Falcon, \
+LLaMa (6-7B) & Transductive & 0-20 & Context-limit  & SBERT & Zero-shot \
+\\\\\\\\\\n         \\\\Figref{fig:calibr} & GPT-Neo & Transductive & 0-45 & \
+Context-limit  & SBERT & Zero-shot \\\\\\\\\\n         \\\\midrule\\n         \
+Appendices \\\\ref{app:Results-C}, \\\\ref{app:Abla-D} & GPT-J, GPT-Neo & \
+Inductive & 20 & 5 & SBERT & $|\\\\gL_0|=10$ \\\\\\\\\\n        \
+\\\\bottomrule\\n    \\\\end{tabular}%\\n    \\\\begin{tablenotes}\\n    \
+\\\\item Context-limit means that we retrieve as many few-shot examples as \
+the input token-length limit allows. For example, XSUM has long sequences, \
+where we usually have 3-shot examples, while for TREC  we can use as many as \
+80-shot examples.\\n    \\\\end{tablenotes}\\n    \\\\end{threeparttable}\\n}\
+\\n\\n\\n\\\\end{table}%\\n\\n\"\>"}, {13,
+  "13"->"\<\"{Further Results} \
+\\\\label{app:Results-C}\\n\\n\\\\subsection{Base Results (Full)} \
+\\\\label{app:full_res}\\nTables~\\\\ref{tab:gptj} and ~\\\\ref{tab:gptneo} \
+give the full results of \\\\Figref{fig:main} for GPT-J and GPT-Neo, \
+accordingly. \\\\adaicl performs the best over all tasks, while the \
+second-best method is \\\\adaiclb. \
+\\n\\n\\\\begin{table}[h]\\n\\\\centering\\n\\\\caption{Performance \
+comparison for GPT-J \
+(6B).}\\n\\\\label{tab:gptj}%\\n\\\\resizebox{\\\\linewidth}{!}{\\n\\\\begin{\
+threeparttable}\\n    \\\\begin{tabular}{l|rr|rr|rrr}\\n        \
+\\\\toprule\\n         & \\\\multicolumn{2}{c|}{\\\\textbf{Topic \
+Classification}} & \\\\multicolumn{2}{c|}{\\\\textbf{Sentiment Analysis}} & \
+\\\\multicolumn{3}{c}{\\\\textbf{Natural Language Inference}} \\\\\\\\\\n     \
+   & \\\\multicolumn{1}{c}{AGNews} & \\\\multicolumn{1}{c|}{TREC} & \
+\\\\multicolumn{1}{c}{SST2} & \\\\multicolumn{1}{c|}{Amazon} \
+&\\\\multicolumn{1}{c}{RTE} & \\\\multicolumn{1}{c}{MRPC} & \
+\\\\multicolumn{1}{c}{MNLI} \\\\\\\\\\n        \\\\midrule\\n        \\n      \
+  Random &  $68.87_{\\\\pm 5.39}$ & $49.34_{\\\\pm 3.19}$ & $81.63_{\\\\pm \
+0.30}$ & $87.89_{\\\\pm 1.77}$ &\\n        $52.86_{\\\\pm 2.41}$ & $69.01_{\\\
+\\pm 4.61}$ & $39.58_{\\\\pm 3.98}$\\\\\\\\\\n        Fast-vote$k$ & $73.69_{\
+\\\\pm 2.39}$ & $49.61_{\\\\pm 4.43}$ & $78.99_{\\\\pm 4.53}$ & \
+$89.58_{\\\\pm 0.80}$ & $53.00_{\\\\pm 0.49}$ & $68.23_{\\\\pm 2.89}$ & \
+$39.97_{\\\\pm 3.98}$ \\\\\\\\\\n        Vote$k$ & $72.26_{\\\\pm 1.27}$ & \
+$45.83_{\\\\pm 1.75}$ & $80.45_{\\\\pm 1.47}$ & $85.80_{\\\\pm 3.80}$ & \
+$54.16_{\\\\pm 2.30}$ & $68.10_{\\\\pm 2.75}$ & $39.72_{\\\\pm 2.07}$ \
+\\\\\\\\ \\n        Hardest & $72.13_{\\\\pm 2.12}$ & $35.93_{\\\\pm 5.53}$ & \
+$82.67_{\\\\pm 1.64}$ & $87.36_{\\\\pm 0.66}$ & $55.33_{\\\\pm 2.25}$ & \
+$66.80_{\\\\pm 5.25}$ & $38.80_{\\\\pm 1.11}$ \\\\\\\\ \\n        \\\\adaiclb \
+& $73.56_{\\\\pm 2.96}$ & $50.64_{\\\\pm 9.11}$ & $84.11_{\\\\pm 3.25}$ & \
+$91.01_{\\\\pm 1.77}$ & $\\t52.73_{\\\\pm 2.21}$ & $66.53_{\\\\pm 4.78}$ & \
+$38.66_{\\\\pm 4.50}$ \\\\\\\\\\n\\n        Best (Avg.) & \
+\\\\multicolumn{2}{c}{\\\\adaiclb ($62.10$)} & \
+\\\\multicolumn{2}{c}{\\\\adaiclb ($87.56$) } & \\\\multicolumn{3}{c}{Vote$k$ \
+($53.99$)} \\\\\\\\\\n        \\\\midrule\\n       \\\\adaicl & \
+$76.89_{\\\\pm 3.01}$ & $51.95_{\\\\pm 8.43}$ & $82.81_{\\\\pm 1.39}$ & \
+$90.49_{\\\\pm 1.57}$ & $56.90_{\\\\pm  1.75}$ & $70.17_{\\\\pm 1.72}$ & \
+$40.36_{\\\\pm 1.75}$ \\\\\\\\\\n       \\\\adaiclp & $77.08_{\\\\pm 1.11}$ & \
+$53.38_{\\\\pm  5.10}$ & $84.24 _{\\\\pm 1.32}$ & $92.45_{\\\\pm 1.50}$ & \
+$55.07_{\\\\pm  0.85}$ & $68.49_{\\\\pm 0.97}$ & $36.58_{\\\\pm 1.12}$ \\\\\\\
+\\\\n       Best (Avg.) & \\\\multicolumn{2}{c}{ \\\\adaiclp ($65.23$)} & \
+\\\\multicolumn{2}{c}{\\\\adaiclp ($88.35$)} & \
+\\\\multicolumn{3}{c}{\\\\adaicl ($55.81$)} \\\\\\\\\\n       \\\\midrule\\n  \
+     $\\\\Delta$-Gain (Absolute) & \\\\multicolumn{2}{c}{$+3.13$} & \
+\\\\multicolumn{2}{c}{$+0.79$} & \\\\multicolumn{3}{c}{$+1.82$}\\\\\\\\\\n    \
+    \\\\bottomrule\\n    \\\\end{tabular}%\\n    \
+\\\\end{threeparttable}\\n}\\n\\n\\n\\\\end{table}%\\n\\\\begin{table}[h]\\n\\\
+\\centering\\n\\\\caption{Performance comparison for GPT-Neo \
+(1.3B).}\\n\\\\label{tab:gptneo}%\\n\\\\resizebox{\\\\linewidth}{!}{\\n\\\\\
+begin{threeparttable}\\n    \\\\begin{tabular}{l|rr|rr|rrr}\\n        \
+\\\\toprule\\n         & \\\\multicolumn{2}{c|}{\\\\textbf{Topic \
+Classification}} & \\\\multicolumn{2}{c|}{\\\\textbf{Sentiment Analysis}} & \
+\\\\multicolumn{3}{c}{\\\\textbf{Natural Language Inference}} \\\\\\\\\\n     \
+   & \\\\multicolumn{1}{c}{AGNews} & \\\\multicolumn{1}{c|}{TREC} & \
+\\\\multicolumn{1}{c}{SST2} & \\\\multicolumn{1}{c|}{Amazon} \
+&\\\\multicolumn{1}{c}{RTE} & \\\\multicolumn{1}{c}{MRPC} & \
+\\\\multicolumn{1}{c}{MNLI} \\\\\\\\\\n        \\\\midrule\\n        \\n      \
+  Random &  $59.47_{\\\\pm 8.54}$ & $54.68_{\\\\pm 1.68}$ & $\\t68.48_{\\\\pm \
+1.87}$ & $73.95_{\\\\pm 2.03}$ &\\n        $48.30_{\\\\pm 1.30}$ & $64.48_{\\\
+\\pm 7.67}$ & $40.99_{\\\\pm 0.97}$\\\\\\\\\\n        \\n        Fast-vote$k$ \
+& $62.23_{\\\\pm 3.89}$ & $46.48_{\\\\pm 3.04}$ & $\\t69.78_{\\\\pm 8.34}$ & \
+$69.39_{\\\\pm 0.98}$ & $50.64_{\\\\pm 1.02}$ & $64.19_{\\\\pm 0.97}$ & \
+$38.40_{\\\\pm 0.92}$ \\\\\\\\\\n        \\n        Vote$k$ & $62.77_{\\\\pm \
+4.82}$ & $53.12_{\\\\pm 4.07}$ & $73.69_{\\\\pm 9.05}$ & $75.13_{\\\\pm \
+0.98}$ & $49.99_{\\\\pm 0.32}$ & $67.44_{\\\\pm 2.96}$ & $39.18_{\\\\pm \
+1.60}$ \\\\\\\\        \\n\\n        Hardest & $65.10_{\\\\pm 2.43}$ & \
+$49.34_{\\\\pm 2.17}$ & $71.48_{\\\\pm 5.32}$ & $75.00_{\\\\pm 2.49}$ & \
+$52.86_{\\\\pm 0.80}$ & $61.84_{\\\\pm 4.79}$ & $37.49_{\\\\pm 1.77}$ \
+\\\\\\\\ \\n        \\n        \\\\adaiclb & $70.17_{\\\\pm 1.84}$ & $48.24_{\
+\\\\pm 0.98}$ & $77.86_{\\\\pm 1.02}$ & $75.77_{\\\\pm 3.62}$ & $\\t53.77_{\\\
+\\pm 0.73}$ & $64.71_{\\\\pm 7.39}$ & $39.71_{\\\\pm 1.03}$ \\\\\\\\\\n\\n    \
+    Best (Avg.) & \\\\multicolumn{2}{c}{\\\\adaiclb ($59.21$)} & \
+\\\\multicolumn{2}{c}{\\\\adaiclb ($76.82$)} & \\\\multicolumn{3}{c}{Vote$k$ \
+($52.20$)} \\\\\\\\\\n        \\\\midrule\\n        \\n       \\\\adaicl & \
+$70.95_{\\\\pm 1.87}$ & $55.33_{\\\\pm 2.57}$ & $79.68_{\\\\pm 1.77}$ & \
+$77.73_{\\\\pm 2.23}$ & $53.12_{\\\\pm  1.59}$ & $67.05_{\\\\pm 8.10}$ & \
+$42.96_{\\\\pm 2.92}$ \\\\\\\\\\n       \\n       \\\\adaiclp & \
+$69.39_{\\\\pm 1.35}$ & $59.89_{\\\\pm  2.07}$ & $79.03 _{\\\\pm 2.47}$ & \
+$77.08_{\\\\pm 1.50}$ & $51.16_{\\\\pm 1.39}$ & $\\t65.69_{\\\\pm 8.92}$ & \
+$40.49_{\\\\pm 2.04}$ \\\\\\\\\\n       Best (Avg.) & \\\\multicolumn{2}{c}{ \
+\\\\adaiclp ($64.64$)} & \\\\multicolumn{2}{c}{\\\\adaicl ($78.71$)} & \
+\\\\multicolumn{3}{c}{\\\\adaicl ($54.38$)} \\\\\\\\\\n       \\\\midrule\\n  \
+     $\\\\Delta$-Gain (Absolute) & \\\\multicolumn{2}{c}{$+5.53$} & \
+\\\\multicolumn{2}{c}{$+1.99$} & \\\\multicolumn{3}{c}{$+2.28$}\\\\\\\\\\n    \
+    \\\\bottomrule\\n    \\\\end{tabular}%\\n    \
+\\\\end{threeparttable}\\n}\\n\\n\\n\\\\end{table}%\\n\\n\\n\\\\subsection{\
+Retriever Ablation} \
+\\\\label{app:retriever}\\n\\n\\\\begin{table}[tb]\\n\\\\centering\\n\\\\\
+caption{Performance comparison across different retrieval and semantic \
+similarity \
+configurations.}\\n\\\\label{tab:sbert_all}%\\n\\\\resizebox{\\\\linewidth}{!}\
+{\\n\\\\begin{threeparttable}\\n    \\\\begin{tabular}{l|ccc|ccc|ccc|c}\\n    \
+    \\\\toprule\\n         Retriever, $\\\\gS \\\\xrightarrow{}$ & \
+\\\\multicolumn{3}{c|}{SBERT-all-mpnet-base} & \
+\\\\multicolumn{3}{c|}{RoBERTa-nli-large-mean-tokens} & \
+\\\\multicolumn{3}{c|}{BERT-nli-large-cls-pool} & Avg. \\\\\\\\\\n        & \
+TREC & SST2 & Amazon & TREC & SST2 & Amazon & TREC & SST2 & Amazon &  \
+\\\\\\\\\\n        \\\\midrule\\n        Random &  $54.68_{\\\\pm 1.68}$ & \
+$68.48_{\\\\pm 1.87}$ & $73.95_{\\\\pm 2.03}$ & $37.23_{\\\\pm 2.30}$ & \
+$74.21_{\\\\pm 3.50}$ & $84.46_{\\\\pm 3.21}$ & $34.75_{\\\\pm 2.41}$ & \
+$72.65_{\\\\pm 5.82}$ & $80.20_{\\\\pm 3.34}$ & $64.51$\\\\\\\\\\n        \
+Vote$k$ & $54.81_{\\\\pm 0.49}$ & $73.69_{\\\\pm 9.05}$ & $ 75.13_{\\\\pm \
+0.98}$ & $37.77_{\\\\pm 4.65}$ &$76.16_{\\\\pm 2.23}$ & $84.11_{\\\\pm \
+1.28}$& $42.43_{\\\\pm 3.34}$ & $80.85_{\\\\pm 2.09}$& $83.59_{\\\\pm 1.77}$ \
+& $67.61$\\\\\\\\\\n        \\\\adaiclb &  $48.24_{\\\\pm 0.98}$ & $77.86_{\\\
+\\pm 1.02}$ & $75.77_{\\\\pm 3.63}$ & $38.12_{\\\\pm 5.74}$ & $78.12_{\\\\pm \
+5.30}$ & $\\\\underline{85.93}_{\\\\pm 2.30}$ & $\\t38.15_{\\\\pm 3.10}$ & \
+$78.64_{\\\\pm 2.78}$ & $\\\\underline{85.80}_{\\\\pm 1.75}$ & \
+$67.40$\\\\\\\\ \\n       \\\\textbf{\\\\adaicl} &    $\\\\underline{55.33}_{\
+\\\\pm 2.57}$ & $\\\\underline{79.68}_{\\\\pm 2.47}$ & \
+$\\\\underline{77.73}_{\\\\pm 2.23}$ & $\\\\underline{39.06}_{\\\\pm 3.37}$ & \
+$\\\\underline{81.11}_{\\\\pm 1.50}$ & $ 85.15_{\\\\pm 0.55}$ & \
+$44.06_{\\\\pm 2.49}$ & $\\\\underline{80.85}_{\\\\pm 2.83}$ & $84.65_{\\\\pm \
+3.52}$ & $\\\\textbf{69.74}$\\\\\\\\\\n        \\\\midrule\\n        \
+\\\\textit{\\\\underline{random reorder}} & \\\\\\\\\\n        Random &  \
+$47.39_{\\\\pm 2.89}$ & $66.57_{\\\\pm 3.86}$ & $76.42_{\\\\pm 2.57}$ & \
+$31.87_{\\\\pm 4.45}$ & $69.74_{\\\\pm 5.84}$ & $\\t81.24_{\\\\pm 2.72}$ & \
+$40.34_{\\\\pm 1.58}$ & $76.55_{\\\\pm 4.06}$ & $79.54_{\\\\pm 2.64}$ & \
+$63.29$\\\\\\\\\\n        Vote$k$ & $45.43_{\\\\pm 2.94}$ & $72.00_{\\\\pm \
+3.73}$ & $73.04_{\\\\pm 1.77}$ & $37.62_{\\\\pm 5.15}$ &$75.91_{\\\\pm 5.58}$ \
+& $\\t82.03_{\\\\pm 0.84}$& $\\t39.57_{\\\\pm 3.19}$ & $79.29_{\\\\pm 2.55}$& \
+$81.24_{\\\\pm 1.43}$ & $65.13$\\\\\\\\\\n        \\\\adaiclb &  \
+$50.64_{\\\\pm 5.43}$ & $74.99_{\\\\pm 6.37}$ & $74.86_{\\\\pm 4.65}$ & \
+$36.56_{\\\\pm 2.98}$ & $75.77_{\\\\pm 0.63}$ & $\\t84.89_{\\\\pm 2.02}$ & \
+$\\\\underline{45.56}_{\\\\pm 3.01}$ & $79.55_{\\\\pm 0.18}$ & $85.41_{\\\\pm \
+0.91}$ & $67.58$ \\\\\\\\ \\n       \\\\textbf{\\\\adaicl} & $52.22_{\\\\pm \
+5.19}$ & $78.12_{\\\\pm 4.71}$ & $75.64_{\\\\pm 3.51}$ & $38.93_{\\\\pm \
+0.48}$ & $76.68_{\\\\pm 2.71}$ & $ 84.11_{\\\\pm 1.43}$ & $44.00_{\\\\pm \
+1.63}$ & $78.51_{\\\\pm 4.52}$ & $85.28_{\\\\pm 4.65}$ & \
+$\\\\textbf{68.16}$\\\\\\\\\\n        \\\\bottomrule\\n    \
+\\\\end{tabular}%\\n    \
+\\\\end{threeparttable}\\n}\\n\\n\\n\\\\end{table}%\\n\\n\\n\\n\\n\\n\\nA \
+benefit of the $k$-NN retriever is that it can determine the order of the \
+input few-shot examples by semantic similarity scores. In general, we place \
+demonstrations with higher similarity closer to the test instance. \
+Table~\\\\ref{tab:sbert_all} gathers results for different retrievers as well \
+as when we randomly re-order the input demonstrations. \\\\adaicl is the most \
+robust method and outperforms other baselines regardless of the choice of the \
+retriever.\\n\\n\\\\subsection{Prompt Template Ablation} \
+\\\\label{app:prompt}\\n\\n\\\\begin{table}[h]\\n\\\\centering\\n\\\\caption{\
+Prompt template ablation \
+study.}\\n\\\\label{tab:prompt-abla}%\\n\\\\resizebox{\\\\linewidth}{!}{\\n\\\
+\\begin{threeparttable}\\n    \\\\begin{tabular}{l|rrrr|rrr}\\n        \
+\\\\toprule\\n         & \\\\multicolumn{4}{c|}{GPT-Neo} & \
+\\\\multicolumn{3}{c}{GPT-J} \\\\\\\\\\n        & \
+\\\\multicolumn{1}{c}{AGNews} & \\\\multicolumn{1}{c}{TREC} & \
+\\\\multicolumn{1}{c}{SST2} & \\\\multicolumn{1}{c|}{Amazon} \
+&\\\\multicolumn{1}{c}{RTE} & \\\\multicolumn{1}{c}{MRPC} & \
+\\\\multicolumn{1}{c}{MNLI} \\\\\\\\\\n        \\\\midrule\\n         & \
+\\\\multicolumn{7}{c}{\\\\textbf{Default Prompts}}  \\\\\\\\\\n        Random \
+&  $59.47_{\\\\pm 8.54}$ & $54.68_{\\\\pm 1.68}$ & $\\t68.48_{\\\\pm 1.87}$ & \
+$73.95_{\\\\pm 2.03}$ &\\n        $52.86_{\\\\pm 2.41}$ & $69.01_{\\\\pm \
+4.61}$ & $39.58_{\\\\pm 3.98}$\\\\\\\\\\n        Vote$k$ & $62.77_{\\\\pm \
+4.82}$ & $53.12_{\\\\pm 4.07}$ & $73.69_{\\\\pm 9.05}$ & $75.13_{\\\\pm \
+0.98}$ & $54.16_{\\\\pm 2.30}$ & $68.10_{\\\\pm 2.75}$ & $39.72_{\\\\pm \
+2.07}$ \\\\\\\\ \\n        \\n       \\\\adaicl & $70.95_{\\\\pm 1.87}$ & \
+$55.33_{\\\\pm 2.57}$ & $79.68_{\\\\pm 1.77}$ & $77.73_{\\\\pm 2.23}$ & \
+$56.90_{\\\\pm  1.75}$ & $70.17_{\\\\pm 1.72}$ & $40.36_{\\\\pm 1.75}$ \\\\\\\
+\\\\n       \\n       \\\\midrule\\n        & \
+\\\\multicolumn{7}{c}{\\\\textbf{Alternative Prompts}} \\\\\\\\\\n\\n        \
+Random &  $73.69_{\\\\pm 1.21}$ & $51.76_{\\\\pm 4.55}$ & $59.89_{\\\\pm \
+3.98} $ & $73.82_{\\\\pm 3.35}$ &\\n        $56.41_{\\\\pm2.13}$ & $ \
+56.37_{\\\\pm 3.72}$ & $ 38.93_{\\\\pm 1.18}$\\\\\\\\\\n        Vote$k$ & \
+$\\t72.78_{\\\\pm 2.12}$ & $50.38_{\\\\pm 5.90}$ & $64.84_{\\\\pm 2.92}$ & \
+$73.43_{\\\\pm 2.23}$ & \\n        $56.38_{\\\\pm 2.70}$ & $51.95_{\\\\pm \
+2.53}$ & $ 40.49_{\\\\pm 2.05}$ \\\\\\\\ \\n        \\n       \\\\adaicl & \
+$76.95_{\\\\pm 1.27}$ & $54.94_{\\\\pm 1.43}$ & $65.88_{\\\\pm 4.58} $ & \
+$75.64_{\\\\pm 1.29}$ & \\n       $56.37_{\\\\pm 1.29}$ & $59.22_{\\\\pm \
+2.39}$ & $35.40_{\\\\pm 1.31}$ \\\\\\\\\\n       \\n        \\\\bottomrule\\n \
+   \\\\end{tabular}%\\n\\n    \
+\\\\end{threeparttable}\\n}\\n\\n\\n\\\\end{table}%\\n\\nTable~\\\\ref{tab:\
+prompt-abla} reports results when we use alternative ICL prompt templates \
+(Table~\\\\ref{tab:prompts}) for the input examples. \\\\adaicl is robust to \
+the design of the prompt templates, where it outperforms other baselines in \
+most datasets.\\n\\n\\\\subsection{Calibration Analysis via Simplices} \
+\\\\label{app:calibr2}\\n\\nCalibration has recently also been studied from \
+the perspective of simplices \\\\citep{heese2023calibrated}. Abstractly, a \
+simplex is the generalization of the notion of a triangle/ tetrahedron to \
+arbitrary dimensions. Here, we present a simplified study of calibration via \
+the lens of simplices, where we test if the predicted label of the test \
+instance lies within the simplex given by the retrieved examples \
+\\\\emph{having the same label}. \\nIn more detail, given a prediction \
+$y_{test}=\\\\bm{y}$ for test instance $x_{test}$, we first obtain the subset \
+of retrieved examples for $x_{test}$, i.e. $\\\\gX_{subset} \\\\subseteq \
+\\\\gX_{retrieved} \\\\subset B$ which share the same label $\\\\bm{y}$. We \
+then construct a simplex using the SBERT embeddings of $\\\\gX_{subset}$, run \
+PCA to obtain low dimensional embeddings and test to see if the low \
+dimensional embedding of $x_{test}$ lies within the above constructed \
+simplex. \\n\\nTo take into consideration  the effect of overconfident but \
+wrong predictions, for a given dataset, we subtract the total counts of the \
+cases when $\\\\bm{y} \\\\not= \\\\bm{y}_{true}$ from the cases where \
+$\\\\bm{y} = \\\\bm{y}_{true}$ for all $x_{test}$ in the dataset. Results are \
+presented in the plots in Figure~\\\\ref{fig:calibration-simplex} where we \
+compare \\\\adaicl against random and the best performing baseline on that \
+dataset. For AGNews, TREC, and SST2, the label information of the retrieved \
+examples is important and \\\\adaicl leads to the best calibration in these \
+cases. For RTE, MRPC, and MNLI, retrieving examples of the same label is not \
+crucial for performance and thus, all methods behave similarly with respect \
+to simplex calibration.\\n\\n\\\\begin{figure*}[t]\\n    \\\\centering\\n    \
+\\\\includegraphics[width=1.0\\\\linewidth]{figs/calibration/calibration-\
+simplex.pdf}\\n    \\\\caption{Calibration analysis via simplicies where we \
+compare \\\\adaicl against the random selection algorithm and the best \
+performing baseline for each dataset.}\\n    \
+\\\\label{fig:calibration-simplex}\\n\\\\end{figure*}\\n\\n\\n\\n\\n\\n\\\\\
+subsection{Selection Time Complexity}\\n\\nIn Table~\\\\ref{tab:time}, we \
+compare competing approaches based on their computation time during their \
+selection process (during downstream inference, their time complexity is the \
+same). Random selection has zero cost. Vote$k$ and \\\\adaicl ($T=1$) have \
+the same cost, while the cost doubles for \\\\adaicl ($T=2$). Nevertheless, \
+hyper-parameter $T$ for \\\\adaicl can be tuned depending on the desired \
+runtime of the selection \
+process.\\n\\\\begin{table}[h]\\n\\\\centering\\n\\\\caption{Time complexity \
+analysis with 5-shot ICL for different selection processes over 300 examples \
+on a GeForce RTX 3090 (24GB GPU).}\\n\\\\label{tab:time}%\\n\\\\resizebox{0.8\
+\\\\linewidth}{!}{\\n\\\\begin{threeparttable}\\n    \\\\begin{tabular}{l|cc}\
+\\n        \\\\toprule\\n        & Embedding Computation (SBERT)  & Model \
+Uncertainty Estimation (GPT-Neo)  \\\\\\\\\\n        \\\\midrule\\n        \\\
+\\textbf{Amazon} \\\\\\\\\\n        Random & 0 secs & 0 secs \\\\\\\\ \\n     \
+   Vote$k$ & $\\\\approx$1 secs & 1 min \\\\& 51 secs \\\\\\\\ \\n        \
+\\\\adaicl ($T=1$) & $\\\\approx$1 secs & 1 min \\\\& 51 secs \\\\\\\\ \\n    \
+    \\\\adaicl ($T=2$) & $\\\\approx$1 secs & $\\\\approx$ 3 mins \\\\& 42 \
+secs \\\\\\\\ \\n        \\\\hline\\n        \\\\textbf{AGNews} \\\\\\\\\\n   \
+     Random & 0 secs & 0 secs \\\\\\\\ \\n        Vote$k$ & $\\\\approx$0.5 \
+secs & 3 mins \\\\& 48 secs \\\\\\\\ \\n        \\\\adaicl ($T=1$) & \
+$\\\\approx$0.5 secs & 3 mins \\\\& 48 secs \\\\\\\\ \\n        \\\\adaicl \
+($T=2$) & $\\\\approx$0.5 secs & $\\\\approx$ 7 mins \\\\& 36 secs \\\\\\\\ \
+\\n        \\\\bottomrule\\n    \\\\end{tabular}%\\n\\n    \
+\\\\end{threeparttable}\\n}\\n\\n\\n\\\\end{table}%\\n\\n\\n\"\>"}, {14,
+  "14"->"\<\"{\\\\adaicl Ablation Studies} \
+\\\\label{app:Abla-D}\\n\\n\\n\\\\subsection{Graph Ablation Studies} \
+\\\\label{app:graph}\\n\\\\begin{table}[h]\\n\\\\centering\\n\\\\caption{\
+Graph ablation study using GPT-Neo based on hyper-parameters $m$, which \
+controls the number of graph neighbors, and $l$, which controls whether we \
+consider 1-hop or 2-hop sets. The value combinations of $m$ and $l$ are \
+adjusted via~\\\\Eqref{eq:heuristic}.}\\n\\\\label{tab:graph-abla}%\\n\\\\\
+resizebox{0.6\\\\linewidth}{!}{\\n\\\\begin{threeparttable}\\n    \
+\\\\begin{tabular}{l|ccc}\\n        \\\\toprule\\n        & AGNews & SST2 & \
+Amazon \\\\\\\\\\n        \\\\midrule\\n        Vote$k$ & $62.77_{\\\\pm \
+4.82}$ & $73.69_{\\\\pm 9.05}$ &  $75.13_{\\\\pm 0.98}$ \\\\\\\\ \\n        \
+\\\\hline\\n        \\\\adaicl \\\\\\\\\\n        \\\\; $m=15, l=1$ & \
+$68.61_{\\\\pm 1.02}$ & $79.42_{\\\\pm 1.28}$ & $77.34_{\\\\pm 2.73}$ \
+\\\\\\\\\\n        \\\\; $m=25, l=1$ & $68.74_{\\\\pm 3.59}$ & $77.60_{\\\\pm \
+4.20}$& $76.95_{\\\\pm 3.86}$\\\\\\\\\\n        *$m=5, l=2$ & $70.95_{\\\\pm \
+1.87}$ & $79.68_{\\\\pm 1.77}$ & $77.73_{\\\\pm 2.23}$\\\\\\\\\\n        \
+\\\\; $m=7, l=2$ & $69.13_{\\\\pm 1.39}$ & $78.12_{\\\\pm 2.61}$ & $74.99_{\\\
+\\pm 0.84}$ \\\\\\\\\\n        \\\\hline\\n       \\\\adaiclp ($T=2$) \
+\\\\\\\\\\n       *$m=15, l=1$ & $69.39_{\\\\pm 1.35}$ & $79.03_{\\\\pm \
+2.47}$ & $77.08_{\\\\pm 1.50}$ \\\\\\\\\\n       \\\\; $m=25, l=1$ & $68.87_{\
+\\\\pm 3.26}$ & $77.73_{\\\\pm 2.22}$& $73.17_{\\\\pm 2.59}$\\\\\\\\\\n       \
+ \\\\; $m=5, l=2$ & $70.43_{\\\\pm 1.60}$ & $77.73_{\\\\pm 1.15}$ & \
+$76.43_{\\\\pm 2.55}$\\\\\\\\\\n        \\\\; $m=7, l=2$ & $70.60_{\\\\pm \
+2.89}$ & $76.95_{\\\\pm 4.69}$ & $77.21_{\\\\pm 2.12}$ \\\\\\\\\\n       \\n  \
+      \\\\bottomrule\\n    \\\\end{tabular}%\\n    \\\\begin{tablenotes}\\n   \
+     \\\\item *Denotes the default value.\\n    \\\\end{tablenotes}\\n\\n    \
+\\\\end{threeparttable}\\n}\\n\\n\\n\\\\end{table}%\\n\\nTable~\\\\ref{tab:\
+graph-abla} shows an ablation study on our proposed heuristic rule \
+of~\\\\Eqref{eq:heuristic}. We select $m$ such that it lies near the \
+boundaries of ~\\\\Eqref{eq:heuristic}, depending whether we choose $l=1$ hop \
+sets or $l=2$ hop sets. As Table~\\\\ref{tab:graph-abla} shows, our heuristic \
+rule is robust and achieves good results with four different combinations. In \
+some cases, having smaller values of $m$ leads to slightly better results as \
+it excludes neighbors with less semantic similarity. \
+\\n\\n\\\\begin{table}[h]\\n\\\\centering\\n\\\\caption{Graph ablation study \
+for \\\\adaicl using GPT-J with different graph construction approaches. }\\n\
+\\\\label{tab:graph-abla2}%\\n\\\\resizebox{0.9\\\\linewidth}{!}{\\n\\\\begin{\
+threeparttable}\\n    \\\\begin{tabular}{l|ccccccc}\\n        \\\\toprule\\n  \
+      & AGNews & TREC & SST2 & Amazon & RTE & MRPC & MNLI \\\\\\\\\\n        \
+\\\\midrule\\n        $m$-nn graph & $77.08_{\\\\pm 1.11}$ & $53.38_{\\\\pm  \
+5.10}$ & $84.24 _{\\\\pm 1.32}$ & $92.45_{\\\\pm 1.50}$ & $56.90_{\\\\pm  \
+1.75}$ & $70.17_{\\\\pm 1.72}$ & $40.36_{\\\\pm 1.75}$ \\\\\\\\\\n        $\\\
+\\delta$-graph & $76.17_{\\\\pm 3.45}$ & $50.51_{\\\\pm 4.65}$ & $ \
+81.90_{\\\\pm 2.48}$ & $88.80_{\\\\pm 1.57}$ & $56.63_{\\\\pm 3.23}$ & $ \
+68.75_{\\\\pm 1.93}$ & $40.62_{\\\\pm 2.08}$ \\\\\\\\\\n        \\n        \\\
+\\bottomrule\\n    \\\\end{tabular}%\\n\\n    \
+\\\\end{threeparttable}\\n}\\n\\n\\n\\\\end{table}%\\n\\nFurthermore, we also \
+experiment with using a threshold-based graph ($\\\\delta$-graph) instead of \
+the $m$-nn graph. To determine threshold $\\\\delta$, we compute the cosine \
+similarity between all nodes and set $\\\\delta$ such as each node has $m$ \
+neighbors \\\\emph{on average} (at the $m$-nn graph each nodes has exactly \
+$m$ neighbors). As Table~\\\\ref{tab:graph-abla2} shows, using the \
+$\\\\delta$-graph performs slightly worse than the $m$-nn graph. We \
+hypothesize that using the $\\\\delta$-graph gives more importance on the \
+semantics of the train distribution (as $\\\\delta$ value is computed based \
+on the similarity scores between all train examples), which may not always \
+generalize well to the test distribution.  \\n\\n\\\\subsection{Uncertainty \
+Threshold} \
+\\\\label{app:threshold}\\n\\n\\\\begin{table}[h]\\n\\\\centering\\n\\\\\
+caption{Ablation study using GPT-Neo based on hyper-parameter $\\\\theta$, \
+which controls the number of the examples that are considered as hard \
+ones.}\\n\\\\label{tab:thres-abla}%\\n\\\\resizebox{0.6\\\\linewidth}{!}{\\n\\\
+\\begin{threeparttable}\\n    \\\\begin{tabular}{l|ccc}\\n        \\\\toprule\
+\\n        & TREC & SST2 & Amazon \\\\\\\\\\n        \\\\midrule\\n        \
+Vote$k$ & $53.12_{\\\\pm 4.07}$ & $73.69_{\\\\pm 9.05}$ &  $75.13_{\\\\pm \
+0.98}$ \\\\\\\\ \\n        \\\\hline\\n        \\\\adaiclp ($\\\\theta=0.5$) \
+& $59.89_{\\\\pm 2.07}$ & $79.03_{\\\\pm 2.47}$ & $77.08_{\\\\pm 1.50}$ \
+\\\\\\\\\\n        \\\\adaiclp ($\\\\theta=0.33$) & $60.28_{\\\\pm 3.13}$ & \
+$78.77_{\\\\pm 2.59}$ & $\\t78.90_{\\\\pm 1.14}$ \\\\\\\\\\n        \\n       \
+ \\\\bottomrule\\n    \\\\end{tabular}%\\n\\n    \
+\\\\end{threeparttable}\\n}\\n\\n\\n\\\\end{table}%\\n\\nBy default, we \
+consider 50\\\\% ($\\\\theta=0.5$) of the examples with the lowest confidence \
+as hard examples. Table~\\\\ref{tab:thres-abla} shows results when we focus \
+on harder examples by setting $\\\\theta=0.33$ for \\\\adaiclp. \
+Interestingly, \\\\adaiclp's performance can be further boosted with careful \
+tuning of the uncertainty threshold. Thus, \\\\emph{automatically} \
+determining which examples are considered as hard examples for the models \
+seems a promising research direction.  \\n\\n\\n\\n\\n\\n\\\\begin{figure}[h]\
+\\n  \\\\centering\\n  \\\\begin{subfigure}[b]{.8\\\\linewidth}\\n  \
+\\\\includegraphics[width=1.0\\\\linewidth]{figs/embedding_plots/mosaic_\
+agnews.pdf}\\n    \\\\caption{5-shot ICL by \\\\adaicl selection for AGNews \
+with Mosaic.}\\n    \\\\vspace{0.1in}\\n  \\\\end{subfigure}\\n  \
+\\\\begin{subfigure}[b]{.8\\\\linewidth}\\n  \
+\\\\includegraphics[width=1.0\\\\linewidth]{figs/embedding_plots/gpt_agnews.\
+pdf}\\n    \\\\caption{5-shot ICL by \\\\adaicl selection for AGNews with \
+GPT-J.}\\n  \\\\end{subfigure}\\n  \\n  \
+\\\\begin{subfigure}[b]{.8\\\\linewidth}\\n  \
+\\\\includegraphics[width=1.0\\\\linewidth]{figs/embedding_plots/mosaic_sst2.\
+pdf}\\n    \\\\caption{5-shot ICL by \\\\adaicl selection for SST2 with \
+Mosaic.}\\n  \\\\end{subfigure}\\n  \
+\\\\begin{subfigure}[b]{.8\\\\linewidth}\\n  \
+\\\\includegraphics[width=1.0\\\\linewidth]{figs/embedding_plots/gpt_sst2.pdf}\
+\\n    \\\\caption{5-shot ICL by \\\\adaicl selection for SST2 with \
+GPT-J.}\\n  \\\\end{subfigure}\\n  \\\\caption{ Visualization of the SBERT \
+space (after PCA) and of the examples selected for annotation. The two axes \
+represent the two most important PCA components, which is performed over the \
+SBERT embeddings of the examples. The hue color (green to red) represents the \
+model's uncertainty (confident to uncertain) for each example. The selected \
+examples for annotation are marked with the blue `X' symbol (better viewed \
+with zooming). \\n  }\\n    \\\\label{fig:emb_plots}\\n\\\\end{figure} \\n\\n\
+\\n\"\>"}, {15,
+  "15"->"\<\"{Visualization} \\\\label{app:visual}\\nWe illustrate the \
+selection process of \\\\adaicl in~\\\\Figref{fig:emb_plots}. Initially, the \
+LLMs perform 0-shot ICL but do not make confident predictions (as the hue \
+color,  that represents the model's uncertainty for each example, indicates). \
+Note that different LLMs may consider different examples as hard or easy \
+ones. Then, \\\\adaicl selects 5 representative for 5-shot ICL, which \
+improves the LLMs' understanding of the task and reduces its uncertainty (we \
+observe fewer red nodes and more nodes with greener color). \
+\\n\\n\\n\\n\"\>"}, {16,
+  "16"->"\<\"{\\\\adaicl Limitations}\\nWe list some of our assumptions that \
+may limit \\\\adaicl if they are not satisfied. First, we assume that we can \
+access the output logits/probabilities from the LLM in order to evaluate its \
+uncertainty; this might not be always be feasible. Second, \\\\adaicl relies \
+on embedding methods to determine semantic diversity. While \\\\adaicl is \
+shown to be robust to different methods, it can still suffer if the semantic \
+space of the test is wildly different from the annotation pool space. \
+Finally, the graph/set construction is a heuristic approach and does not \
+account for cases where adversarial examples are injected into the pool in \
+order to degrade performance.\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n  \
+\\n\\\\end{document}\"\>"}}, 1,
+  ImageSize->Automatic]], "Output",
+ CellChangeTimes->{{3.9304161044976788`*^9, 3.930416113874117*^9}, 
+   3.93041619381386*^9, 3.9304318405737457`*^9, 3.931148415465191*^9, {
+   3.9311485008769827`*^9, 3.931148518739202*^9}, 4.0065742546298428`*^9, 
+   4.006574346011077*^9, {4.006574383370084*^9, 4.006574417607335*^9}, {
+   4.006574484507992*^9, 4.006574488704129*^9}},
+ CellLabel->"Out[195]=",
+ CellID->132079917,ExpressionUUID->"c3436e7e-d025-4803-a366-058224d1e987"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "More Examples",
+ Cell[BoxData[
+  TemplateBox[{"MoreExamples", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Extended examples in standardized sections.", "MoreInfoText"], 
+       BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "4539bc0e-3dec-4036-ba1a-0e3e5b4c05d4"]
+}], "ExtendedExamplesSection",
+ CellTags->"ExtendedExamples",
+ CellID->801822652,ExpressionUUID->"98f13c8b-562d-4ccb-834b-eafa2bb44235"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Scope", "ExampleSection",ExpressionUUID->
+   "aaf9aa63-b51e-49f4-adc7-cd18bd634ed3"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->773427239,ExpressionUUID->"10547da3-fafb-48be-9595-e01a98c61532"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Generalizations & Extensions", "ExampleSection",ExpressionUUID->
+   "ec7da7ee-2ac2-4b91-a9b6-bd831baeea94"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->273090582,ExpressionUUID->"264d4ae8-9182-4b94-8a3b-4f97e41960c9"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Options", "ExampleSection",ExpressionUUID->
+   "f1ed2a51-82b1-4667-9f5f-38e887e2aefb"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->660858035,ExpressionUUID->"ff64f556-bb1f-4e96-959f-bc4e3b279c26"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "XXXX", "ExampleSubsection",ExpressionUUID->
+   "65172621-e2ae-4b5c-8482-258fe0fbd283"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->255571961,ExpressionUUID->"039901c8-4fbe-41d0-99ab-745aff856226"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "XXXX", "ExampleSubsection",ExpressionUUID->
+   "4af3bea8-6f90-4e00-8400-1fe75cbca4c5"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->430654527,ExpressionUUID->"65da616f-1b39-44f3-97f2-10e81c75a171"]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Applications", "ExampleSection",ExpressionUUID->
+   "e2a21b10-2143-4952-a7e8-d60e50c7d456"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->990744899,ExpressionUUID->"5ffdb3a1-ce70-4fbe-b021-37a599bed5e2"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Properties & Relations", "ExampleSection",ExpressionUUID->
+   "864929dc-7ed6-4af9-863a-1550e36ebdc1"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->2008802302,ExpressionUUID->"51632c52-6e31-4e3e-9543-757a34e55851"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Possible Issues", "ExampleSection",ExpressionUUID->
+   "9a5f8968-4534-479c-9f86-d9e74cbd559a"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1349875227,ExpressionUUID->"5dce57fb-55a1-4ccb-9817-3cd462c92fb7"],
+
+Cell["\<\
+Notice: to improve in later paclet versions, because it does not always work.\
+\
+\>", "Notes",
+ CellChangeTimes->{3.931148877847219*^9},
+ CellID->716965354,ExpressionUUID->"d67ba1b3-e56a-46af-bdd2-d2f04e90f1e1"]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Interactive Examples", "ExampleSection",ExpressionUUID->
+   "ce0d20b0-9cd4-4779-a05c-f7283d823c76"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1335693281,ExpressionUUID->"2751f3c5-0a16-41c8-a59d-cb68b4e10826"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Neat Examples", "ExampleSection",ExpressionUUID->
+   "776dcb30-2360-42f7-9692-9f5a0835c0f1"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1350411676,ExpressionUUID->"8fcaa400-d960-473e-b611-b26b6c91f5ba"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Metadata", "MetadataSection",
+ CellID->1761857036,ExpressionUUID->"7815a59c-8bec-4e0f-994e-d81e976cd580"],
+
+Cell[TextData[{
+ "New in: ",
+ Cell["XX", "HistoryData",
+  CellTags->"New",ExpressionUUID->"573d3817-835f-4aaf-89ba-3a75e957e79c"],
+ " | Modified in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Modified",ExpressionUUID->"79607ca7-ea80-490c-b101-2fea66538b78"],
+ " | Obsolete in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Obsolete",ExpressionUUID->
+  "dd179641-f4ad-4b34-af74-dd4fa903ef7e"]
+}], "History",
+ CellID->2026679216,ExpressionUUID->"a380ea8a-e265-4008-9d64-b80490d6a4f9"],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Categorization",
+ Cell[BoxData[
+  TemplateBox[{"Metadata", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Metadata such as page URI, context, and type of documentation page.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "4ffff931-f66a-43f3-86ea-a1346f29f8a6"]
+}], "CategorizationSection",
+ CellID->1159458245,ExpressionUUID->"975797dd-885e-4ff8-af85-ccc0200a2e5f"],
+
+Cell["Symbol", "Categorization",
+ CellLabel->"Entity Type",
+ CellID->748110837,ExpressionUUID->"1fe0079c-c0f6-4894-976e-32206e88e2ad"],
+
+Cell["DanieleGregori/ArXivExplore", "Categorization",
+ CellLabel->"Paclet Name",
+ CellID->391223460,ExpressionUUID->"a934d11b-124a-4822-8faa-1ad7cc9e9362"],
+
+Cell["DanieleGregori`ArXivExplore`", "Categorization",
+ CellLabel->"Context",
+ CellID->1845248753,ExpressionUUID->"2e7a619a-7a63-4863-8836-6a086a872f90"],
+
+Cell["DanieleGregori/ArXivExplore/ref/ArXivTeXSections", "Categorization",
+ CellLabel->"URI",
+ CellID->1284445344,ExpressionUUID->"7e188608-3999-412a-b586-b5dcc3855922"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Keywords", "KeywordsSection",
+ CellID->179126048,ExpressionUUID->"484a8239-0293-404e-8665-e797bc6deb8a"],
+
+Cell["XXXX", "Keywords",
+ CellID->1946899289,ExpressionUUID->"50e72976-b3f6-4f4a-91ef-5a522ddbea43"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Syntax Templates", "TemplatesSection",
+ CellID->328020884,ExpressionUUID->"a9f9eb36-b105-48b6-8868-053a0c5100bf"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Additional Function Template",
+ CellID->456475539,ExpressionUUID->"dd8b5567-de4a-4c6d-ac5e-1d367436aba9"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Arguments Pattern",
+ CellID->1172796889,ExpressionUUID->"cc242d6c-8b37-4bee-94f7-cbed53ad0110"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Local Variables",
+ CellID->1592401257,ExpressionUUID->"87cb8569-a46c-4a76-9ffa-22b4f3c01804"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Color Equal Signs",
+ CellID->1546717485,ExpressionUUID->"040067c3-e8c8-47d7-9f1b-e3cacfa6f562"]
+}, Closed]]
+}, Open  ]]
+},
+WindowSize->{700, 770},
+WindowMargins->{{Automatic, 205}, {Automatic, 35}},
+TaggingRules-><|"Paclet" -> "DanieleGregori/ArXivExplore"|>,
+CellContext->"Global`",
+FrontEndVersion->"15.0 for Mac OS X x86 (64-bit) (July 2, 2026)",
+StyleDefinitions->FrontEnd`FileName[{"Wolfram"}, "FunctionPageStylesExt.nb", 
+  CharacterEncoding -> "UTF-8"],
+ExpressionUUID->"822ce435-c70a-46e3-b6a4-2c08813c64f2"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{
+ "ExtendedExamples"->{
+  Cell[115145, 1726, 487, 13, 56, "ExtendedExamplesSection",ExpressionUUID->"98f13c8b-562d-4ccb-834b-eafa2bb44235",
+   CellTags->"ExtendedExamples",
+   CellID->801822652]}
+ }
+*)
+(*CellTagsIndex
+CellTagsIndex->{
+ {"ExtendedExamples", 121742, 1924}
+ }
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 114, 1, 72, "ObjectName",ExpressionUUID->"a5be542e-9801-4d1f-b95a-d9abe8fa210f",
+ CellID->1133709796],
+Cell[693, 25, 954, 25, 76, "Usage",ExpressionUUID->"2cd37853-8f3e-43a4-9b6c-a602dd718af4",
+ CellID->1785625188]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1684, 55, 459, 13, 38, "SeeAlsoSection",ExpressionUUID->"364cff40-436f-4dcd-b8f4-c57165c343d6",
+ CellID->1465110823],
+Cell[2146, 70, 1654, 42, 21, "SeeAlso",ExpressionUUID->"5057eaa2-71a6-4ff7-bf0b-c06485dbb5e8",
+ CellID->1070105659]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3837, 117, 434, 12, 39, "TechNotesSection",ExpressionUUID->"cf8f97d6-8435-472d-9ba2-0ede7f06987c",
+ CellID->90267188],
+Cell[4274, 131, 100, 1, 17, "Tutorials",ExpressionUUID->"353b3a31-5274-465e-9196-d93f50c70d3d",
+ CellID->997173934]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4411, 137, 117, 1, 37, "MoreAboutSection",ExpressionUUID->"30d2ba0e-1ace-49ca-8aa3-b003caa8b5b1",
+ CellID->539927550],
+Cell[4531, 140, 101, 1, 17, "MoreAbout",ExpressionUUID->"0a1806b2-0570-4b75-aea8-38b5f80fbc25",
+ CellID->1443924275]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4669, 146, 473, 13, 38, "RelatedLinksSection",ExpressionUUID->"86ec46df-82ad-4af7-b638-2ea3d6bf639c",
+ CellID->1470078825],
+Cell[5145, 161, 103, 1, 17, "RelatedLinks",ExpressionUUID->"ba283bff-2737-4f67-ae58-d3a369377f6b",
+ CellID->815453040]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5285, 167, 529, 14, 68, "ExamplesInitializationSection",ExpressionUUID->"835ed685-f837-4189-b8e2-4ba21092505d",
+ CellID->78608126],
+Cell[5817, 183, 187, 3, 46, "ExampleInitialization",ExpressionUUID->"1571d95b-2ea5-41cc-aa8d-e4d9312430c9",
+ CellID->464330777]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6041, 191, 441, 12, 70, "PrimaryExamplesSection",ExpressionUUID->"b3b9ebd4-bfca-4fab-bde4-5742cec86fd9",
+ CellID->51795841],
+Cell[CellGroupData[{
+Cell[6507, 207, 589, 14, 44, "Input",ExpressionUUID->"58df7bb6-7b10-4f2e-9ba0-f303662d0a9d",
+ CellID->2057254462],
+Cell[7099, 223, 160, 2, 21, "Echo",ExpressionUUID->"1ee1c99f-66b9-46ba-b557-c66f4d775ca8",
+ CellID->829627057],
+Cell[7262, 227, 107834, 1493, 629, "Output",ExpressionUUID->"c3436e7e-d025-4803-a366-058224d1e987",
+ CellID->132079917]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[115145, 1726, 487, 13, 56, "ExtendedExamplesSection",ExpressionUUID->"98f13c8b-562d-4ccb-834b-eafa2bb44235",
+ CellTags->"ExtendedExamples",
+ CellID->801822652],
+Cell[115635, 1741, 241, 5, 32, "ExampleSection",ExpressionUUID->"10547da3-fafb-48be-9595-e01a98c61532",
+ CellID->773427239],
+Cell[115879, 1748, 264, 5, 20, "ExampleSection",ExpressionUUID->"264d4ae8-9182-4b94-8a3b-4f97e41960c9",
+ CellID->273090582],
+Cell[CellGroupData[{
+Cell[116168, 1757, 243, 5, 20, "ExampleSection",ExpressionUUID->"ff64f556-bb1f-4e96-959f-bc4e3b279c26",
+ CellID->660858035],
+Cell[116414, 1764, 246, 5, 23, "ExampleSubsection",ExpressionUUID->"039901c8-4fbe-41d0-99ab-745aff856226",
+ CellID->255571961],
+Cell[116663, 1771, 246, 5, 19, "ExampleSubsection",ExpressionUUID->"65da616f-1b39-44f3-97f2-10e81c75a171",
+ CellID->430654527]
+}, Open  ]],
+Cell[116924, 1779, 248, 5, 32, "ExampleSection",ExpressionUUID->"5ffdb3a1-ce70-4fbe-b021-37a599bed5e2",
+ CellID->990744899],
+Cell[117175, 1786, 259, 5, 20, "ExampleSection",ExpressionUUID->"51632c52-6e31-4e3e-9543-757a34e55851",
+ CellID->2008802302],
+Cell[CellGroupData[{
+Cell[117459, 1795, 252, 5, 20, "ExampleSection",ExpressionUUID->"5dce57fb-55a1-4ccb-9817-3cd462c92fb7",
+ CellID->1349875227],
+Cell[117714, 1802, 221, 5, 26, "Notes",ExpressionUUID->"d67ba1b3-e56a-46af-bdd2-d2f04e90f1e1",
+ CellID->716965354]
+}, Open  ]],
+Cell[117950, 1810, 257, 5, 32, "ExampleSection",ExpressionUUID->"2751f3c5-0a16-41c8-a59d-cb68b4e10826",
+ CellID->1335693281],
+Cell[118210, 1817, 250, 5, 20, "ExampleSection",ExpressionUUID->"8fcaa400-d960-473e-b611-b26b6c91f5ba",
+ CellID->1350411676]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[118497, 1827, 111, 1, 71, "MetadataSection",ExpressionUUID->"7815a59c-8bec-4e0f-994e-d81e976cd580",
+ CellID->1761857036],
+Cell[118611, 1830, 477, 12, 25, "History",ExpressionUUID->"a380ea8a-e265-4008-9d64-b80490d6a4f9",
+ CellID->2026679216],
+Cell[CellGroupData[{
+Cell[119113, 1846, 485, 13, 20, "CategorizationSection",ExpressionUUID->"975797dd-885e-4ff8-af85-ccc0200a2e5f",
+ CellID->1159458245],
+Cell[119601, 1861, 134, 2, 70, "Categorization",ExpressionUUID->"1fe0079c-c0f6-4894-976e-32206e88e2ad",
+ CellID->748110837],
+Cell[119738, 1865, 155, 2, 70, "Categorization",ExpressionUUID->"a934d11b-124a-4822-8faa-1ad7cc9e9362",
+ CellID->391223460],
+Cell[119896, 1869, 153, 2, 70, "Categorization",ExpressionUUID->"2e7a619a-7a63-4863-8836-6a086a872f90",
+ CellID->1845248753],
+Cell[120052, 1873, 169, 2, 70, "Categorization",ExpressionUUID->"7e188608-3999-412a-b586-b5dcc3855922",
+ CellID->1284445344]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[120258, 1880, 110, 1, 20, "KeywordsSection",ExpressionUUID->"484a8239-0293-404e-8665-e797bc6deb8a",
+ CellID->179126048],
+Cell[120371, 1883, 100, 1, 70, "Keywords",ExpressionUUID->"50e72976-b3f6-4f4a-91ef-5a522ddbea43",
+ CellID->1946899289]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[120508, 1889, 119, 1, 20, "TemplatesSection",ExpressionUUID->"a9f9eb36-b105-48b6-8868-053a0c5100bf",
+ CellID->328020884],
+Cell[120630, 1892, 148, 2, 70, "Template",ExpressionUUID->"dd8b5567-de4a-4c6d-ac5e-1d367436aba9",
+ CellID->456475539],
+Cell[120781, 1896, 138, 2, 70, "Template",ExpressionUUID->"cc242d6c-8b37-4bee-94f7-cbed53ad0110",
+ CellID->1172796889],
+Cell[120922, 1900, 136, 2, 70, "Template",ExpressionUUID->"87cb8569-a46c-4a76-9ffa-22b4f3c01804",
+ CellID->1592401257],
+Cell[121061, 1904, 138, 2, 70, "Template",ExpressionUUID->"040067c3-e8c8-47d7-9f1b-e3cacfa6f562",
+ CellID->1546717485]
+}, Closed]]
+}, Open  ]]
+}
+]
+*)
+

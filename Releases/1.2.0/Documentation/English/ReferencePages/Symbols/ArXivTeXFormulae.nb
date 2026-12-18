@@ -1,0 +1,1438 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     73903,       1430]
+NotebookOptionsPosition[     66511,       1270]
+NotebookOutlinePosition[     67297,       1296]
+CellTagsIndexPosition[     67217,       1291]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["ArXivTeXFormulae", "ObjectName",
+ CellID->160370975,ExpressionUUID->"135f25df-deca-4d6a-aafd-9ca64f27598a"],
+
+Cell[TextData[{
+ Cell["   ", "ModInfo",ExpressionUUID->"716da83e-7538-4710-b80d-9eed3310e2ea"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivTeXFormulae",
+    BaseStyle->"Link",
+    ButtonData->"paclet:DanieleGregoriArXivExplore/ref/ArXivTeXFormulae"], 
+   "[", 
+   StyleBox["id", "TI"], "]"}]], "InlineFormula",ExpressionUUID->
+  "ebf9ac38-7c4c-4f08-b633-e4e700109ad5"],
+ "\[LineSeparator]scrapes from the ",
+ Cell[BoxData[
+  FormBox[
+   StyleBox[
+    RowBox[{"T", 
+     AdjustmentBox["E",
+      BoxBaselineShift->0.5,
+      BoxMargins->{{-0.3, 0}, {0, 0}}], "X"}],
+    SingleLetterItalics->False], TraditionalForm]],ExpressionUUID->
+  "6420d4e8-9008-4201-a938-c617304b6a5f"],
+ " source of a given article id  all formulae and returns an association with \
+each type; \n",
+ Cell["   ", "ModInfo",ExpressionUUID->"ff2f66b5-afc4-4cec-b753-84209a9ad967"],
+ Cell[BoxData[
+  RowBox[{
+   ButtonBox["ArXivTeXFormulae",
+    BaseStyle->"Link",
+    ButtonData->"paclet:DanieleGregoriArXivExplore/ref/ArXivTeXFormulae"], 
+   "[", 
+   RowBox[{
+    StyleBox["tex", "TI"], ",", 
+    StyleBox["wordeq", "TI"]}], "]"}]], "InlineFormula",ExpressionUUID->
+  "ad0b5d5a-1dbb-407c-b1dd-682656ad6366"],
+ "\[LineSeparator]scrapes from the ",
+ Cell[BoxData[
+  FormBox[
+   StyleBox[
+    RowBox[{"T", 
+     AdjustmentBox["E",
+      BoxBaselineShift->0.5,
+      BoxMargins->{{-0.3, 0}, {0, 0}}], "X"}],
+    SingleLetterItalics->False], TraditionalForm]],ExpressionUUID->
+  "0afcddd8-7c12-490a-9879-0f0d70a49671"],
+ " source of a given article id the formulae only of a given type 'wordeq'."
+}], "Usage",
+ CellChangeTimes->{{3.9311486476096983`*^9, 3.931148647658087*^9}, {
+  3.931148882026219*^9, 3.931148914224478*^9}},
+ CellID->262999840,ExpressionUUID->"9f594606-45a1-43bc-a498-d5999287b224"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "See Also",
+ Cell[BoxData[
+  TemplateBox[{"SeeAlso", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related reference (function) pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "e4f07392-c8e0-4ea7-9bdb-9f029f4a22f4"]
+}], "SeeAlsoSection",
+ CellID->505961361,ExpressionUUID->"3347e7c7-6c1a-4641-96f3-51b81a0e911b"],
+
+Cell[TextData[{
+ Cell[BoxData[
+  TagBox[
+   FrameBox["\<\"XXXX\"\>"],
+   "FunctionPlaceholder"]], "InlineSeeAlsoFunction",
+  TaggingRules->{"PageType" -> "Function"},ExpressionUUID->
+  "e11c3393-44a3-44a1-8fdf-2233b4eef4c0"],
+ Cell[BoxData[
+  RowBox[{
+  Cell[TextData[StyleBox[
+   " \[FilledVerySmallSquare] ", "InlineSeparator"]],ExpressionUUID->
+    "7b838d59-b091-425d-8e3f-b02aa241bd7e"], 
+   DynamicModuleBox[{$CellContext`nbobj$$ = NotebookObject[
+    "855ca4c0-1c71-479e-a77a-8e4d83afcf24", 
+     "ea72a6f1-a179-4c9c-82f2-1b82c23145c5"], $CellContext`cellobj$$ = 
+    CellObject[
+    "c08f36e7-667d-4048-af78-64e85c241586", 
+     "a1e76b73-713d-49b9-ab42-1918b2d77bfb"]}, 
+    TemplateBox[{
+      GraphicsBox[{{
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         CircleBox[{0, 0}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{0, 0.62}, {0, -0.62}}]}, {
+         Thickness[0.06], 
+         StrokeForm[
+          Hue[0.4167, 0.406, 0.502]], 
+         LineBox[{{-0.62, 0}, {0.62, 0}}]}}, 
+       ImagePadding -> {{1., 1.}, {2.4, 1.}}, ImageSize -> 16, 
+       PlotRange -> {{-1.06, 1.06}, {-1.06, 1.06}}, 
+       BaselinePosition -> (Center -> 
+        Center)], $CellContext`nbobj$$, $CellContext`cellobj$$},
+     "InlineListingAddButton"],
+    Initialization:>($CellContext`nbobj$$ = 
+      EvaluationNotebook[]; $CellContext`cellobj$$ = EvaluationCell[])]}]], 
+  "InlineListingAddButton",ExpressionUUID->
+  "c08f36e7-667d-4048-af78-64e85c241586"]
+}], "SeeAlso",
+ CellID->1804835854,ExpressionUUID->"5faf38ef-5eac-4df5-a5e1-0e0a9aa1c986"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Tech Notes",
+ Cell[BoxData[
+  TemplateBox[{"TechNotes", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Insert links to related tech notes.", "MoreInfoText"], BaseStyle -> 
+       "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "66975f52-bee4-4ed5-91e9-1b602edcbc27"]
+}], "TechNotesSection",
+ CellID->669684303,ExpressionUUID->"09cd9944-e5fe-4326-812d-641d0abc7054"],
+
+Cell["XXXX", "Tutorials",
+ CellID->422286594,ExpressionUUID->"9ea14ae2-1005-4baf-bd7b-67c41106e3c8"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Related Guides", "MoreAboutSection",
+ CellID->2084815670,ExpressionUUID->"c316e1b4-6c6a-4bb9-a183-7a46095b7cdd"],
+
+Cell["XXXX", "MoreAbout",
+ CellID->1153781238,ExpressionUUID->"4907e433-6b99-49af-8de7-127325dd1bd0"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Related Links",
+ Cell[BoxData[
+  TemplateBox[{"RelatedLinks", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Insert links to any related page, including web pages.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "35b95006-2330-4e39-a0a3-ebe12fe64ee3"]
+}], "RelatedLinksSection",
+ CellID->1971418303,ExpressionUUID->"88d97218-4e9a-48db-934a-3316e956eaff"],
+
+Cell["XXXX", "RelatedLinks",
+ CellID->102228958,ExpressionUUID->"c57cb92b-01ba-458f-85ce-11b99ae46eb0"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Examples Initialization",
+ Cell[BoxData[
+  TemplateBox[{"ExamplesInitialization", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Input that is to be evaluated before any examples are run, e.g. \
+Needs[\[Ellipsis]].", "MoreInfoText"], BaseStyle -> "IFrameBox"]], 
+     "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "ea193160-254e-446f-b527-6420840c5a26"]
+}], "ExamplesInitializationSection",
+ CellID->175179506,ExpressionUUID->"97136e51-208d-4ff1-bea2-f5261faa4f39"],
+
+Cell[BoxData[
+ RowBox[{"Needs", "[", "\"\<DanieleGregori`ArXivExplore`\>\"", 
+  "]"}]], "ExampleInitialization",
+ CellID->41877305,ExpressionUUID->"10767136-e79e-4693-87e1-0f44a64ab107"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[GridBox[{
+    {
+     StyleBox[
+      RowBox[{"Basic", " ", "Examples"}], "PrimaryExamplesSection"], 
+     ButtonBox[
+      RowBox[{
+       RowBox[{"More", " ", "Examples"}], " ", "\[RightTriangle]"}],
+      BaseStyle->"ExtendedExamplesLink",
+      ButtonData:>"ExtendedExamples"]}
+   }],
+  $Line = 0; Null]], "PrimaryExamplesSection",
+ CellID->1604712566,ExpressionUUID->"35c1aa3f-6273-4a94-a5ab-64f530b5b0bd"],
+
+Cell["Scrape formulas of a specified type:", "ExampleText",
+ CellChangeTimes->{{4.006574862071763*^9, 4.006574868236208*^9}},
+ CellID->1309149258,ExpressionUUID->"16209a37-acdc-4711-8060-3ed5bf65dc35"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"ArXivTeXFormulae", "[", 
+   RowBox[{
+    RowBox[{"Echo", "@", 
+     RowBox[{"RandomChoice", "[", 
+      RowBox[{"ArXivIDs", "[", "\"\<hep-th\>\"", "]"}], "]"}]}], 
+    ",", "\"\<equation\>\""}], "]"}], "//", "TabView"}]], "Input",
+ CellChangeTimes->{{3.9311486528752317`*^9, 3.931148711405981*^9}, {
+  3.931149099151269*^9, 3.9311491014490643`*^9}},
+ CellLabel->"In[207]:=",
+ CellID->2023512899,ExpressionUUID->"4aa2d723-3b44-43b7-893a-2074dbba6463"],
+
+Cell[BoxData["\<\"hep-th/0409129\"\>"], "Echo",
+ CellChangeTimes->{4.00657472425114*^9},
+ CellID->1296265482,ExpressionUUID->"d4ef24e0-120c-4625-8d86-0e5874dd5342"],
+
+Cell[BoxData[
+ TabViewBox[{{1,
+  "1"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:220}\\n H_{2d} \
+\\\\psi_E(z_+,z_-)=0, \\\\qquad L \\\\psi_E(z_+,z_-)= E \\\\psi_E(z_+,z_-) \
+\\n\\\\end{equation}\"\>"}, {2,
+  "2"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:15}\\n   \
+S_\\\\ilx[X,\\\\phi] =\\\\frac{1}{2 \\\\pi} \\\\int d^2 z \
+\\\\left\\\\{\\\\partial X \\\\bar \\\\partial X\\n    +  \\\\partial \\\\phi \
+\\\\bar \\\\partial \\\\phi+ \\\\frac{2i}h\\\\phi -\\n    \\\\mu e^{i \
+\\\\phi}\\n  \\\\right\\\\}\\n\\\\end{equation}\"\>"}, {3,
+  "3"->"\<\"\\\\begin{equation}\\n  \\\\Psi_0(z_1,\\\\dots, \
+z_N)\\\\equiv\\\\langle z_1,\\\\dots , z_N|\\n  \
+0\\\\rangle=\\\\frac{1}{\\\\sqrt N!} \
+\\\\prod_{i<j}^{N}(z_j-z_i)^{\\\\beta}\\n  e^{-\\\\frac{\\\\beta}{2} \
+\\\\sum\\\\limits_{j=1}^N\\n    \
+|z_j|^2}\\n\\\\label{Laughlin}\\n\\\\end{equation}\"\>"}, {4,
+  "4"->"\<\"\\\\begin{equation}\\n  \\\\tau_N=\\\\int d^2 z_1 \\\\dots d^2 \
+z_N | \\\\Psi_0\\n  |^2\\n  \\\\label{ZN}\\n\\\\end{equation}\"\>"}, {5,
+  "5"->"\<\"\\\\begin{equation}\\n Z_N(\\\\beta)=\\\\int d^2 z_1 \\\\dots d^2 \
+z_N | \\\\Psi_0 |^2 = \\\\int_\\\\IC d^2 z_1\\n \\\\dots d^2 z_N\\\\, \\n \
+e^{-\\\\beta \\\\CE_c(z_1, \\\\dots , z_N) } \
+\\n\\\\label{PF}\\n\\\\end{equation}\"\>"}, {6,
+  "6"->"\<\"\\\\begin{equation}\\n\\\\CE_c(z_1, \\\\dots, \
+z_N)=-\\\\sum_{i<j}{2}\\\\ln| z_i-z_j |\\n+\\\\sum_{i=1}^N  | \
+z_i|^2\\n\\\\label{coulombH}\\n\\\\end{equation}\"\>"}, {7,
+  "7"->"\<\"\\\\begin{equation}\\n  \\\\Delta \\\\varphi = 4 \\\\pi e \
+\\\\rho(z, \\\\bar z)\\n  \\\\label{Poisson}\\n\\\\end{equation}\"\>"}, {8,
+  "8"->"\<\"\\\\begin{equation}\\n  \\\\rho_p(z, \\\\bar z)= \\\\mu e^{ \
+-\\\\beta \\\\,e  \\\\varphi(z,\\\\bz)}\\n  \
+\\\\label{Boltzmann}\\n\\\\end{equation}\"\>"}, {9,
+  "9"->"\<\"\\\\begin{equation}\\n\\\\Delta\\\\varphi = 4 \\\\pi e \
+\\\\left(\\\\mu e^{-\\\\beta e \\\\varphi(z,\\\\bz)}- \
+\\\\rho_0\\\\right)\\n\\\\label{Liouville}\\n\\\\end{equation}\"\>"}, {10,
+  "10"->"\<\"\\\\begin{equation}\\n  \\\\mu \\\\int d^2 z\\\\; e^{ \
+-\\\\beta\\\\,e \\\\varphi(z,\\\\bz)} = N\\n  \
+\\\\label{constraint}\\n\\\\end{equation}\"\>"}, {11,
+  "11"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:22}\\n  \\\\CZ(\\\\xi)  \
+\\\\equiv \\\\sum_{N=0}^\\\\infty \
+\\\\frac{\\\\xi^N}{N!}\\\\tau_N=\\\\sum_{N=0}^\\\\infty\\n  \
+\\\\frac{\\\\xi^N}{N!}Z_N(\\\\beta)=\\\\sum_{N=0}^\\\\infty \\n  \
+\\\\frac{\\\\xi^N}{N!} \\\\int d^2 z_1 \\\\dots d^2 z_N \
+|\\\\Psi_0(z_1,\\\\dots,z_N)|^2\\n\\\\end{equation}\"\>"}, {12,
+  "12"->"\<\"\\\\begin{equation}\\n  e^{-\\\\beta\\\\CE_c(z_1, \\\\dots, \
+z_N)} =\\\\left \\\\langle \\\\prod_{j=1}^N e^{i \\\\phi(z_j,\\n      \\\\bar \
+z_j)-\\\\beta | z_j|^2} \\\\right \\\\rangle_{S_0}\\n  \
+\\\\label{HFT}\\n\\\\end{equation}\"\>"}, {13,
+  "13"->"\<\"\\\\begin{equation}\\n  \\\\langle  \\\\dots \\\\rangle_{S_0} \
+=\\n  \\\\frac{1}{Z_{\\\\phi}} \\\\int \\\\mathcal D \\\\phi   \\\\dots  \
+e^{-S_0(\\\\phi)},\\\\qquad\\n  Z_\\\\phi = \\\\la \
+1\\\\ra_{S_0}\\n\\\\end{equation}\"\>"}, {14,
+  "14"->"\<\"\\\\begin{equation}\\n  S_0[\\\\phi]=\\n  \\\\frac{1}{2 \\\\pi \
+\\\\beta} \\\\int d^2 z\\n  \\\\,\\\\partial \\\\phi \\\\bar \\\\partial \
+\\\\phi\\n  \\\\label{S0}\\n\\\\end{equation}\"\>"}, {15,
+  "15"->"\<\"\\\\begin{equation}\\n  \\\\tau_N=\\\\int d^2\\n  z_1\\\\dots \
+d^2 z_N \\\\left \\\\langle \\\\prod_{j=1}^N e^{i \\\\phi(z_j, \\\\bar\\n     \
+ z_j)-\\\\beta | z_j|^2} \\\\right \\\\rangle_{S_0}\\n  \
+\\\\label{ZNFT}\\n\\\\end{equation}\"\>"}, {16,
+  "16"->"\<\"\\\\begin{equation}\\n  \\\\CZ(\\\\xi)=\\\\frac{1}{Z_{\\\\phi}} \
+\\\\sum_{N=0}^{\\\\infty} \\\\frac{\\\\xi^N}{N!}  \\\\int \\\\mathcal D\\n  \
+\\\\phi \\\\,e^{-S_0} \\\\left[\\\\int d^2 z\\\\, e^{i \\\\phi\\n      \
+-\\\\beta | z|^2 }\\\\right]^N \\\\label{Zsum}\\n\\\\end{equation}\"\>"}, {17,
+  "17"->"\<\"\\\\begin{equation}\\n\\\\CZ(\\\\xi) = \\\\frac{1}{Z_\\\\phi} \\\
+\\int \\\\mathcal D \\\\phi\\\\, e^{-S_{iL}[\\\\phi]},\\n\\\\label{Zint}\\n\\\
+\\end{equation}\"\>"}, {18,
+  "18"->"\<\"\\\\begin{equation}\\n  S_{\\\\il}[\\\\phi]= \\\\frac{1}{2 \
+\\\\pi \\\\beta} \\\\int d^2 z \\\\left[\\\\partial \\\\phi \\\\bar\\n    \
+\\\\partial \\\\phi -\\\\mu e^{i \\\\phi- {\\\\beta}|z|^2 }\\\\right] \
+\\\\label{SLi}\\n\\\\end{equation}\"\>"}, {19,
+  "19"->"\<\"\\\\begin{equation}\\n  \\\\mu = {2\\\\pi  \\\\xi\\\\beta}\\n \\\
+\\label{eq:26}\\n\\\\end{equation}\"\>"}, {20,
+  "20"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:37}\\n  S_L[\\\\phi] = \
+\\\\frac 1{8\\\\pi}\\\\int d^2 z\\\\,\\\\sqrt g\\\\left(\\\\p \\\\phi \\\\bar\
+\\\\p \\\\phi + R(g)\\n    \\\\phi +\\\\mu \
+e^\\\\phi\\\\right)\\n\\\\end{equation}\"\>"}, {21,
+  "21"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:28}\\n  \
+\\\\bra\\\\Psi\\\\rho(\\\\zeta)\\\\ket\\\\Psi= \\\\int d^2 z_{1} \\\\dots \\n \
+ d^2 z_N \\\\,|\\\\Psi(z_1, \\\\dots,  \
+z_N,\\\\,\\\\zeta)|^2\\n\\\\end{equation}\"\>"}, {22,
+  "22"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:46}\\n  \
+\\\\bra0\\\\rho(\\\\zeta)\\\\ket0= e^{-\\\\beta|\\\\zeta|^2}\\\\int d^2 z_{1} \
+\\\\dots \\n  d^2 z_N \
+\\\\,\\\\prod_{j=1}^N|\\\\zeta-z_j|^{2\\\\beta}|\\\\Psi_0(z_1, \\\\dots,  \
+z_N)|^2\\n\\\\end{equation}\"\>"}, {23,
+  "23"->"\<\"\\\\begin{equation}\\n  \\\\bra 0  \\\\no \\\\rho(z_1)\\\\dots \
+\\\\rho(z_n) \\\\no \\\\ket 0\\n  =\\\\frac{1}{\\\\CZ(\\\\mu)} \
+\\\\sum_{N=n}^{\\\\infty} \\\\frac{\\\\xi^N}{N!}\\\\frac{N!}{(N-n)!}\\n  \
+\\\\frac{1}{\\\\tau_N} \\\\int\\n  d^2 z_{n+1} \\\\dots d^2 z_N\\\\, \
+e^{-\\\\beta \\\\CE_c(z_1, \\\\dots, \
+z_N)}\\n\\\\label{eq:25}\\n\\\\end{equation}\"\>"}, {24,
+  "24"->"\<\"\\\\begin{equation}\\n  \\\\bra0 \\\\no \\\\rho(z_1)\\\\dots \
+\\\\rho(z_n) \\\\no\\\\ket0  =  \\\\xi^{n}\\\\left\\n    \\\\langle \
+\\\\prod_{j=1}^{n} e^{i\\\\phi(z_j, \\\\bar\\n      \
+z_j)-\\\\beta|z_j|^2}\\\\right\\\\rangle_{S_{\\\\il}}\\n  \
+\\\\label{denmatLio} \\n\\\\end{equation}\"\>"}, {25,
+  "25"->"\<\"\\\\begin{equation}\\n\\\\rho(z, \\\\bar z)=\\\\frac{\\\\mu}{2\\\
+\\pi\\\\beta} e^{i\\\\phi(z,\\\\bar z) -\\\\beta| \
+z|^2}\\n\\\\label{rhoLio}\\n\\\\end{equation}\"\>"}, {26,
+  "26"->"\<\"\\\\begin{equation}\\n  \\\\psi^+_{QM} (\\\\zeta) \
+\\\\Psi_0(z_1\\\\dots z_N)= \\\\Psi_0(z_1\\\\dots z_N,\\n  \
+\\\\zeta)=\\\\prod_{i=1}^N (z_i-\\\\zeta) \\n  \\\\Psi_0(z_1\\\\dots z_N)\\n  \
+\\\\label{eq:47}\\n\\\\end{equation}\"\>"}, {27,
+  "27"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:48}\\n  S_\\\\il[X,\\\\phi] \
+=\\\\frac{1}{2 \\\\pi} \\\\int d^2 z \\\\left\\\\{\\\\partial X \\\\bar \
+\\\\partial X\\n    +  \\\\partial \\\\phi \\\\bar \\\\partial \\\\phi-\\n    \
+\\\\mu e^{i \\\\phi -| z |^2}\\n  \\\\right\\\\}\\n\\\\end{equation}\"\>"}, {
+  28,"28"->"\<\"\\\\begin{equation}\\n  \
+\\\\widetilde\\\\psi^+_\\\\il(\\\\zeta)=\\\\exp\\\\left(\\\\frac {i\\n      \
+\\\\phi(\\\\zeta,\\\\bar\\\\zeta)+iX(\\\\zeta)-i\\\\bar \
+X(\\\\bar\\\\zeta)}2\\\\right) \\n  \
+\\\\label{eq:49}\\n\\\\end{equation}\"\>"}, {29,
+  "29"->"\<\"\\\\begin{equation}\\n  \\\\Psi_0(z_1,\\\\dots, \
+z_N)\\\\equiv\\\\langle z_1,\\\\dots , z_N|\\n  \
+0\\\\rangle=\\\\frac{1}{\\\\sqrt N!} \
+\\\\prod_{i<j}^{N}(z_j-z_i)^{\\\\beta}\\n  \
+\\\\label{hall}\\n\\\\end{equation}\"\>"}, {30,
+  "30"->"\<\"\\\\begin{equation}\\n  \\\\langle z_1, \\\\dots, z_N| \
+t_k\\\\rangle=\\\\Psi_0(z_1,\\\\dots,z_N)\\\\,\\\\prod_{i=1}^N\\n  \
+e^{\\\\beta\\\\omega(z_i)}\\n  \\\\label{IDLS}\\n\\\\end{equation}\"\>"}, {31,
+  "31"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:3}\\n        \\\\tk \
+\\\\equiv -\\\\frac 1{\\\\pi k}\\\\mathop{\\\\int}\\\\limits_{\\\\mathrm{ext}\
+\\\\;\\\\gamma}\\n      \\\\frac{d^2z}{z^k};\\\\qquad \\\\tbk \\\\equiv \
+(\\\\tk)^*;\\\\quad k>0\\n\\\\end{equation}\"\>"}, {32,
+  "32"->"\<\"\\\\begin{equation}\\n  \\\\Phi(\\\\bar t_k)\\\\equiv\\\\langle \
+t_k| \\\\Phi \\\\rangle =\\\\int d^2 z_1\\\\dots d^2 z_N\\\\,\\n  \
+\\\\prod_{j=1}^N e^{\\\\beta \\\\bar\\\\omega(\\\\zb \
+j)}\\\\bar\\\\Psi_0(\\\\bz_1,\\\\dots,\\\\bz_N)\\\\Phi(z_1,\\\\dots,z_N)\\n  \
+\\\\label{trep}\\n\\\\end{equation}\"\>"}, {33,
+  "33"->"\<\"\\\\begin{equation}\\n  \\\\label{sprod}\\n  \
+\\\\sprod{\\\\Phi_1}{\\\\Phi_2}_{\\\\bar t} \\\\equiv \\\\bar \
+\\\\Phi_1(\\\\frac1{ k\\\\beta N^k} \\\\frac{\\\\p}{\\\\p\\\\tbk}) \\\\Phi_2(\
+\\\\tbk)\\\\biggr|_{\\\\tbk=0}\\n\\\\end{equation}\"\>"}, {34,
+  "34"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:5}\\n  \\\\Psi_0(\\\\tbk) = \
+\\\\int d^2 z_1\\\\dots d^2 z_N\\\\, \\\\prod_{j=1}^N e^{\\\\beta \
+\\\\bar\\\\omega(\\\\zb\\n    j)}|\\\\Psi_0(z_1,\\\\dots,z_N)|^2 \\n  \
+=\\\\tau_N(0,\\\\tbk)\\n\\\\end{equation}\"\>"}, {35,
+  "35"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:6}\\n  \
+\\\\tau_N(\\\\tk,\\\\tbk) = e^{\\\\beta \
+F(\\\\tk,\\\\tbk)}\\n\\\\end{equation}\"\>"}, {36,
+  "36"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:7}\\n\\\\left.  \\\\frac{\\\
+\\p^2 F(\\\\tk,\\\\tbk)}{\\\\p t_n \\\\,\\\\p \\\\bar \
+t_m}\\\\right|_{\\\\scriptstyle{\\\\scriptstyle\\\\tk=0} \\\\atop \
+{\\\\scriptstyle\\\\tbk=0}} = n N^n \
+\\\\delta_{n,m}\\n\\\\end{equation}\"\>"}, {37,
+  "37"->"\<\"\\\\begin{equation}\\n  \\\\label{ak}\\n  a_{-k}=   \\\\sqrt \
+\\\\beta k\\\\:\\\\tbk, \\\\quad\\n  a_{k} =\\\\frac 1{\\\\sqrt \
+\\\\beta}\\\\frac{\\\\partial}{\\\\partial \\\\bar\\n    t_k}, \\\\qquad    [ \
+a_{k},\\\\,  a_{-n}]= k \\\\delta_{k,n},\\\\quad \
+k>0\\n\\\\end{equation}\"\>"}, {38,
+  "38"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:19}\\n  a_n \\\\ket 0 \
+\\\\Leftrightarrow \\\\frac{\\\\p \\\\tau_N(0,\\\\tbk)}{\\\\p \\\\bar \
+t_n}\\\\Bigr|_{\\\\tk\\n    = 0} = 0\\\\quad \\\\forall\\\\: n>0 \
+\\n\\\\end{equation}\"\>"}, {39,
+  "39"->"\<\"\\\\begin{equation}\\n  \\\\ket{ \\\\mathbf n} =\\\\left.\\n    \
+\\\\frac{1}{\\\\sqrt{\\\\tau_{N}} }\\\\prod_{k=1}^\\\\infty\\n    \\\\left(\\\
+\\frac{\\\\partial}{\\\\partial t_k}\\\\right)^{\\\\mathbf{n}_k} \
+\\\\ket\\\\tk\\n  \\\\right|_{t_k=0}.   \\n  \
+\\\\label{basis}\\n\\\\end{equation}\"\>"}, {40,
+  "40"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:2}\\n  \
+\\\\ket{\\\\mathbf{n}} =\\n  \
+\\\\frac1{\\\\sqrt{\\\\tau_N}}\\\\prod_{k=1}^\\\\infty\\\\frac{a_{-k}^{\\\\\
+mathbf{n}_k}}{(\\\\betas \\n    N^k)^{\\\\mathbf{n}_k}} \
+\\\\ket0\\n\\\\end{equation}\"\>"}, {41,
+  "41"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:8}\\n  \\\\ket\\\\tk = \
+\\\\sum_{\\\\mathbf n} \\\\frac{t_1^{\\\\mathbf{n}_1}\\\\dots\\n    \
+t_k^{\\\\mathbf{n}_k}\\\\dots}{\\\\mathbf{n}_1!\\\\dots \
+\\\\mathbf{n}_k!\\\\dots} \\n | \\\\mathbf n \\\\rangle\\n\\\\end{equation}\"\
+\>"}, {42,
+  "42"->"\<\"\\\\begin{equation}\\n  \\\\label{X}\\n  X(\\\\zeta)= i\\\\sqrt \
+\\\\beta\\\\sum\\\\limits_{k>0}\\n  \\\\left[ \\\\frac{a_k}{k\\\\zeta^k} -  \
+\\\\frac{ \\\\zeta^k a_{-k} }{k}      \\n    \\\\right]- ia_0 \\\\log \
+\\\\zeta  +x_0\\n\\\\end{equation}\"\>"}, {43,
+  "43"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:11}\\n  V_p(\\\\zeta) \
+\\\\Psi_0(z_1,\\\\dots,z_N) = \\\\prod_{j=1}^N (\\\\zeta-z_j)^p\\n  \
+\\\\Psi_0(z_1,\\\\dots,z_N),\\\\qquad \
+p=1,\\\\dots,\\\\beta\\n\\\\end{equation}\"\>"}, {44,
+  "44"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:53}\\n  \\\\psi^+(\\\\zeta) \
+= \\\\no e^{i \\\\sqrt \\\\beta X(\\\\zeta)}\\\\no\\n\\\\end{equation}\"\>"}, \
+{45,"45"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:34}\\n  {}_{N+1}\\\\bra0 \
+\\\\psi^+(\\\\zeta) \\\\ket{0}_N=\\\\zeta^{\\\\beta N}\\\\tau_N\\\\left(0,-\\\
+\\frac\\\\beta{k\\\\zeta^k}\\\\right)\\n\\\\end{equation}\"\>"}, {46,
+  "46"->"\<\"\\\\begin{equation}\\n   (a_k)^+ =N^k\\\\,  a_{-k};\\\\quad \
+a_0^+=a_0,\\\\quad x_0^+ = x_0\\n  \\\\label{eq:9}\\n\\\\end{equation}\"\>"}, \
+{47,"47"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:13}\\n  \\\\psi(\\\\zeta) \
+= \\\\Bigl[\\\\psi^+(\\\\bar\\\\zeta)\\\\Bigr]^+=\\\\no e^{-i\\\\betas \
+X(\\\\frac\\n    N\\\\zeta)}\\\\no \\n\\\\end{equation}\"\>"}, {48,
+  "48"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:14}\\n  \\\\rho(\\\\bz,w)\\\
+\\equiv\\\\bra 0 \\\\psi^+(\\\\bz) \\\\psi(w)\\\\ket0 = \\\\bra0\\\\no\\n  \
+e^{i\\\\betas  X(\\\\bar z)}\\\\no\\\\no e^{-i\\\\betas  X(\\\\frac Nw) \
+}\\\\no \\\\ket0\\n\\\\end{equation}\"\>"}, {49,
+  "49"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:10}\\n  \\\\bra 0 \
+\\\\psi^+(\\\\bz) \\\\psi(w)\\\\ket0 = (\\\\bz w)^{\\\\beta \
+N}\\\\bar\\\\tau_N(-\\\\frac1{k\\n    \\\\bz^k},\\\\frac 1{k \\\\beta \
+N^k}\\\\frac{\\\\p}{\\\\p \\\\tbk})\\\\tau_N(-\\\\frac{1}{k\\n    \
+w^k},\\\\tbk)\\\\Bigr|_{\\\\tbk=0} \\n\\\\end{equation}\"\>"}, {50,
+  "50"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:54}\\n  \\\\tau_N(\\\\tk,\\\
+\\tbk) = \\\\exp\\\\Bigl(\\\\beta\\\\sum k N^k \\\\tk \\\\tbk + \
+\\\\cdots\\\\Bigr)\\n  =\\\\exp\\\\Bigl(\\\\sum \\\\frac{a_{k}^+ \\\\bar \
+a_{k}^+}{k  N^k}\\\\Bigr)\\n\\\\end{equation}\"\>"}, {51,
+  "51"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:18}\\n  \\\\rho(\\\\bz, w) \
+= \\\\no e^{i\\\\betas (X(\\\\bz) + \\\\bar X(w))}\\\\no \\\\sprod{\\\\tk}{\\\
+\\tk}=\\\\no\\n  e^{i\\\\betas \\\\left(X(\\\\bz) + \\\\bar X(w)\\\\right)}\\\
+\\no e^{\\\\beta F(\\\\tk,\\\\tbk)}\\n\\\\end{equation}\"\>"}, {52,
+  "52"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:17}\\n  \\\\rho(\\\\bz, \
+w)=e^{-\\\\frac{\\\\beta}2(| w|^2+| z|^2)}\\n    \\\\frac{(w \\\\bar \
+z)^{\\\\beta N }\\n    }{N^{\\\\beta N}(1-\\\\frac{N}{ w \\\\bar \
+z})^{\\\\beta}}\\n\\\\end{equation}\"\>"}, {53,
+  "53"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:4}\\n  \\\\rho(\\\\theta_1,\
+\\\\theta_2)=\\\\frac{e^{-\\\\beta N(r^2 - \\\\log\\n      r^2)}}{(1-e^{-i(\\\
+\\theta_1-\\\\theta_2)})^\\\\beta} \\n\\\\end{equation}\"\>"}, {54,
+  "54"->"\<\"\\\\begin{equation}\\n  \\\\langle z_1, \\\\dots , \
+z_N\\\\ket\\\\tk=\\\\frac1{\\\\sqrt{N!}}\\\\prod_{i<j}^N\\n  \
+(z_i-z_j)^{\\\\beta} \\n  e^{\\\\left[\\\\beta\\\\sum\\\\limits_{j=1}^N \\n   \
+ \\\\left(\\\\omega(z_j)-\\\\frac{| \
+z_j|^2}{2}\\\\right)\\\\right]}\\n\\\\label{Laughlin2}\\n\\\\end{equation}\"\>\
+"}, {55,"55"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:30}\\n  \
+\\\\tau_N(\\\\tk,\\\\tbk)\\\\equiv \\\\sprod{\\\\tk}{\\\\tk} = \\\\int d^2 \
+z_1 \\\\dots d^2 z_N\\n  e^{-\\\\beta \\\\CE_\\\\omega}\\n\\\\end{equation}\"\
+\>"}, {56,
+  "56"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:41}\\n  \\\\CE_\\\\omega \
+=-2\\\\sum_{i<j}  \\\\log| z_i-z_j| \
+-\\\\sum_{j=1}^{N}\\n\\\\Bigl[\\\\omega(z_j)+\\\\bar \\\\omega(\\\\bar z_j)-| \
+z_j|^2 \\\\Bigr]\\n\\\\end{equation}\"\>"}, {57,
+  "57"->"\<\"\\\\begin{equation}\\n  \\\\CZ(t_k, \\\\bar t_k, \
+\\\\mu)=\\\\sum_{N=0}^{\\\\infty}\\n  \\\\frac{\\\\xi^N}{N!}\\\\langle t_k| \
+t_k \\\\rangle_N =\\n  \\\\frac{1}{Z_{\\\\phi}}\\n  \\\\int \\\\CD \
+\\\\phi\\\\, e^{-S_\\\\il[\\\\phi, \\\\tk, \\\\tbk]}\\n  \\\\label{Zoft}\\n\\\
+\\end{equation}\"\>"}, {58,
+  "58"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:27}\\n  S_\\\\il[\\\\phi, \
+t_k, \\\\bar t_k]=\\\\frac{1}{2 \\\\pi\\\\beta} \\\\int d^2 z\\n  \
+\\\\left\\\\{\\\\partial \\\\phi \\\\bar \\\\partial \\\\phi-\\n     \\\\mu\\\
+\\, e^{i \\\\phi + \\\\beta[\\\\omega(z)+\\\\bar \\\\omega(\\\\bar z)]\\n     \
+ -\\\\beta | z |^2}\\n  \\\\right\\\\}\\n\\\\end{equation}\"\>"}, {59,
+  "59"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:55}\\n  \\\\phi(z, \\\\bar \
+z) \\\\to \\\\phi(z, \\\\bar z) +i\\\\beta [\\\\omega(z)+\\\\bar \\\\omega(\\\
+\\bar z) ]\\n\\\\end{equation}\"\>"}, {60,
+  "60"->"\<\"\\\\begin{equation}\\n  S_\\\\il[\\\\phi, t_k, \\\\bar \
+t_k]=\\\\frac{1}{2 \\\\pi\\\\beta} \\\\int d^2 z\\n  \\\\left\\\\{\\\\partial \
+\\\\phi \\\\bar \\\\partial \\\\phi-\\n    \\\\mu\\\\, e^{i \\\\phi  \
+-\\\\beta| z |^2}\\n  \\\\right\\\\}+ S_{b}\\n  \
+\\\\label{Soft}\\n\\\\end{equation}\"\>"}, {61,
+  "61"->"\<\"\\\\begin{equation}\\n  \
+S_{b}=\\\\frac{1}{4\\\\pi}\\\\left[\\\\oint d z\\\\, \\\\phi\\\\, \\\\partial \
+\\\\omega  -\\n    \\\\oint d\\\\bar z\\\\, \\\\phi \\\\,\\\\bar \\\\partial \
+\\\\bar \\\\omega\\\\right]  -\\n  \\\\frac{\\\\beta}{8\\\\pi i } \\\\left[\\\
+\\oint dz\\\\, \\\\bar \\\\omega \\\\partial \\\\omega - \\\\oint\\n    \
+d\\\\bz\\\\, \\\\omega \\\\bar\\\\p\\\\bar \\\\omega\\\\right]\\n  \
+\\\\label{BT}\\n\\\\end{equation}\"\>"}, {62,
+  "62"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:12}\\n  \\\\la \
+e^{i\\\\alpha\\\\phi(\\\\zeta,\\\\bar \\\\zeta)} \\\\ra_{t_k} = \\\\frac 1{Z_\
+\\\\phi}\\\\int \\\\CD\\\\phi\\\\,\\n  e^{-S_\\\\il[\\\\phi,\\\\tk,\\\\tbk]} \
+e^{i\\\\alpha\\\\phi(\\\\zeta,\\\\bar \\\\zeta)} =\\n  \\\\CZ\\\\left(\\\\tk-\
+\\\\frac \\n  \\\\alpha{k\\\\zeta^k},\\\\tbk -\\\\frac \\\\alpha{k \
+\\\\bar\\\\zeta^k},\\\\mu\\\\right)\\n\\\\end{equation}\"\>"}, {63,
+  "63"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:32}\\n  \\\\sprod{\\\\tk,\\\
+\\tbk}{\\\\tau_N} =\\\\tau_N(\\\\tk-\\\\frac \\\\alpha{k\\\\zeta^k},\\\\tbk -\
+\\\\frac \\\\alpha{k\\n  \\\\bar\\\\zeta^k}) = \
+\\n\\\\bra{\\\\tk,\\\\tbk}\\\\tau_N\\\\left(a^+_k-\\\\frac \
+\\\\alpha{k\\\\zeta^k},\\\\bar\\n  a^+_k-\\\\frac \\\\alpha{k \
+\\\\bar\\\\zeta^k}\\\\right)\\\\ket\\\\vac\\n\\\\end{equation}\"\>"}, {64,
+  "64"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:31}\\n \\\\widetilde \
+\\\\psi^+_X(\\\\zeta,\\\\bar\\\\zeta)=\\\\no  e^{\\\\frac i2\\\\betas \
+\\\\left(X(\\\\zeta)\\n     -\\\\bar X(\\\\bar \
+\\\\zeta)\\\\right)}\\\\no\\n\\\\end{equation}\"\>"}, {65,
+  "65"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:16}\\n  \
+\\\\bra\\\\vac\\\\widetilde\\\\psi^+_X(\\\\zeta,\\\\bar\\\\zeta)\\\\ket{\\\\\
+tau_N}=\\\\tau_N\\\\left(\\\\frac\\n    \\\\beta{2k \
+\\\\bar\\\\zeta^k}-\\\\frac \\n  \\\\alpha{k\\\\bar\\\\zeta^k},-\\\\frac \
+\\\\beta{2k \\\\zeta^k} \\n  -\\\\frac \\\\alpha{k \\\\zeta^k}\\\\right)\\n\\\
+\\end{equation}\"\>"}, {66,
+  "66"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:20}\\n  \\\\boxed{%\\n    \
+\\\\vphantom{\\\\biggl|}\\\\widetilde\\\\psi^+(\\\\zeta, \\\\bar \\\\zeta)= \
+e^{\\\\frac{i}{2}\\\\betas[ X(\\\\zeta)- \\\\bar\\n    X(\\\\bar \\\\zeta)]+  \
+\\\\frac i2\\\\phi(\\\\zeta, \\\\bar \\\\zeta) } \
+\\n}%\\n\\\\end{equation}\"\>"}, {67,
+  "67"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:40}\\n  \\\\boxed{%\\n    \
+\\\\vphantom{\\\\Biggl|} S_\\\\ilx[X, \\\\phi]=\\\\frac{1}{2 \\\\pi} \\\\int \
+d^2 z\\n    \\\\left\\\\{\\\\partial X \\\\bar \\\\partial X \\n    + \
+\\\\frac1\\\\beta \\\\partial \\\\phi \\\\bar \\\\partial \\\\phi-\\n    \
+\\\\frac{\\\\mu}\\\\beta e^{i \\\\phi -\\\\beta| z |^2}\\n  \
+\\\\right\\\\}+S_{b}\\n}%\\n\\\\end{equation}\"\>"}, {68,
+  "68"->"\<\"\\\\begin{equation}\\n  \
+S_{b}=\\\\frac{i\\\\betas}{4\\\\pi}\\\\left[\\\\oint d z\\\\, \\\\phi\\\\, \\\
+\\partial X - \\\\oint d\\\\bar\\n    z\\\\, \\\\phi \\\\,\\\\bar \\\\partial \
+ X\\\\right] + \\\\frac{\\\\beta^2}{8\\\\pi i }\\\\left[ \\\\oint\\n    \
+dz\\\\, X \\\\partial X-\\\\oint d\\\\bz \\\\, X\\\\bar\\\\p X\\\\right]\\n   \
+ \\\\label{eq:1}\\n\\\\end{equation}\"\>"}, {69,
+  "69"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:29}\\n  \\\\la\\\\dots \
+\\\\widetilde\\\\psi^+(\\\\zeta,\\\\bar\\\\zeta)\\\\ra =\\\\int \\\\CD X \
+e^{-S_0[X]}\\\\dots\\n  e^{\\\\frac{i}{2}\\\\betas[ X(\\\\zeta)- \\\\bar X(\\\
+\\bar \\\\zeta)]}\\\\int \\\\CD \\\\phi\\\\,\\n  e^{-S_\\\\il[\\\\phi,\\\\tk,\
+\\\\tbk]} e^{\\\\frac i2 \\\\phi(\\\\zeta,\\\\bar \
+\\\\zeta)}\\n\\\\end{equation}\"\>"}, {70,
+  "70"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:38}\\n    \\\\tau_N(\\\\tk,\
+\\\\tbk) = \\\\exp\\\\Bigl(\\\\beta\\\\sum k N^k \\\\tk \\\\tbk + \\\\cdots\\\
+\\Bigr)\\n  =\\\\exp\\\\Bigl(\\\\sum \\\\frac{a_{k}^+ \\\\bar a_{k}^+}{k  \
+N^k}\\\\Bigr)\\\\ket\\\\vac\\n\\\\end{equation}\"\>"}, {71,
+  "71"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:39}\\n  \
+\\\\bra\\\\vac\\\\dots e^{\\\\frac{i}{2}\\\\betas[ X(\\\\zeta)-\\n  \\\\bar \
+X(\\\\bar \\\\zeta)]}\\\\bket{\\\\mathrm{D}} = \\\\bra0\\\\dots e^{i\\\\betas\
+\\n  X(\\\\zeta)}\\\\ket0\\n\\\\end{equation}\"\>"}, {72,
+  "72"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:23}\\n  \\\\CZ(\\\\xi)  \
+\\\\equiv \\\\sum_{N=1}^\\\\infty \
+\\\\frac{\\\\xi^N}{N!}\\\\tau_N=\\\\sum_{N=1}^\\\\infty\\n  \
+\\\\frac{\\\\xi^N}{N!} \\\\int d^2 z_1 \\\\dots d^2 z_N \
+|\\\\Psi_0(z_1,\\\\dots,z_N)|^2\\n\\\\end{equation}\"\>"}, {73,
+  "73"->"\<\"\\\\begin{equation}\\n  e^{-\\\\beta\\\\CE_{c,reg}(z_1, \
+\\\\dots, z_N)} =\\\\left \\\\langle \\\\prod_{j=1}^N e^{i \\\\phi(z_j,\\n    \
+  \\\\bar z_j)-\\\\beta | z_j|^2} \\\\right \\\\rangle_{S_m}\\n  \
+\\\\label{HregFT}\\n\\\\end{equation}\"\>"}, {74,
+  "74"->"\<\"\\\\begin{equation}\\n  S_m[\\\\phi]=\\n  \\\\frac{1}{2 \\\\pi \
+\\\\beta} \\\\int d^2 z\\n  \\\\left[\\\\partial \\\\phi \\\\bar \\\\partial \
+\\\\phi+m^2 \\\\phi^2 \\\\right]\\n  \
+\\\\label{S0m}\\n\\\\end{equation}\"\>"}, {75,
+  "75"->"\<\"\\\\begin{equation}\\n\\\\left\\\\langle\\\\prod_{j=1}^N\\ne^{i \
+\\\\phi(z_j, \\\\bar z_j)} \
+\\\\right\\\\rangle_{S_m}=\\n\\\\exp\\\\left[-\\\\frac{1}{2}\\\\sum_{i,j=1}^{\
+N} \\\\langle \\\\phi(z_i, \\\\bar z_i)\\n\\\\phi(z_j, \\\\bar z_j) \
+\\\\rangle_{S_m} \\\\right]\\n\\\\label{Gaussian}\\n\\\\end{equation}\"\>"}, {
+  76,"76"->"\<\"\\\\begin{equation}\\n\\\\langle \\\\phi(z, \\\\bar z) \
+\\\\phi(0) \
+\\\\rangle_{S_m}=\\\\left\\\\{\\n\\\\begin{array}{rl}\\n\\\\displaystyle\\n2\\\
+\\beta K_0(m | z |), & \\\\qquad\\\\Lambda\\n| z| >1 \\\\vspace{5 pt} \
+\\\\\\\\\\n\\\\displaystyle 2\\\\beta \
+\\\\ln\\\\left(\\\\frac{\\\\Lambda}{m}\\\\right).\\n& \\\\qquad\\\\Lambda | \
+z| <1\\n\\\\end{array} \\\\right.\\n\\\\label{bosecorf}\\n\\\\end{equation}\"\
+\>"}, {77,
+  "77"->"\<\"\\\\begin{equation}\\nK_0(x)=\\\\left\\\\{\\n\\\\begin{array}{rl}\
+\\n-\\\\ln x -\\\\gamma+\\\\ln 2  + O(x), & \\\\qquad x\\\\to 0, \
+\\\\vspace{5pt}\\\\\\\\\\n\\\\sqrt \\\\frac{\\\\pi}{2 x} e^{-x}[1+o(1/x)], & \
+\\\\qquad x \\\\to \\\\infty\\n\\\\end{array}\\n\\\\right.\\n\\\\label{MC}\\n\
+\\\\end{equation}\"\>"}, {78,
+  "78"->"\<\"\\\\begin{equation}\\nZ_{N,reg}(\\\\beta)=\\\\left(\\\\frac{\\\\\
+Lambda}{ m}\\\\right)^{\\\\beta N} \\\\int d^2\\nz_1\\\\dots d^2 z_N \\\\left \
+\\\\langle \\\\prod_{j=1}^N e^{i \\\\phi(z_j, \\\\bar\\nz_j)-{\\\\beta} | \
+z_j|^2} \\\\right \\\\rangle_{S_m}\\n\\\\label{ZNFTreg}\\n\\\\end{equation}\"\
+\>"}, {79,
+  "79"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:36}\\n  \\\\tau_N = \
+\\\\lim_{m\\\\to 0}\\\\left(\\\\frac{m^2 \
+e^{2\\\\gamma}}{4}\\\\right)^{-\\\\frac\\\\beta2\\n    N(N-1)} \
+Z_{N,reg}(\\\\beta)\\n\\\\end{equation}\"\>"}, {80,
+  "80"->"\<\"\\\\begin{equation}\\n\\\\CZ(\\\\xi)=\\\\frac{1}{Z_{\\\\phi}} \\\
+\\sum_{N=0}^{\\\\infty} \\\\frac{\\\\xi^N}{N!} \
+\\\\left(\\\\frac{\\\\Lambda}{m} \\\\right)^{\\\\beta N} \\\\int \\\\mathcal \
+D\\\\,\\n\\\\phi e^{-S_m} \\\\left[\\\\int d^2 z e^{i \\\\phi\\n-{\\\\beta} | \
+z|^2 }\\\\right]^N. \\\\label{Xisum}\\n\\\\end{equation}\"\>"}, {81,
+  "81"->"\<\"\\\\begin{equation}\\n\\\\CZ(\\\\mu) = \\\\frac{1}{Z_\\\\phi} \\\
+\\int \\\\mathcal D \\\\phi \
+e^{-S_{\\\\il,reg}[\\\\phi]},\\n\\\\label{Xiint}\\n\\\\end{equation}\"\>"}, {
+  82,"82"->"\<\"\\\\begin{equation}\\nS_{\\\\il,reg}[\\\\phi]= \\\\frac{1}{2 \
+\\\\pi \\\\beta} \\\\int d^2 z \\\\left[\\\\partial \\\\phi \
+\\\\bar\\n\\\\partial \\\\phi+m^2 \\\\phi^2 -\\\\mu e^{i \\\\phi- \\\\beta \
+|\\nz|^2 }\\\\right] \\\\label{SLio}\\n\\\\end{equation}\"\>"}, {83,
+  "83"->"\<\"\\\\begin{equation}\\n\\\\mu = \\\\left(\\\\frac{\\\\Lambda}{m} \
+\\\\right)^{\\\\beta}\\n 2\\\\pi \\\\beta \\\\xi\\n \
+\\\\label{xidef}\\n\\\\end{equation}\"\>"}, {84,
+  "84"->"\<\"\\\\begin{equation}\\n\\\\frac{d \\\\log\\\\mu}{d\\\\log \
+\\\\Lambda}= \\\\beta\\n\\\\end{equation}\"\>"}, {85,
+  "85"->"\<\"\\\\begin{equation}\\n\\\\chi=\\\\frac{d}{d\\\\bar N} \
+\\\\Omega_N - \\\\bar N\\n\\\\ln \\\\frac{m^2 e^{2\\\\gamma}}{4}+ \
+\\\\frac{1}{\\\\beta} \\\\log\\\\bar N\\n\\\\label{mua}\\n\\\\end{equation}\"\
+\>"}, {86,
+  "86"->"\<\"\\\\begin{equation}\\n  \\\\label{eq:33}\\n  \\\\Omega_N = - \
+\\\\frac{1}{2} N^2 \\\\ln N +\\\\frac{3}{4} N^2 \
++W(N)\\n\\\\end{equation}\"\>"}, {87,
+  "87"->"\<\"\\\\begin{equation}\\n  (\\\\delta N)^2 = \\\\frac{1}{\\\\beta}  \
+\\\\frac{d \\\\bar N}{d \\\\chi}\\n\\\\end{equation}\"\>"}, {88,
+  "88"->"\<\"\\\\begin{equation}\\n  (\\\\delta N)^2=\\\\left(\\\\log \
+\\\\frac{\\\\mathrm{const}}{\\\\bar N m^2}\\\\right)^{-1}.\\n  \
+\\\\label{deltaN}\\n\\\\end{equation}\"\>"}, {89,
+  "89"->"\<\"\\\\begin{equation}\\n\\\\mathcal O_N= \
+\\\\frac{1}{Z_{N,reg}(\\\\beta)} \\\\int d^2 z_1 \\\\dots d^2 z_N\\\\, e^{-\\\
+\\beta\\n\\\\mathcal \\\\CE_{c,reg}} \\\\mathcal O(z_1, \\\\dots, \
+z_N)\\n\\\\end{equation}\"\>"}, {90,
+  "90"->"\<\"\\\\begin{equation}\\n  \\\\langle \\\\mathcal O \\\\rangle \
+=\\\\frac{1}{\\\\CZ} \\\\sum_{N=0}^\\\\infty \\\\frac{\\\\xi^N}{N!}\\n  \
+Z_{N,reg}(\\\\beta) \\\\mathcal O_N \\n  \\\\label{grandav} \
+\\n\\\\end{equation}\"\>"}, {91,
+  "91"->"\<\"\\\\begin{equation}\\n\\\\langle \\\\mathcal O \\\\rangle  = \
+\\\\mathcal O_N+\\n(\\\\delta N)^2 \\\\frac{1}{2} \\\\frac{d^2}{d N^2} \
+\\\\mathcal O_N.\\n\\\\end{equation}\"\>"}, {92,
+  "92"->"\<\"\\\\begin{equation}\\n\\\\langle \\\\mathcal O \\\\rangle \
+\\\\rightarrow \\\\mathcal O_N , \\\\qquad m\\\\to0\\n\\\\label{exactness}\\n\
+\\\\end{equation}\"\>"}, {93,
+  "93"->"\<\"\\\\begin{equation}\\n\\\\rho(\\\\zeta, \\\\bar \
+\\\\zeta)=\\ne^{-\\\\frac{1}{h}\\\\vert \\\\zeta \\\\vert^2}\\n\\\\frac{1}{\\\
+\\tau_{N+1}(0)}\\\\zeta^{N+1} \\\\bar \\\\zeta^{N+1}\\\\tau_N \
+\\\\left(\\n\\\\textstyle\\n-\\\\frac{h}{k \\\\zeta^k}, -\\\\frac{h}{k \
+\\\\bar \\\\zeta^k}\\n\\\\right)\\n\\\\label{IGcorf}\\n\\\\end{equation}\"\>"}\
+, {94,"94"->"\<\"\\\\begin{equation}\\n\\\\log \
+\\\\frac{1}{\\\\tau_{N+1}(0)}\\\\tau_N(t_k, \\\\bar t_k)= \\\\log C_N+ \
+\\\\frac{1}{h^2}\\n\\\\sum_{k\\\\ge 1} k t_k \\\\bar t_k+ o(\\\\vert t_k \
+\\\\vert^3).\\n\\\\label{IGlogtau}\\n\\\\end{equation}\"\>"}, {95,
+  "95"->"\<\"\\\\begin{equation}\\n\\\\frac{1}{\\\\tau_{N+1}(0)}\\\\tau_N\\\\\
+left(\\n\\\\textstyle\\n-\\\\frac{h}{k \\\\zeta^k}, -\\\\frac{h}{k \\\\bar \\\
+\\zeta^k}\\n\\\\right) \\\\simeq\\\\frac{C_N}{1-(\\\\zeta \\\\bar \
+\\\\zeta)^{-1}} = C_N \\\\sum_{k\\\\ge 1}\\\\frac{1}{\\\\zeta^k\\\\bar \
+\\\\zeta^k}\\n\\\\label{IGasy}\\n\\\\end{equation}\"\>"}, {96,
+  "96"->"\<\"\\\\begin{equation}\\n\\\\rho(\\\\zeta, \\\\bar \\\\zeta)=e^{-\\\
+\\frac{1}{h}\\\\vert \\\\zeta \\\\vert^2} \
+\\\\sum_{k=0}^{N}\\n\\\\frac{\\\\zeta^k \\\\bar \
+\\\\zeta^k}{h^{k+1}k!}.\\n\\\\label{IGexact}\\n\\\\end{equation}\"\>"}, {97,
+  "97"->"\<\"\\\\begin{equation}\\n\\\\frac{1}{\\\\tau_{N+1}(0)}\\\\tau_N\\\\\
+left(\\n\\\\textstyle\\n-\\\\frac{h}{k \\\\zeta^k}, -\\\\frac{h}{k \\\\bar \\\
+\\zeta^k}\\n\\\\right) = C_N \\\\sum_{k=0}^{N} \
+\\\\frac{N!}{(N-k)!}\\\\frac{h^k}{\\\\zeta^k \
+\\\\bar\\\\zeta^k}\\n\\\\label{IGtauexact}\\n\\\\end{equation}\"\>"}, {98,
+  "98"->"\<\"\\\\begin{equation}\\n \\\\frac{N!h^{k}}{(N-k)!} \\\\sim \\\\exp\
+\\\\left[-N \\\\left(\\\\frac{k^2}{1\\\\cdot 2 N^2}+ \\\\frac{k^3}{2\\\\cdot \
+3 N^3}+\\n \\\\dots \\\\right) \\\\right].\\n\\\\end{equation}\"\>"}, {99,
+  "99"->"\<\"\\\\begin{equation}\\n\\\\frac{1}{\\\\tau_{N+1}(0)}\\\\tau_N\\\\\
+left(\\n\\\\textstyle\\n-\\\\frac{h}{k \\\\zeta^k}, -\\\\frac{h}{k \\\\bar \\\
+\\zeta^k}\\n\\\\right) \\\\simeq C_N \\\\sum_{k=0}^{N} e^{-\\\\frac{1}{2} \
+\\\\frac{k^2}{N}} {\\\\frac{1}{\\\\zeta^k \
+\\\\bar\\\\zeta^k}}\\n\\\\label{IGexas}\\n\\\\end{equation}\"\>"}}, 
+  1]], "Output",
+ CellChangeTimes->{{3.9311486875491667`*^9, 3.931148715069397*^9}, {
+   3.9311490946896563`*^9, 3.931149102723526*^9}, {4.006574554190774*^9, 
+   4.00657456057928*^9}, {4.0065746012715893`*^9, 4.0065746314829473`*^9}, 
+   4.006574725011486*^9},
+ CellLabel->"Out[207]=",
+ CellID->112357159,ExpressionUUID->"3b8282fb-262d-4e9f-9a3e-9dd8a6e1c01d"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "More Examples",
+ Cell[BoxData[
+  TemplateBox[{"MoreExamples", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell["Extended examples in standardized sections.", "MoreInfoText"], 
+       BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "5482e9e2-dbcc-4f3f-9aa7-2858cb5413a1"]
+}], "ExtendedExamplesSection",
+ CellTags->"ExtendedExamples",
+ CellID->156974089,ExpressionUUID->"bd25946e-aecc-4893-bde1-665afa954720"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Scope", "ExampleSection",ExpressionUUID->
+   "5478c82a-9967-484f-96c3-8e35d6ec672a"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1153595307,ExpressionUUID->"0885d435-df75-4e43-b91c-6bf155514a73"],
+
+Cell["Scrape all formulas grouped by their type:", "ExampleText",
+ CellChangeTimes->{{4.006574831503551*^9, 4.0065748570924377`*^9}},
+ CellID->1590013652,ExpressionUUID->"a00e4241-d388-4895-83e2-313dc5542920"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"ArXivTeXFormulae", "[", 
+   RowBox[{"Echo", "@", 
+    RowBox[{"RandomChoice", "[", 
+     RowBox[{"ArXivIDs", "[", "\"\<hep-th\>\"", "]"}], "]"}]}], "]"}], "//", 
+  RowBox[{
+   RowBox[{"TabView", "[", 
+    RowBox[{"#", ",", 
+     RowBox[{"ImageSize", "->", "Automatic"}]}], "]"}], "&"}]}]], "Input",
+ CellChangeTimes->{{3.9311486528752317`*^9, 3.931148711405981*^9}, {
+  3.931149099151269*^9, 3.9311491014490643`*^9}, {4.006574635622757*^9, 
+  4.006574640093123*^9}, {4.0065747311834507`*^9, 4.006574757272534*^9}},
+ CellLabel->"In[216]:=",
+ CellID->1380444715,ExpressionUUID->"689e1e78-1600-43fe-8f67-fd163bab10d2"],
+
+Cell[BoxData["\<\"0811.3569\"\>"], "Echo",
+ CellChangeTimes->{4.006574807103249*^9},
+ CellID->79694962,ExpressionUUID->"baf69b45-0673-4aed-91ec-99ff66eb6a9f"],
+
+Cell[BoxData[
+ TabViewBox[{{1,"\<\"$\"\>"->
+  RowBox[{"{", 
+   RowBox[{"\<\"$^{1),2)}$\"\>", ",", "\<\"$^{3)}$\"\>", 
+    ",", "\<\"$^{1)}$\"\>", ",", "\<\"$^{4)}$\"\>", ",", "\<\"$^{1)}$\"\>", 
+    ",", "\<\"$^{2)}$\"\>", ",", "\<\"$^{3)}$\"\>", ",", "\<\"$^{4)}$\"\>", 
+    ",", "\<\"$S^3$\"\>", ",", "\<\"$SU(2)$\"\>", ",", "\<\"$N$\"\>", 
+    ",", "\<\"$SU(N)$\"\>", ",", "\<\"$S^2$\"\>", ",", "\<\"$S^3$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"${\\\\cal N}=1^*$\"\>", ",", "\<\"$S^3$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$U(1)$\"\>", ",", "\<\"$\\\\Sigma_g$\"\>",
+     ",", "\<\"$g$\"\>", ",", "\<\"$\\\\Sigma_g$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"$SU(2)$\"\>", ",", "\<\"$N$\"\>", ",", "\<\"$SU(N)$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$S^2$\"\>", ",", "\<\"$SU(2)$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$S^2$\"\>", ",", "\<\"$S^3$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$S^3$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"$S^3$\"\>", ",", "\<\"$U(M)$\"\>", 
+    ",", "\<\"${\\\\cal L}_i$\"\>", ",", "\<\"$E^i$\"\>", ",", "\<\"$y$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$g_{BF}^2=1/k$\"\>", ",", "\<\"$k$\"\>", 
+    ",", "\<\"$k$\"\>", ",", "\<\"$L^{(0)}_i$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"$q=0$\"\>", 
+    ",", "\<\"$L^{(0)\\\\mu}_i\\\\;\\\\;(\\\\mu=\\\\theta, \\\\varphi)$\"\>", 
+    ",", "\<\"$L^{(0)}_i=L^{(0)\\\\mu}_i\\\\partial_{\\\\mu}$\"\>", 
+    ",", "\<\"$N_i\\\\;\\\\;(i=1,2,3)$\"\>", ",", "\<\"$L^{(0)\\\\mu}_i$\"\>",
+     ",", "\<\"$N_i$\"\>", ",", "\<\"$g^{\\\\mu\\\\nu}$\"\>", 
+    ",", "\<\"$\\\\epsilon^{\\\\mu\\\\nu}$\"\>", ",", "\<\"$X_i$\"\>", 
+    ",", "\<\"$a_{\\\\mu}$\"\>", ",", "\<\"$\\\\chi$\"\>", 
+    ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"$f_{\\\\mu\\\\nu}=\\\\del_\\\\mu a_\\\\nu-\\\\del_\\\\nu \
+a_\\\\mu+i[a_\\\\mu,a_\\\\nu]$\"\>", ",", "\<\"$\\\\chi$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$1/g_{YM}^2=-2/(g_{BF}^2\\\\mu^2)$\"\>", 
+    ",", "\<\"$X_i$\"\>", ",", "\<\"$X_i\\\\rightarrow \\\\mu X_i$\"\>", 
+    ",", "\<\"${\\\\cal N}=1^{\\\\ast}$\"\>", 
+    ",", "\<\"$1/g^2=4\\\\pi/g_{BF}^2$\"\>", ",", "\<\"${\\\\cal N}=4$\"\>", 
+    ",", "\<\"${\\\\cal N}=1^*$\"\>", ",", "\<\"${\\\\cal N}=1^*$\"\>", 
+    ",", "\<\"$L^{[j_s]}_i \\\\;\\\\;(s=1,\\\\cdots,N)$\"\>", 
+    ",", "\<\"$j_s$\"\>", ",", "\<\"$SU(2)$\"\>", 
+    ",", "\<\"$[L^{[j_s]}_i,L^{[j_s]}_j]=i\\\\epsilon_{ijk}L^{[j_s]}_k$\"\>", 
+    ",", "\<\"$\\\\sum_{s=1}^N(2j_s+1)=M$\"\>", ",", "\<\"$s$\"\>", 
+    ",", "\<\"$2j_s+1=N_0+n_s$\"\>", ",", "\<\"$N_0$\"\>", 
+    ",", "\<\"$n_s$\"\>", ",", "\<\"$A=4\\\\pi/\\\\mu^2$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$q_s=n_s/2$\"\>", 
+    ",", "\<\"$L^{(q_s)}_i$\"\>", ",", "\<\"$q_s$\"\>", 
+    ",", "\<\"$0\\\\leq \\\\theta < \\\\pi$\"\>", 
+    ",", "\<\"$0 < \\\\theta \\\\leq \\\\pi$\"\>", 
+    ",", "\<\"$\\\\hat{a}_{\\\\theta}$\"\>", 
+    ",", "\<\"$\\\\hat{a}_{\\\\varphi}$\"\>", ",", "\<\"$Z$\"\>", 
+    ",", "\<\"$M\\\\times M$\"\>", ",", "\<\"$\\\\Phi$\"\>", 
+    ",", "\<\"$M\\\\times M$\"\>", ",", "\<\"${\\\\cal N}=1^{\\\\ast}$\"\>", 
+    ",", "\<\"$-i\\\\epsilon$\"\>", ",", "\<\"$Z$\"\>", 
+    ",", "\<\"$Z^{\\\\dagger}$\"\>", ",", "\<\"$\\\\Phi$\"\>", 
+    ",", "\<\"$[\\\\Phi,\\\\cdot]$\"\>", ",", "\<\"$\\\\Phi$\"\>", 
+    ",", "\<\"$\\\\Phi=\\\\mbox{diag}(\\\\phi_1,\\\\phi_2,\\\\cdots,\\\\phi_M)\
+$\"\>", ",", "\<\"$\\\\phi_i$\"\>", ",", "\<\"$\\\\Phi$\"\>", 
+    ",", "\<\"$\\\\Phi=\\\\mbox{diag}(\\\\phi_1,\\\\phi_2,\\\\cdots,\\\\phi_M)\
+$\"\>", ",", "\<\"$\\\\prod_{i\\\\neq j}(\\\\phi_i-\\\\phi_j)$\"\>", 
+    ",", "\<\"$\\\\Phi$\"\>", ",", "\<\"$M=2$\"\>", ",", "\<\"$P.V.$\"\>", 
+    ",", "\<\"$M$\"\>", ",", "\<\"$\\\\Phi$\"\>", 
+    ",", "\<\"$\\\\phi_i \\\\;(i=1,\\\\cdots,M))$\"\>", 
+    ",", "\<\"$\\\\sum_{s=1}^N(2j_s+1)=M$\"\>", 
+    ",", "\<\"$\\\\phi^{(s)}_i\\\\;(i=1,\\\\cdots,2j_s+1)$\"\>", 
+    ",", "\<\"$i$\"\>", ",", "\<\"$s$\"\>", ",", "\<\"$M$\"\>", 
+    ",", "\<\"$SU(2)$\"\>", ",", "\<\"$N$\"\>", ",", "\<\"$U(1)$\"\>", 
+    ",", "\<\"$r$\"\>", ",", "\<\"$U(1)$\"\>", ",", "\<\"$s$\"\>", 
+    ",", "\<\"$a_s$\"\>", 
+    ",", "\<\"$a_s\\\\equiv\\\\phi_{2j_s+1}^{(s)}+j_s$\"\>", 
+    ",", "\<\"$L^{[j_s]}_i$\"\>", ",", "\<\"$j_s$\"\>", 
+    ",", "\<\"$SU(2)$\"\>", ",", "\<\"${\\\\cal N}=1^*$\"\>", 
+    ",", "\<\"$SU(2)$\"\>", ",", "\<\"$P.V.$\"\>", ",", "\<\"$a_s$\"\>", 
+    ",", "\<\"$X_1,\\\\;X_2,\\\\;X_3$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"${\\\\cal N}=1^*$\"\>", ",", "\<\"$SU(2)$\"\>", 
+    ",", "\<\"$N$\"\>", ",", "\<\"$N$\"\>", ",", "\<\"$N$\"\>", 
+    ",", "\<\"$N$\"\>", ",", "\<\"$d_s=2j_s+1$\"\>", 
+    ",", "\<\"$\\\\lambda$\"\>", ",", "\<\"$\\\\sum_{s=1}^{N} d_s =M$\"\>", 
+    ",", "\<\"$a_s=0$\"\>", ",", "\<\"$d_s=M/N$\"\>", 
+    ",", "\<\"${}^\\\\forall s$\"\>", ",", "\<\"$M=NN_0$\"\>", 
+    ",", "\<\"$\\\\sum_{s=1}^Nn_s=0$\"\>", ",", "\<\"$N$\"\>", 
+    ",", "\<\"$N$\"\>", 
+    ",", "\<\"$a'_s=a_s-\\\\frac{1}{N}a,\\\\;\\\\;a=\\\\sum_sa_s$\"\>", 
+    ",", "\<\"$a$\"\>", ",", "\<\"$C$\"\>", ",", "\<\"$a'_s$\"\>", 
+    ",", "\<\"$a'_s$\"\>", ",", "\<\"$y_s \\\\equiv 2 a'_s$\"\>", 
+    ",", "\<\"$g_{YM}^2 \\\\rightarrow -i g_{YM}^2$\"\>", ",", "\<\"$C'$\"\>",
+     ",", "\<\"${\\\\cal Z}_N$\"\>", ",", "\<\"$SU(N)$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$U(N)$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"$SU(N)$\"\>", ",", "\<\"$SU(N)$\"\>", ",", "\<\"$n_s$\"\>", 
+    ",", "\<\"$SU(N)$\"\>", ",", "\<\"$S^2$\"\>", ",", "\<\"$n_s$\"\>", 
+    ",", "\<\"${\\\\cal N}=1^*$\"\>", ",", "\<\"$S^3$\"\>", 
+    ",", "\<\"$SU(2)$\"\>", ",", "\<\"$N$\"\>", ",", "\<\"$SU(N)$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"${\\\\cal N}=1^*$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"$\\\\Tr_R e^{\\\\Phi}$\"\>", ",", "\<\"$R$\"\>", 
+    ",", "\<\"$\\\\Phi$\"\>", ",", "\<\"${\\\\cal N}=1^*$\"\>", 
+    ",", "\<\"${\\\\cal N}=1^*$\"\>", ",", "\<\"$S^3$\"\>", 
+    ",", "\<\"$S^3/Z_q$\"\>", ",", "\<\"${\\\\cal N}=1^*$\"\>", 
+    ",", "\<\"${\\\\cal N}=4$\"\>", ",", "\<\"$R\\\\times S^3$\"\>", 
+    ",", "\<\"$\\\\Tr_R e^{\\\\Phi}$\"\>", ",", "\<\"${\\\\cal N}=1^*$\"\>", 
+    ",", "\<\"$N$\"\>", ",", "\<\"${\\\\cal N}=1^*$\"\>", 
+    ",", "\<\"${\\\\cal N}=4$\"\>", ",", "\<\"$SU(2)$\"\>", 
+    ",", "\<\"${\\\\cal N}=1^*$\"\>", ",", "\<\"$N$\"\>", ",", "\<\"$N$\"\>", 
+    ",", "\<\"$N_0$\"\>", ",", "\<\"$N$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"${\\\\cal N}=4$\"\>", ",", "\<\"$N$\"\>", ",", "\<\"$1/N$\"\>", 
+    ",", "\<\"${\\\\cal N}=1^*$\"\>", ",", "\<\"$N$\"\>", ",", "\<\"$N$\"\>", 
+    ",", "\<\"${\\\\cal N}=1^*$\"\>", ",", "\<\"${\\\\cal N}=1^*$\"\>", 
+    ",", "\<\"$S^3$\"\>", ",", "\<\"$S^2$\"\>", ",", "\<\"$S^3$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$S^3$\"\>", ",", "\<\"$SU(2)$\"\>", 
+    ",", "\<\"$SU(2)$\"\>", ",", "\<\"$0\\\\leq \\\\theta\\\\leq \\\\pi$\"\>",
+     ",", "\<\"$0\\\\leq \\\\varphi < 2\\\\pi$\"\>", 
+    ",", "\<\"$0\\\\leq \\\\psi < 4\\\\pi$\"\>", ",", "\<\"$S^3$\"\>", 
+    ",", "\<\"$SO(4)=SU(2)\\\\times SU(2)$\"\>", ",", "\<\"$SU(2)$\"\>", 
+    ",", "\<\"$g$\"\>", ",", "\<\"$SU(2,2|4)$\"\>", ",", "\<\"$SO(4)$\"\>", 
+    ",", "\<\"$S^3$\"\>", ",", "\<\"$2/\\\\mu$\"\>", ",", "\<\"$E^i$\"\>", 
+    ",", "\<\"$E^i$\"\>", ",", "\<\"$M=\\\\theta,\\\\varphi,\\\\psi$\"\>", 
+    ",", "\<\"$E^M_i$\"\>", ",", "\<\"$E^i_M$\"\>", ",", "\<\"$SU(2)$\"\>", 
+    ",", "\<\"$[{\\\\cal{L}}_i,{\\\\cal{L}}_j]=i\\\\epsilon_{ijk}{\\\\cal{L}}_\
+k$\"\>", ",", "\<\"$S^3$\"\>", ",", "\<\"$U(1)$\"\>", 
+    ",", "\<\"$S^2=SU(2)/U(1)$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"$\\\\theta$\"\>", ",", "\<\"$\\\\varphi$\"\>", 
+    ",", "\<\"$0\\\\leq\\\\theta <\\\\pi$\"\>", 
+    ",", "\<\"$0<\\\\theta\\\\leq\\\\pi$\"\>", ",", "\<\"$SU(2)$\"\>", 
+    ",", "\<\"$L$\"\>", ",", "\<\"$S^2$\"\>", ",", "\<\"$h$\"\>", 
+    ",", "\<\"$U(1)$\"\>", ",", "\<\"$y=\\\\psi\\\\pm\\\\varphi$\"\>", 
+    ",", "\<\"$L$\"\>", ",", "\<\"$\\\\varphi$\"\>", 
+    ",", "\<\"$\\\\theta=0,\\\\pi$\"\>", ",", "\<\"$S^2$\"\>", 
+    ",", "\<\"$i=1,2$\"\>", 
+    ",", "\<\"$-iL^{-1}dL=\\\\mu e^i\\\\sigma_i/2$\"\>", ",", "\<\"$S^2$\"\>",
+     ",", "\<\"$1/\\\\mu$\"\>", 
+    ",", "\<\"$\\\\partial_y \\\\rightarrow -iq$\"\>", ",", "\<\"$q$\"\>", 
+    ",", "\<\"$q$\"\>", 
+    ",", "\<\"$q=0, \\\\pm \\\\frac{1}{2}, \\\\pm 1, \\\\pm \\\\frac{3}{2},\\\
+\\cdots$\"\>", ",", "\<\"$y$\"\>", ",", "\<\"$4\\\\pi$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$SU(2)$\"\>", 
+    ",", "\<\"$[L_i^{(q)},L_j^{(q)}]=i\\\\epsilon_{ijk}L_k^{(q)} $\"\>", 
+    ",", "\<\"$q=0$\"\>", ",", "\<\"$S^2$\"\>", ",", "\<\"$R^3$\"\>", 
+    ",", "\<\"$S^2$\"\>", ",", "\<\"$SU(2)$\"\>", ",", "\<\"$SU(2)$\"\>", 
+    ",", "\<\"$g$\"\>", ",", "\<\"$S^2$\"\>", ",", "\<\"$R\\\\times S^2$\"\>",
+     ",", "\<\"$S^2$\"\>", ",", "\<\"$SU(2|4)$\"\>"}], "}"}]}, {
+  2,"\<\"equation\"\>"->
+  RowBox[{"{", 
+   RowBox[{"\<\"\\\\begin{equation}\\ng=e^{-i\\\\varphi \\\\sigma_3/2}e^{-i\\\
+\\theta \\\\sigma_2/2}e^{-i\\\\psi \\\\sigma_3/2},\\n\\\\label{Euler \
+angles}\\n\\\\end{equation}\"\>", 
+    ",", "\<\"\\\\begin{equation}\\ndgg^{-1}=-i\\\\mu E^i \\\\sigma_i/2,\\n\\\
+\\label{right-invariant 1-form}\\n\\\\end{equation}\"\>", 
+    ",", "\<\"\\\\begin{equation}\\ndE^i-\\\\frac{\\\\mu}{2}\\\\epsilon_{ijk}\
+E^j\\\\wedge E^k=0.\\\\label{Maure-Cartan}\\n\\\\end{equation}\"\>", 
+    ",", "\<\"\\\\begin{equation}\\nds^2=E^iE^i=\\\\frac{1}{\\\\mu^2}\\\\left(\
+\\nd\\\\theta^2+\\\\sin^2\\\\theta d\\\\varphi^2 +(d\\\\psi+\\\\cos\\\\theta \
+d\\\\varphi)^2\\\\right).\\n\\\\label{metric of S^3}\\n\\\\end{equation}\"\>",
+     ",", "\<\"\\\\begin{equation}\\n{\\\\cal{L}}_i=-\\\\frac{i}{\\\\mu}E^M_i\
+\\\\partial_M,\\n\\\\label{definition of Killing \
+vector}\\n\\\\end{equation}\"\>"}], "}"}]}, {3,"\<\"align\"\>"->
+  RowBox[{"{", 
+   RowBox[{"\<\"\\\\begin{align}\\nS_{CS}=\\\\frac{k}{4\\\\pi}\\\\int_{S^3}\\\
+\\mbox{Tr}\\\\left(A\\\\wedge dA+\\\\frac{2}{3}A\\\\wedge A\\\\wedge \
+A\\\\right).\\n\\\\label{CS on S^3}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nA=iX_iE^i.\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nS_{CS}=-\\\\frac{k}{4\\\\pi}\\\\int \
+\\\\frac{d\\\\Omega_3}{(\\\\mu/2)^3}\\n\\\\mbox{Tr}\\\\left(i\\\\mu\\\\\
+epsilon^{ijk}X_i{\\\\cal L}_jX_k+\\\\mu \
+X_i^2+\\\\frac{2i}{3}\\\\epsilon^{ijk}X_iX_jX_k\\\\right),\\n\\\\end{align}\"\
+\>", ",", "\<\"\\\\begin{align}\\nS_{BF}=-\\\\frac{1}{g_{BF}^2\\\\mu}\\\\int \
+\\\\frac{d\\\\Omega_2}{\\\\mu^2}\\n\\\\mbox{Tr}\\\\left(i\\\\mu\\\\epsilon^{\
+ijk}X_iL^{(0)}_jX_k+\\\\mu \
+X_i^2+\\\\frac{2i}{3}\\\\epsilon^{ijk}X_iX_jX_k\\\\right),\\n\\\\label{BF \
+with mass term on S^2}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nN_1=\\\\sin\\\\theta\\\\cos\\\\varphi, \\\\;\
+\\\\;\\\\; N_2=\\\\sin\\\\theta\\\\sin\\\\varphi,\\\\;\\\\;\\\\; \
+N_3=\\\\cos\\\\theta.\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n&L^{(0)\\\\mu}_iL^{(0)\\\\nu}_i=-g^{\\\\mu\\\
+\\nu}, \\\\;\\\\;\\\\;\\nN_iN_i=1, \\\\;\\\\;\\\\;\\nL^{(0)\\\\mu}_iN_i=0, \\\
+\\nonumber\\\\\\\\\\n&L^{(0)\\\\mu}_i\\\\partial_{\\\\mu}L^{(0)\\\\nu}_j-L^{(\
+0)\\\\mu}_j\\\\partial_{\\\\mu}L^{(0)\\\\nu}_i=i\\\\epsilon_{ijk}L^{(0)\\\\nu}\
+_k,\\n\\\\nonumber\\\\\\\\\\n&L^{(0)\\\\mu}_i\\\\partial_{\\\\mu}N_j-L^{(0)\\\
+\\mu}_j\\\\partial_{\\\\mu}N_i=2i\\\\epsilon_{ijk}N_k, \
+\\\\nonumber\\\\\\\\\\n&\\\\epsilon_{ijk}N_iL^{(0)\\\\mu}_jL^{(0)\\\\nu}_k=-\\\
+\\epsilon^{\\\\mu\\\\nu},\\n\\\\label{relations}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nX_i=\\\\mu (i \
+L^{(0)\\\\mu}_ia_{\\\\mu}+N_i\\\\chi).\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nS_{BF}=-\\\\frac{\\\\mu^2}{g_{BF}^2}\\\\int\\\
+\\frac{d\\\\Omega_2}{\\\\mu^2}\\n\\\\mbox{Tr}\\\\left(\\\\chi\\\\epsilon^{\\\\\
+mu\\\\nu} f_{\\\\mu\\\\nu}-\\\\chi^2\\\\right),\\n\\\\label{BF with mass term \
+on S^2 2}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nS_{2dYM}=\\\\frac{\\\\mu^4}{g_{YM}^2}\\\\int \
+\\\\frac{d\\\\Omega_2}{\\\\mu^2}\\n\\\\mbox{Tr}\\\\left(\\\\frac{1}{4}f^{\\\\\
+mu\\\\nu}f_{\\\\mu\\\\nu}\\\\right),\\n\\\\label{2d YM}\\n\\\\end{align}\"\>",
+     ",", "\<\"\\\\begin{align}\\nS=-\\\\frac{1}{g^2}\\\\mbox{Tr}\\\\left(X_i^\
+2+\\\\frac{i}{3}\\\\epsilon^{ijk}X_i[X_j,X_k]\\\\right),\\n\\\\label{N=1^* \
+matrix model}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n\\\\hat{X}_i=L_i=\\\\left(\\n\\\\begin{array}\
+{cccc}\\nL^{[j_1]}_i &&& \\\\\\\\\\n& L^{[j_2]}_i && \\\\\\\\\\n&& \\\\ddots \
+& \\\\\\\\\\n&&& L^{[j_N]}_i\\n\\\\end{array} \\\\right),\\n\\\\label{matrix \
+background}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nN_0\\\\rightarrow\\\\infty \\\\;\\\\;\\\\; \
+\\\\mbox{with} \\\\;\\\\;\\\\; \
+\\n\\\\frac{N_0}{g^2}=\\\\frac{4\\\\pi}{g_{BF}^2}=-\\\\frac{8\\\\pi^2}{g_{YM}^\
+2A}=\\\\mbox{fixed},\\n\\\\label{limit}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n\\\\mu \
+L^{(0)}_i+\\\\hat{X}_i=\\\\mu\\\\mbox{diag}(L^{(q_1)}_i,L^{(q_2)}_i,\\\\cdots,\
+L^{(q_N)}_i),\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n&\\\\hat{\\\\chi}=-\\\\mbox{diag}(q_1,q_2,\\\
+\\cdots,q_N), \\\\nonumber\\\\\\\\\\n&\\\\hat{a}_{\\\\theta}=0, \
+\\\\nonumber\\\\\\\\\\n&\\\\hat{a}_{\\\\varphi}=(\\\\cos\\\\theta \\\\mp 1) \
+\\\\hat{\\\\chi},\\n\\\\label{monopole solution}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nZ=X_1+iX_2, \\\\;\\\\;\\\\; \
+Z^{\\\\dagger}=X_1-iX_2,\\\\;\\\\;\\\\; \\\\Phi=X_3.\\n\\\\label{redefinition \
+of matrices}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n{\\\\cal Z}=\\\\lim_{\\\\e\\\\to0}\\\\int \
+d\\\\Phi dZ dZ^{\\\\dagger} \
+e^{-\\\\frac{i}{g^2}\\\\Tr(Z[\\\\Phi,Z^{\\\\dagger}]+(1-i\\\\epsilon)ZZ^{\\\\\
+dagger}+\\\\Phi^2)},\\n\\\\label{partition function of N=1^* matrix model}\\n\
+\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n{\\\\cal Z}=\\\\frac{1}{M !}\\\\lim_{\\\\e\\\
+\\to0}\\\\int \\\\prod_i d\\\\phi_i \\\\prod_{i\\\\neq \
+j}\\\\frac{\\\\phi_i-\\\\phi_j}{\\\\phi_i-\\\\phi_j+1-i\\\\epsilon} \\ne^{-\\\
+\\frac{i}{g^2}\\\\sum_i\\\\phi_i^2}.\\n\\\\label{partition function of N=1^* \
+matrix model 2}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n{\\\\cal \
+Z}=\\\\frac{1}{2}\\\\lim_{\\\\e\\\\to 0}\\\\int d\\\\phi_1 d\\\\phi_2 \
+\\n\\\\frac{(\\\\phi_1-\\\\phi_2)(\\\\phi_2-\\\\phi_1)}{(\\\\phi_1-\\\\phi_2+\
+1-i\\\\epsilon)(\\\\phi_2-\\\\phi_1+1-i\\\\epsilon)}\\ne^{-\\\\frac{i}{g^2}(\\\
+\\phi_1^2+\\\\phi_2^2)}.\\n\\\\label{2 times 2}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n\\\\lim_{\\\\e\\\\to \
+0}\\\\frac{1}{x-i\\\\epsilon}=P.V.\\\\:\\\\frac{1}{x}+i\\\\pi\\\\delta(x),\\n\
+\\\\label{principal value}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n{\\\\cal Z}&=\\\\frac{1}{2}P.V.\\\\!\\\\int \
+d\\\\phi_1 d\\\\phi_2\\\\frac{(\\\\phi_1-\\\\phi_2)(\\\\phi_2-\\\\phi_1)}{(\\\
+\\phi_1-\\\\phi_2+1)(\\\\phi_2-\\\\phi_1+1)}\\ne^{-\\\\frac{i}{g^2}(\\\\phi_1^\
+2+\\\\phi_2^2)} \\\\nonumber\\\\\\\\\\n&\\\\quad -\\\\frac{i\\\\pi}{4}\\\\int \
+d\\\\phi_1 \
+\\\\left(\\ne^{-\\\\frac{i}{g^2}(\\\\phi_1^2+(\\\\phi_1+1)^2)}+e^{-\\\\frac{i}\
+{g^2}(\\\\phi_1^2+(\\\\phi_1-1)^2)}\\n\\\\right) \
+\\\\nonumber\\\\\\\\\\n&=\\\\frac{1}{2}P.V.\\\\!\\\\int d\\\\phi_1 d\\\\phi_2\
+\\\\frac{(\\\\phi_1-\\\\phi_2)(\\\\phi_2-\\\\phi_1)}{(\\\\phi_1-\\\\phi_2+1)(\
+\\\\phi_2-\\\\phi_1+1)}\\ne^{-\\\\frac{i}{g^2}(\\\\phi_1^2+\\\\phi_2^2)} \
+\\\\nonumber\\\\\\\\\\n&\\\\quad -\\\\frac{i\\\\pi}{2} e^{-\\\\frac{i}{2g^2}}\
+\\\\int d\\\\phi \\ne^{-\\\\frac{2i}{g^2}\\\\phi^2}.\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n\\\\prod_{i\\\\neq \
+j}\\\\frac{\\\\phi_i-\\\\phi_j}{\\\\phi_i-\\\\phi_j+1-i\\\\epsilon},\\n\\\\\
+end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n&\\\\left(\\\\frac{-i\\\\pi}{2}\\\\right)^{\\\
+\\sum_{s=1}^N2j_s}\\\\times\\n\\\\delta(\\\\phi_1^{(1)}-\\\\phi_2^{(1)}-1)\\\\\
+delta(\\\\phi_2^{(1)}-\\\\phi_3^{(1)}-1)\\\\cdots \
+\\\\delta(\\\\phi_{2j_1}^{(1)}\\n-\\\\phi_{2j_1+1}^{(1)}-1)\\n\\\\nonumber\\\\\
+\\\\\\n&\\\\times \\n\\\\delta(\\\\phi_1^{(2)}-\\\\phi_2^{(2)}-1)\\\\delta(\\\
+\\phi_2^{(2)}-\\\\phi_3^{(2)}-1)\\\\cdots \
+\\\\delta(\\\\phi_{2j_2}^{(2)}\\n-\\\\phi_{2j_2+1}^{(2)}-1)\\n\\\\nonumber\\\\\
+\\\\\\n&\\\\times \\\\cdots \\\\nonumber\\\\\\\\\\n&\\\\times \\n\\\\delta(\\\
+\\phi_1^{(N)}-\\\\phi_2^{(N)}-1)\\\\delta(\\\\phi_2^{(N)}-\\\\phi_3^{(N)}-1)\\\
+\\cdots \\n\\\\delta(\\\\phi_{2j_N}^{(N)}-\\\\phi_{2j_N+1}^{(N)}-1),\\n\\\\\
+label{product of delta functions}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n\\\\Phi=\\\\diag(\\\\phi_1^{(1)},\\\\cdots,\\\
+\\phi_{2j_1+1}^{(1)},\\n\\\\phi_1^{(2)},\\\\cdots,\\\\phi_{2j_2+1}^{(2)},\\\\\
+cdots,\\n\\\\phi_1^{(N)},\\\\cdots,\\\\phi_{2j_N+1}^{(N)}),\\n\\\\label{Phi}\\\
+n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n&{\\\\cal \
+N}_r(-i\\\\pi)^{M-N}\\\\prod_{s=1}^N\\\\frac{1}{2j_s+1}\\n P.V.\\\\! \\\\int \
+\\\\prod_{s=1}^Nda_s\\n\\\\prod_{s\\\\neq \
+t}\\\\prod_{m_s=-j_s}^{j_s}\\\\prod_{m_t=-j_t}^{j_t}\\n\\\\frac{a_s+m_s-a_t-m_\
+t}{a_s+m_s-a_t-m_t+1} \
+\\\\nonumber\\\\\\\\\\n&\\\\qquad\\\\qquad\\\\qquad\\\\qquad\\\\qquad \
+\\\\times\\ne^{-\\\\frac{i}{g^2}\\\\sum_{s=1}^N\\\\sum_{m_s=-j_s}^{j_s}(a_s+m_\
+s)^2},\\n\\\\label{part of Z}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n{\\\\cal N}_r=\\\\prod\\\\frac{1}{(\\\\sharp\
+\\\\mbox{ of blocks with the same length})!}.\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n\\\\prod_{s=1}^N\\\\left(\\\\frac{-i\\\\pi}{\
+2}\\\\right)^{2j_s}\\n\\\\sum_{s=1}^N\\\\prod_{k=2}^{2j_s}\\\\left(\\\\frac{k^\
+2}{k^2-1}\\\\right)^{2j_s-k+1}\\n=(-i\\\\pi)^{M-N}\\\\prod_{s=1}^N\\\\frac{1}{\
+2j_s+1}.\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n\\\\sum_{s=1}^N\\\\sum_{m_s=-j_s}^{j_s}(a_s+\
+m_s)^2\\n=\\\\sum_{s=1}^N\\\\left((2j_s+1)a_s^2+\\\\frac{1}{3}j_s(j_s+1)(2j_s+\
+1)\\\\right).\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n\\\\prod_{s\\\\neq \
+t}\\\\prod_{m_s=-j_s}^{j_s}\\\\prod_{m_t=-j_t}^{j_t}\\n\\\\frac{a_s+m_s-a_t-m_\
+t}{a_s+m_s-a_t-m_t+1}\\n&=\\\\prod_{s\\\\neq \
+t}\\\\prod_{J=|j_s-j_t|}^{j_s+j_t}\\\\prod_{m=-J}^J \
+\\n\\\\frac{m+a_s-a_t}{1+m+a_s-a_t}     \
+\\\\nonumber\\\\\\\\\\n&=\\\\prod_{s\\\\neq \
+t}\\\\prod_{J=|j_s-j_t|}^{j_s+j_t}\\\\frac{J+a_s-a_t}{-J-1+a_s-a_t} \
+\\\\nonumber\\\\\\\\\\n&=\\\\prod_{s< \
+t}\\\\frac{(j_s-j_t)^2-(a_s-a_t)^2}{(j_s+j_t+1)^2-(a_s-a_t)^2}.\\n\\\\end{\
+align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n{\\\\cal Z}=&\\\\sum_{r} {\\\\cal N}_r (-i\\\
+\\pi)^{M-N}\\\\prod_{s=1}^N\\\\frac{1}{2j_s+1}\\n\\\\;e^{-\\\\frac{i}{3g^2}\\\
+\\sum_{s=1}^N\\\\mbox{tr}(L_i^{[j_s]})^2} \\\\nonumber\\\\\\\\\\n&\\\\times \
+P.V. \\\\! \\\\int \\\\prod_{s=1}^Nda_s \\n\\\\prod_{s< \
+t}\\\\frac{(j_s-j_t)^2-(a_s-a_t)^2}{(j_s+j_t+1)^2-(a_s-a_t)^2}\\ne^{-\\\\frac{\
+i}{g^2}\\\\sum_{s=1}^N(2j_s+1)a_s^2},\\n\\\\label{partition function of N=1^* \
+matrix model 3}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n\\\\calZ_{N} \
+=C'\\\\sum_{\\\\sum_sn_s=0}\\n\\\\int_{\\\\sum_sy_s=0} \\\\prod_{s=1}^N \
+dy_s\\n\\\\prod_{1\\\\leq s<t \\\\leq \
+N}\\\\left\\\\{\\n(y_s-y_t)^2-(n_s-n_t)^2\\n\\\\right\\\\}\\ne^{-\\\\frac{2\\\
+\\pi^2}{g_{\\\\rm YM}^2 \
+A}\\\\sum_{s=1}^N\\n\\\\left(\\ny_s^2\\n+n_s^2\\n\\\\right)},\\n\\\\label{MP \
+partition function}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nD_\\\\mu \
+f^{\\\\mu\\\\nu}=0,\\n\\\\label{equation of motion}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nS_{2dYM}= \\\\frac{\\\\mu^4}{g_{\\\\rm \
+YM}^2}\\\\int_{S^2} \\\\frac{d\\\\Omega_2}{\\\\mu^2} \
+\\\\Tr\\\\left(\\n\\\\frac{1}{4}f^{\\\\mu\\\\nu}f_{\\\\mu\\\\nu}\\n\\\\right) \
+\\n=\\\\frac{2\\\\pi^2}{g_{\\\\rm YM}^2 A}\\\\sum_{s=1}^N \
+n_s^2.\\n\\\\label{action with theta term}\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n(\\\\theta,\\\\varphi,\\\\psi)\\\\sim \
+(\\\\theta,\\\\varphi+2\\\\pi,\\\\psi+2\\\\pi)\\\\sim \
+(\\\\theta,\\\\varphi,\\\\psi+4\\\\pi).\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\ng=L\\\\cdot h\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n&L=e^{-i\\\\varphi \
+\\\\sigma_3/2}e^{-i\\\\theta \\\\sigma_2/2}e^{\\\\pm i\\\\varphi \
+\\\\sigma_3/2}, \\\\nonumber\\\\\\\\ \\n&h=e^{-i(\\\\psi\\\\pm\\\\varphi) \
+\\\\sigma_3/2}. \\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\n&e^1=\\\\frac{1}{\\\\mu}(\\\\pm\\\\sin\\\\\
+varphi d\\\\theta+\\\\sin\\\\theta\\\\cos\\\\varphi d\\\\varphi), \
+\\\\nonumber\\\\\\\\\\n&e^2=\\\\frac{1}{\\\\mu}(-\\\\cos\\\\varphi d\\\\theta \
+\\\\pm \\\\sin\\\\theta\\\\sin\\\\varphi d\\\\varphi).\\n\\\\end{align}\"\>", 
+    ",", "\<\"\\\\begin{align}\\nds^2=e^ie^i=\\\\frac{1}{\\\\mu^2}(d\\\\theta^\
+2+\\\\sin^2\\\\theta d\\\\varphi^2).\\n\\\\label{metric of \
+S^2}\\n\\\\end{align}\"\>"}], "}"}]}, {4,"\<\"eqnarray\"\>"->
+  RowBox[{"{", 
+   RowBox[{"\<\"\\\\begin{eqnarray}\\n&&E^1=\\\\frac{1}{\\\\mu}(-\\\\sin \
+\\\\varphi d\\\\theta + \\\\sin\\\\theta\\\\cos\\\\varphi \
+d\\\\psi),\\\\nonumber\\\\\\\\\\n&&E^2=\\\\frac{1}{\\\\mu}(\\\\cos \\\\varphi \
+d\\\\theta + \\\\sin\\\\theta\\\\sin\\\\varphi\\n \
+d\\\\psi),\\\\nonumber\\\\\\\\\\n&&E^3=\\\\frac{1}{\\\\mu}(d\\\\varphi + \
+\\\\cos\\\\theta d\\\\psi),\\n\\\\end{eqnarray}\"\>", 
+    ",", "\<\"\\\\begin{eqnarray}\\n&&{\\\\cal{L}}_1=-i\\\\left(-\\\\sin\\\\\
+varphi\\\\partial_{\\\\theta}-\\\\cot\\\\theta\\\\cos\\\\varphi\\\\partial_{\\\
+\\varphi}+\\\\frac{\\\\cos\\\\varphi}{\\\\sin\\\\theta}\\\\partial_{\\\\psi}\\\
+\\right),\\\\nonumber\\\\\\\\\\n&&{\\\\cal{L}}_2=-i\\\\left(\\\\cos\\\\varphi\
+\\\\partial_{\\\\theta}-\\\\cot\\\\theta\\\\sin\\\\varphi\\\\partial_{\\\\\
+varphi}+\\\\frac{\\\\sin\\\\varphi}{\\\\sin\\\\theta}\\\\partial_{\\\\psi}\\\\\
+right),\\\\nonumber\\\\\\\\\\n&&{\\\\cal{L}}_3=-i\\\\partial_{\\\\varphi}.\\\\\
+label{Killing vector}\\n\\\\end{eqnarray}\"\>", 
+    ",", "\<\"\\\\begin{eqnarray}\\n&&L_1^{(q)}=i(\\\\sin\\\\varphi\\\\\
+partial_{\\\\theta}+\\n\\\\cot\\\\theta\\\\cos\\\\varphi\\\\partial_{\\\\\
+varphi})-\\nq\\\\frac{1\\\\mp \
+\\\\cos\\\\theta}{\\\\sin\\\\theta}\\\\cos\\\\varphi, \
+\\\\nonumber\\\\\\\\\\n&&L_2^{(q)}=i(-\\\\cos\\\\varphi\\\\partial_{\\\\theta}\
++\\n\\\\cot\\\\theta\\\\sin\\\\varphi\\\\partial_{\\\\varphi})-\\nq\\\\frac{1\
+\\\\mp \\\\cos\\\\theta}{\\\\sin\\\\theta}\\\\sin\\\\varphi, \\\\nonumber\\\\\
+\\\\\\n&&L_3^{(q)}=-i\\\\partial_{\\\\varphi}\\\\mp q ,\\n\\\\label{monopole \
+angular momentum}\\n\\\\end{eqnarray}\"\>"}], "}"}]}, {5,"\<\"\\\\be\"\>"->
+  RowBox[{
+  "{", "\<\"\\\\be\\n\\\\calZ_{N} =\\nC\\\\sum_{\\\\sum_sn_s=0}\\n\\\\int_{\\\
+\\sum_sa'_s=0} \\\\prod_{s=1}^N da'_s\\n\\\\prod_{1\\\\leq s<t \\\\leq \
+N}\\\\left\\\\{\\n(a'_s-a'_t)^2-\\\\frac{1}{4}(n_s-n_t)^2\\n\\\\right\\\\}\\\
+ne^{\\\\frac{8\\\\pi^2i}{g_{\\\\rm YM}^2A}\\\\sum_{s=1}^N\\n\\\\left({a'_s}^2\
+\\n+\\\\frac{n_s^2}{4}\\n\\\\right)},\\n\\\\ee\"\>", "}"}]}, {
+  6,"\<\"\\\\[\"\>"->
+  RowBox[{"{", 
+   RowBox[{"\<\"\\\\[\\n{\\\\cal Z} = \\\\lim_{\\\\e\\\\to0}\\\\int d\\\\Phi \
+\\\\frac{1}{\\\\det([\\\\Phi,\\\\cdot]+1-i\\\\e)}e^{-\\\\frac{i}{g^2}\\\\Phi^\
+2},\\n\\\\]\"\>", 
+    ",", "\<\"\\\\[\\nV(\\\\vec{a},\\\\vec{d},\\\\lambda)=\\\\sum_{s=1}^{N} \
+\\\\left(d_s a_s^2 \
++\\\\frac{1}{12}d_s(d_s^2-1)\\\\right)+\\\\lambda(\\\\sum_{s=1}^N d_s - \
+M),\\n\\\\]\"\>", ",", "\<\"\\\\[\\nd_s \\\\equiv N_0 + n_s,\\n\\\\]\"\>"}], 
+   "}"}]}}, 1,
+  ImageSize->Automatic]], "Output",
+ CellChangeTimes->{{4.006574736912572*^9, 4.00657477171038*^9}, {
+  4.006574802111003*^9, 4.006574808359124*^9}},
+ CellLabel->"Out[216]=",
+ CellID->59342885,ExpressionUUID->"6657f9d8-f75b-4819-8eea-3228f5092177"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Generalizations & Extensions", "ExampleSection",ExpressionUUID->
+   "0cc33d7f-61a8-41fe-bf59-ed935c2e42ee"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->993959633,ExpressionUUID->"2cf1fd91-6798-4e2f-8ef7-1f9b36af9102"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Options", "ExampleSection",ExpressionUUID->
+   "034870b7-8135-46b7-9e30-c65de6d10dd5"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->204261818,ExpressionUUID->"a8a5639c-3c4b-48f5-be60-4359b3011b5b"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "XXXX", "ExampleSubsection",ExpressionUUID->
+   "1706a1d8-aa90-4d43-950d-f409746ce642"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->1349507220,ExpressionUUID->"f992477d-ce2c-4a53-bfba-f9ea65140b32"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "XXXX", "ExampleSubsection",ExpressionUUID->
+   "06ee9498-f9f9-40fc-a13b-9afbd8dd98ea"],
+  $Line = 0; Null]], "ExampleSubsection",
+ CellID->1593050573,ExpressionUUID->"9542df4f-1819-4d5b-8a22-7272850e03f9"]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Applications", "ExampleSection",ExpressionUUID->
+   "3e9364e2-e000-4f99-a4ea-3e68fc373909"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1722353262,ExpressionUUID->"5e709f0a-cdc5-4517-ab96-13eef7bef269"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Properties & Relations", "ExampleSection",ExpressionUUID->
+   "87f632a1-e54f-4ed8-b6d1-fac90c6d2f21"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1659196521,ExpressionUUID->"ae882b1f-0fc7-4260-9a24-05f6852c35d9"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Possible Issues", "ExampleSection",ExpressionUUID->
+   "bc0efb20-347d-45a6-bd85-6935313caabb"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1040772152,ExpressionUUID->"a09cf42d-263b-4312-ae2b-82b54e439cbc"],
+
+Cell["The requested type of equation may be missing:", "ExampleText",
+ CellChangeTimes->{{3.9312446774145393`*^9, 3.9312447054777117`*^9}, {
+  4.0065746566418533`*^9, 4.0065746931789007`*^9}},
+ CellID->789695479,ExpressionUUID->"0c91a935-8fa5-40df-94ef-bd4f3188ca61"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArXivTeXFormulae", "[", 
+  RowBox[{"\"\<1412.8638\>\"", ",", "\"\<equation\>\""}], "]"}]], "Input",
+ CellLabel->"In[206]:=",
+ CellID->275420540,ExpressionUUID->"34edd5f0-9dfd-4c1e-944b-09c1c6454b37"],
+
+Cell[BoxData[
+ RowBox[{"{", "}"}]], "Output",
+ CellChangeTimes->{4.006574684780026*^9},
+ CellLabel->"Out[206]=",
+ CellID->477531320,ExpressionUUID->"91d203af-5939-4094-9453-abe1c9674be8"]
+}, Open  ]],
+
+Cell["In general there may be no formula at all in some paper.", "ExampleText",
+ CellChangeTimes->{{4.006574695768364*^9, 4.006574720668013*^9}},
+ CellID->752506437,ExpressionUUID->"1dc654d4-86bc-484b-a679-dbb359a99aa7"]
+}, Open  ]],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Interactive Examples", "ExampleSection",ExpressionUUID->
+   "923363cb-4363-49d7-a323-7d140bc3c82a"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1003253849,ExpressionUUID->"9c5b34c6-79c5-4e6d-bca5-1657f5ea3e0f"],
+
+Cell[BoxData[
+ InterpretationBox[Cell[
+  "Neat Examples", "ExampleSection",ExpressionUUID->
+   "113b726d-6d6b-4a6a-99cf-ce53dd498e27"],
+  $Line = 0; Null]], "ExampleSection",
+ CellID->1793327546,ExpressionUUID->"8321bf18-384c-4f9e-a619-fbdac419f398"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Metadata", "MetadataSection",
+ CellID->523079977,ExpressionUUID->"edff811a-5f5f-454e-95dc-5ba239bc4e58"],
+
+Cell[TextData[{
+ "New in: ",
+ Cell["XX", "HistoryData",
+  CellTags->"New",ExpressionUUID->"8a64ba41-0fb9-42b5-9688-3edb9b956d40"],
+ " | Modified in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Modified",ExpressionUUID->"090a5585-6008-4754-a432-834879c17abc"],
+ " | Obsolete in: ",
+ Cell[" ", "HistoryData",
+  CellTags->"Obsolete",ExpressionUUID->
+  "fd349638-a4a5-4c3d-8fff-75b3ba909e6f"]
+}], "History",
+ CellID->1754606268,ExpressionUUID->"5e6831e3-af39-48a2-aaf2-2b638b360ce2"],
+
+Cell[CellGroupData[{
+
+Cell[TextData[{
+ "Categorization",
+ Cell[BoxData[
+  TemplateBox[{"Metadata", 
+    Cell[
+     BoxData[
+      FrameBox[
+       Cell[
+       "Metadata such as page URI, context, and type of documentation page.", 
+        "MoreInfoText"], BaseStyle -> "IFrameBox"]], "MoreInfoTextOuter"]},
+   "MoreInfoOpenerButtonTemplate"]],ExpressionUUID->
+  "e00f878c-06f5-4aed-a420-f82c8a223779"]
+}], "CategorizationSection",
+ CellID->422105672,ExpressionUUID->"a8eeb999-9b50-4ab3-a860-61ad9a3631ef"],
+
+Cell["Symbol", "Categorization",
+ CellLabel->"Entity Type",
+ CellID->1191543263,ExpressionUUID->"85d599bd-aabf-4a3a-b77d-5301f5ae20d8"],
+
+Cell["DanieleGregori/ArXivExplore", "Categorization",
+ CellLabel->"Paclet Name",
+ CellID->1674062268,ExpressionUUID->"411808c6-a68c-48d6-97ca-1248ae20dfde"],
+
+Cell["DanieleGregori`ArXivExplore`", "Categorization",
+ CellLabel->"Context",
+ CellID->1781278929,ExpressionUUID->"fefadc08-df2f-4446-9bde-db167691fad2"],
+
+Cell["DanieleGregori/ArXivExplore/ref/ArXivTeXFormulae", "Categorization",
+ CellLabel->"URI",
+ CellID->2032920523,ExpressionUUID->"def1e059-1c69-4ab0-a628-f5629a6c5840"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Keywords", "KeywordsSection",
+ CellID->1648080376,ExpressionUUID->"202d21c1-d877-4765-9561-b37206c29a9c"],
+
+Cell["XXXX", "Keywords",
+ CellID->1042800426,ExpressionUUID->"b7c0e4a1-f7d4-49d9-95ad-2bc14d50c6b4"]
+}, Closed]],
+
+Cell[CellGroupData[{
+
+Cell["Syntax Templates", "TemplatesSection",
+ CellID->732716615,ExpressionUUID->"dd42980f-9e47-4f3b-8327-10ca2406492f"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Additional Function Template",
+ CellID->1096916407,ExpressionUUID->"abbef124-2ffd-4bba-8c13-5b0ffc84291e"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Arguments Pattern",
+ CellID->1874426601,ExpressionUUID->"0d643bc7-b8d5-405f-92ec-68b6a3dececf"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Local Variables",
+ CellID->2050265164,ExpressionUUID->"e4f02896-5b67-481f-9e19-b6aed47817d3"],
+
+Cell[BoxData[""], "Template",
+ CellLabel->"Color Equal Signs",
+ CellID->284011586,ExpressionUUID->"c173de2f-4cb2-4361-9354-9adab222085b"]
+}, Closed]]
+}, Open  ]]
+},
+WindowSize->{700, 770},
+WindowMargins->{{5, Automatic}, {Automatic, 0}},
+TaggingRules-><|"Paclet" -> "DanieleGregori/ArXivExplore"|>,
+CellContext->"Global`",
+FrontEndVersion->"15.0 for Mac OS X x86 (64-bit) (July 2, 2026)",
+StyleDefinitions->FrontEnd`FileName[{"Wolfram"}, "FunctionPageStylesExt.nb", 
+  CharacterEncoding -> "UTF-8"],
+ExpressionUUID->"855ca4c0-1c71-479e-a77a-8e4d83afcf24"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{
+ "ExtendedExamples"->{
+  Cell[35333, 676, 487, 13, 56, "ExtendedExamplesSection",ExpressionUUID->"bd25946e-aecc-4893-bde1-665afa954720",
+   CellTags->"ExtendedExamples",
+   CellID->156974089]}
+ }
+*)
+(*CellTagsIndex
+CellTagsIndex->{
+ {"ExtendedExamples", 67023, 1284}
+ }
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 113, 1, 72, "ObjectName",ExpressionUUID->"135f25df-deca-4d6a-aafd-9ca64f27598a",
+ CellID->160370975],
+Cell[692, 25, 1769, 47, 135, "Usage",ExpressionUUID->"9f594606-45a1-43bc-a498-d5999287b224",
+ CellID->262999840]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2498, 77, 458, 13, 38, "SeeAlsoSection",ExpressionUUID->"3347e7c7-6c1a-4641-96f3-51b81a0e911b",
+ CellID->505961361],
+Cell[2959, 92, 1654, 42, 21, "SeeAlso",ExpressionUUID->"5faf38ef-5eac-4df5-a5e1-0e0a9aa1c986",
+ CellID->1804835854]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4650, 139, 435, 12, 39, "TechNotesSection",ExpressionUUID->"09cd9944-e5fe-4326-812d-641d0abc7054",
+ CellID->669684303],
+Cell[5088, 153, 100, 1, 17, "Tutorials",ExpressionUUID->"9ea14ae2-1005-4baf-bd7b-67c41106e3c8",
+ CellID->422286594]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5225, 159, 118, 1, 37, "MoreAboutSection",ExpressionUUID->"c316e1b4-6c6a-4bb9-a183-7a46095b7cdd",
+ CellID->2084815670],
+Cell[5346, 162, 101, 1, 17, "MoreAbout",ExpressionUUID->"4907e433-6b99-49af-8de7-127325dd1bd0",
+ CellID->1153781238]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5484, 168, 473, 13, 38, "RelatedLinksSection",ExpressionUUID->"88d97218-4e9a-48db-934a-3316e956eaff",
+ CellID->1971418303],
+Cell[5960, 183, 103, 1, 17, "RelatedLinks",ExpressionUUID->"c57cb92b-01ba-458f-85ce-11b99ae46eb0",
+ CellID->102228958]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6100, 189, 530, 14, 68, "ExamplesInitializationSection",ExpressionUUID->"97136e51-208d-4ff1-bea2-f5261faa4f39",
+ CellID->175179506],
+Cell[6633, 205, 186, 3, 46, "ExampleInitialization",ExpressionUUID->"10767136-e79e-4693-87e1-0f44a64ab107",
+ CellID->41877305]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6856, 213, 443, 12, 70, "PrimaryExamplesSection",ExpressionUUID->"35c1aa3f-6273-4a94-a5ab-64f530b5b0bd",
+ CellID->1604712566],
+Cell[7302, 227, 201, 2, 23, "ExampleText",ExpressionUUID->"16209a37-acdc-4711-8060-3ed5bf65dc35",
+ CellID->1309149258],
+Cell[CellGroupData[{
+Cell[7528, 233, 485, 11, 44, "Input",ExpressionUUID->"4aa2d723-3b44-43b7-893a-2074dbba6463",
+ CellID->2023512899],
+Cell[8016, 246, 164, 2, 21, "Echo",ExpressionUUID->"d4ef24e0-120c-4625-8d86-0e5874dd5342",
+ CellID->1296265482],
+Cell[8183, 250, 27101, 420, 252, "Output",ExpressionUUID->"3b8282fb-262d-4e9f-9a3e-9dd8a6e1c01d",
+ CellID->112357159]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[35333, 676, 487, 13, 56, "ExtendedExamplesSection",ExpressionUUID->"bd25946e-aecc-4893-bde1-665afa954720",
+ CellTags->"ExtendedExamples",
+ CellID->156974089],
+Cell[CellGroupData[{
+Cell[35845, 693, 242, 5, 32, "ExampleSection",ExpressionUUID->"0885d435-df75-4e43-b91c-6bf155514a73",
+ CellID->1153595307],
+Cell[36090, 700, 209, 2, 23, "ExampleText",ExpressionUUID->"a00e4241-d388-4895-83e2-313dc5542920",
+ CellID->1590013652],
+Cell[CellGroupData[{
+Cell[36324, 706, 650, 14, 44, "Input",ExpressionUUID->"689e1e78-1600-43fe-8f67-fd163bab10d2",
+ CellID->1380444715],
+Cell[36977, 722, 158, 2, 21, "Echo",ExpressionUUID->"baf69b45-0673-4aed-91ec-99ff66eb6a9f",
+ CellID->79694962],
+Cell[37138, 726, 23275, 361, 1101, "Output",ExpressionUUID->"6657f9d8-f75b-4819-8eea-3228f5092177",
+ CellID->59342885]
+}, Open  ]]
+}, Open  ]],
+Cell[60440, 1091, 264, 5, 32, "ExampleSection",ExpressionUUID->"2cf1fd91-6798-4e2f-8ef7-1f9b36af9102",
+ CellID->993959633],
+Cell[CellGroupData[{
+Cell[60729, 1100, 243, 5, 20, "ExampleSection",ExpressionUUID->"a8a5639c-3c4b-48f5-be60-4359b3011b5b",
+ CellID->204261818],
+Cell[60975, 1107, 247, 5, 23, "ExampleSubsection",ExpressionUUID->"f992477d-ce2c-4a53-bfba-f9ea65140b32",
+ CellID->1349507220],
+Cell[61225, 1114, 247, 5, 19, "ExampleSubsection",ExpressionUUID->"9542df4f-1819-4d5b-8a22-7272850e03f9",
+ CellID->1593050573]
+}, Open  ]],
+Cell[61487, 1122, 249, 5, 32, "ExampleSection",ExpressionUUID->"5e709f0a-cdc5-4517-ab96-13eef7bef269",
+ CellID->1722353262],
+Cell[61739, 1129, 259, 5, 20, "ExampleSection",ExpressionUUID->"ae882b1f-0fc7-4260-9a24-05f6852c35d9",
+ CellID->1659196521],
+Cell[CellGroupData[{
+Cell[62023, 1138, 252, 5, 20, "ExampleSection",ExpressionUUID->"a09cf42d-263b-4312-ae2b-82b54e439cbc",
+ CellID->1040772152],
+Cell[62278, 1145, 267, 3, 23, "ExampleText",ExpressionUUID->"0c91a935-8fa5-40df-94ef-bd4f3188ca61",
+ CellID->789695479],
+Cell[CellGroupData[{
+Cell[62570, 1152, 223, 4, 26, "Input",ExpressionUUID->"34edd5f0-9dfd-4c1e-944b-09c1c6454b37",
+ CellID->275420540],
+Cell[62796, 1158, 187, 4, 25, "Output",ExpressionUUID->"91d203af-5939-4094-9453-abe1c9674be8",
+ CellID->477531320]
+}, Open  ]],
+Cell[62998, 1165, 220, 2, 23, "ExampleText",ExpressionUUID->"1dc654d4-86bc-484b-a679-dbb359a99aa7",
+ CellID->752506437]
+}, Open  ]],
+Cell[63233, 1170, 257, 5, 32, "ExampleSection",ExpressionUUID->"9c5b34c6-79c5-4e6d-bca5-1657f5ea3e0f",
+ CellID->1003253849],
+Cell[63493, 1177, 250, 5, 20, "ExampleSection",ExpressionUUID->"8321bf18-384c-4f9e-a619-fbdac419f398",
+ CellID->1793327546]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[63780, 1187, 110, 1, 71, "MetadataSection",ExpressionUUID->"edff811a-5f5f-454e-95dc-5ba239bc4e58",
+ CellID->523079977],
+Cell[63893, 1190, 477, 12, 25, "History",ExpressionUUID->"5e6831e3-af39-48a2-aaf2-2b638b360ce2",
+ CellID->1754606268],
+Cell[CellGroupData[{
+Cell[64395, 1206, 484, 13, 20, "CategorizationSection",ExpressionUUID->"a8eeb999-9b50-4ab3-a860-61ad9a3631ef",
+ CellID->422105672],
+Cell[64882, 1221, 135, 2, 70, "Categorization",ExpressionUUID->"85d599bd-aabf-4a3a-b77d-5301f5ae20d8",
+ CellID->1191543263],
+Cell[65020, 1225, 156, 2, 70, "Categorization",ExpressionUUID->"411808c6-a68c-48d6-97ca-1248ae20dfde",
+ CellID->1674062268],
+Cell[65179, 1229, 153, 2, 70, "Categorization",ExpressionUUID->"fefadc08-df2f-4446-9bde-db167691fad2",
+ CellID->1781278929],
+Cell[65335, 1233, 169, 2, 70, "Categorization",ExpressionUUID->"def1e059-1c69-4ab0-a628-f5629a6c5840",
+ CellID->2032920523]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[65541, 1240, 111, 1, 20, "KeywordsSection",ExpressionUUID->"202d21c1-d877-4765-9561-b37206c29a9c",
+ CellID->1648080376],
+Cell[65655, 1243, 100, 1, 70, "Keywords",ExpressionUUID->"b7c0e4a1-f7d4-49d9-95ad-2bc14d50c6b4",
+ CellID->1042800426]
+}, Closed]],
+Cell[CellGroupData[{
+Cell[65792, 1249, 119, 1, 20, "TemplatesSection",ExpressionUUID->"dd42980f-9e47-4f3b-8327-10ca2406492f",
+ CellID->732716615],
+Cell[65914, 1252, 149, 2, 70, "Template",ExpressionUUID->"abbef124-2ffd-4bba-8c13-5b0ffc84291e",
+ CellID->1096916407],
+Cell[66066, 1256, 138, 2, 70, "Template",ExpressionUUID->"0d643bc7-b8d5-405f-92ec-68b6a3dececf",
+ CellID->1874426601],
+Cell[66207, 1260, 136, 2, 70, "Template",ExpressionUUID->"e4f02896-5b67-481f-9e19-b6aed47817d3",
+ CellID->2050265164],
+Cell[66346, 1264, 137, 2, 70, "Template",ExpressionUUID->"c173de2f-4cb2-4361-9354-9adab222085b",
+ CellID->284011586]
+}, Closed]]
+}, Open  ]]
+}
+]
+*)
+
