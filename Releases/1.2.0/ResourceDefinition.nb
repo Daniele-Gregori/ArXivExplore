@@ -20456,34 +20456,15 @@ that are otherwise beyond the scope of the paclet documentation.",
  CellTags->{"Author Notes", "TemplateCellGroup"},
  CellID->427099699,ExpressionUUID->"9ccedfc8-f92a-4b6f-9e7a-50aed6fbb398"],
 
-Cell[TextData[{
- "Some features, especially ",
- Cell[BoxData[
-  FormBox[
-   StyleBox[
-    RowBox[{"T", 
-     AdjustmentBox["E",
-      BoxBaselineShift->0.5,
-      BoxMargins->{{-0.3, 0}, {0, 0}}], "X"}],
-    SingleLetterItalics->False], TraditionalForm]],ExpressionUUID->
-  "d0f6f9ed-0f88-4374-8a9b-b49faeda7167"],
- " scraping and citation functionality are not always accurate, so I plan to \
-improve them in later versions of the paclet."
-}], "Text",
- TaggingRules->{},
- CellChangeTimes->{{3.931155026029607*^9, 3.931155075920753*^9}, {
-  3.931155144748219*^9, 3.931155145790785*^9}},
- CellID->949369588,ExpressionUUID->"c629a0aa-ebf6-496a-a342-e1af42ba6c00"],
-
 Cell["\<\
-In general I plan to improve the function definitions, algorithms and to \
-introduce better error management functionality, documentation and, of \
-course, update the dataset periodically.\
+I plan to improve the function definitions, algorithms and to introduce \
+better error management functionality, documentation and, of course, update \
+the dataset periodically.\
 \>", "Text",
  TaggingRules->{},
  CellChangeTimes->{{3.9311789539324903`*^9, 3.931178980627358*^9}, {
-  3.931338287545588*^9, 3.9313382894635477`*^9}, {3.931428208539978*^9, 
-  3.931428276310336*^9}},
+   3.931338287545588*^9, 3.9313382894635477`*^9}, {3.931428208539978*^9, 
+   3.931428276310336*^9}, 4.006577241699073*^9},
  CellID->1953138074,ExpressionUUID->"1c6556ef-f951-4b68-ad87-82217c0a0a44"],
 
 Cell["\<\
