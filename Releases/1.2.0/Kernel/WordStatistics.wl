@@ -19,14 +19,14 @@ ArXivTrendArticles[cat_,int_:"Month"]:=
 (*Cleaning words new*)
 
 
-(* ::Subsubsection::Closed:: *)
+(* ::Subsubsection:: *)
 (*Cleaned - ID*)
 
 
-(*we should not delete punctuation, especially for distinguishing sentences*)
+(*maybe we should not delete punctuation, especially for distinguishing sentences?*)
 
 
-textWords=StringSplit[#,WordBoundary]&;
+textWords=Flatten[StringSplit[#,PunctuationCharacter]&/@StringSplit[#,Whitespace],1]&;
 
 
 arXivTitlesTextWordsID[cat_]:=arXivTitlesTextWordsID[cat]=
@@ -87,7 +87,7 @@ arXivAbstractsCleanID[arg_,options:OptionsPattern[arXivAbstractsCleanID]]:=
 			ParallelMap[DeleteCases[DeleteStopwords@#,"$"]&,arXivAbstractsTextWordsID[arg]]]
 
 
-(* ::Subsubsection::Closed:: *)
+(* ::Subsubsection:: *)
 (*Cleaned - dated*)
 
 
@@ -125,7 +125,7 @@ arXivAbstractsCleanDated[cat_,int___:"Month",OptionsPattern[arXivAbstractsCleanD
 (*to compare with arXivTitlesCleanDated*)
 
 
-(* ::Subsubsection::Closed:: *)
+(* ::Subsubsection:: *)
 (*As option*)
 
 
@@ -153,7 +153,7 @@ ArXivAbstracts[All,cat_,OptionsPattern[ArXivAbstracts]]:=
 								arXivAbstractsCleanDated[cat,"Month","Stopwords"->False,"Dollar"->False]]
 
 
-(* ::Subsection::Closed:: *)
+(* ::Subsection:: *)
 (*Single word counting*)
 
 
