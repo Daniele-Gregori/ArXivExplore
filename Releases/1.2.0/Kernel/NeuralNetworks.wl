@@ -576,7 +576,7 @@ arXivClassifyCategoriesTrainTestBlock[idL_,options:OptionsPattern[ArXivClassifyC
 												{arXivAbstractsCleanID[idL,"Stopwords"->OptionValue["Stopwords"],"Dollar"->OptionValue["Dollar"]],
 												catFullL}],
 												
-										!OptionValue["Titles"]&&!OptionValue["Abstracts"]&&!OptionValue["Introductions"],
+										!OptionValue["Titles"]&&!OptionValue["Abstracts"]&&OptionValue["Introductions"],
 										MapThread[
 										Association["InIntroductions"->#1,"Out"->#2]&,
 												{Values@arXivTeXIntroductionListClean[idL,"Stopwords"->OptionValue["Stopwords"],"Dollar"->OptionValue["Dollar"]],
@@ -611,6 +611,8 @@ arXivClassifyCategoriesTrainTestBlock[idL_,options:OptionsPattern[ArXivClassifyC
 												Values@arXivTeXIntroductionListClean[idL,"Stopwords"->OptionValue["Stopwords"],"Dollar"->OptionValue["Dollar"]],
 												catFullL}]];
 												
+							(*examples with an empty input, e.g. a missing abstract, are dropped: the net needs length>=1*)
+							listFull=Select[listFull,FreeQ[Values[#],{},{1}]&];
 							td=TakeDrop[RandomSample@listFull,
 							Floor[9/10 Length[listFull]]];
 							Map[Merge[#,Identity]&,td]]
@@ -733,6 +735,8 @@ ArXivClassifyAuthorsTrainTest[authorL:{_Entity..},idL_List,options:OptionsPatter
 															Table[EntityValue[#,"Label"],Length[listIDs[#]]]&,
 																	authorL],1]}
 													]];
+								(*examples with an empty input, e.g. a missing abstract, are dropped: the net needs length>=1*)
+								listFull=Select[listFull,FreeQ[Values[#],{},{1}]&];
 								td=TakeDrop[RandomSample@listFull,
 								Floor[9/10 Length[listFull]]];
 								Map[Merge[#,Identity]&,td]]
@@ -746,108 +750,135 @@ ArXivClassifyAuthorsTrainTest[authorL:{_Entity..},nids_Integer,options:OptionsPa
 (*Features*)
 
 
-(* ::Subsubsection::Closed:: *)
+(* ::Subsubsection:: *)
 (*Features Categories*)
 
 
 (*net*)
 
 
-ArXivFeaturesCategoriesNet[catL_List,m_Integer:5000,dimL_List:{64,128,32},drop_:0.5,rounds_:5]:=
-ArXivFeaturesCategoriesNet[catL,m,dimL,drop,rounds]=
-	Block[{train,test,net,netTrain,netAccuracy,netF1,netConfusion},
-		{train,test}=ArXivClassifyCategoriesTrainTest[catL,m];
-		net=ArXivClassifyCategoriesNet[catL,dimL,drop];
+(*since 1.2.0 same options as the classifier net*)
+Options[ArXivFeaturesCategoriesNet]=Options[arXivClassifyNet];
+
+
+ArXivFeaturesCategoriesNet[catL_List,m_Integer:5000,dimL_List:{64,128,32},drop_Real:0.5,rounds_Integer:5,options:OptionsPattern[ArXivFeaturesCategoriesNet]]:=
+ArXivFeaturesCategoriesNet[catL,m,dimL,drop,rounds,options]=
+	Block[{ids,train,test,net,netTrain,netAccuracy,netF1,netConfusion},
+		(*same articles for the training set and, if needed, the introductions vocabulary*)
+		ids=Flatten@Map[RandomSample[ArXivIDs[#],UpTo@m]&,catL];
+		{train,test}=ArXivClassifyCategoriesTrainTest[ids,Sequence@@FilterRules[{options},Options[ArXivClassifyCategoriesTrainTest]]];
+		net=ArXivClassifyCategoriesNet[catL,dimL,drop,Sequence@@If[OptionValue["Introductions"],{ids},{}],options];
 		netTrain=
 			NetTrain[net,train,All,ValidationSet->Scaled[0.1],MaxTrainingRounds->rounds]//Sow;
 		{netAccuracy,netF1,netConfusion}=NetMeasurements[netTrain["TrainedNet"],test,{"Accuracy","F1Score","ConfusionMatrixPlot"}];
 		AssociationThread[{"Accuracy","F1Score","ConfusionMatrixPlot"},{netAccuracy,netF1,netConfusion}]//Sow;
-		NetDelete[netTrain["TrainedNet"],{"Soft","Lin2","Ramp2"}]]
+		NetDelete[netTrain["TrainedNet"],{"Soft","Lin2",
+			If[OptionValue["Titles"]&&OptionValue["Abstracts"]&&OptionValue["Introductions"],"Nlin3","Nlin2"]}]]
 
 
-ArXivFeaturesCategoriesNet[catL_List]:=ArXivFeaturesCategoriesNet[catL]=
-		ArXivFeaturesCategoriesNet[catL,5000,{64,128,32},0.5,5]
+ArXivFeaturesCategoriesNet[catL_List,options:OptionsPattern[ArXivFeaturesCategoriesNet]]:=ArXivFeaturesCategoriesNet[catL,options]=
+		ArXivFeaturesCategoriesNet[catL,5000,{64,128,32},0.5,5,options]
 
 
-ArXivFeaturesCategoriesNet[n_Integer,m_Integer:5000,dimL_List:{64,128,32},drop_:0.5,rounds_:5]:=
-	ArXivFeaturesCategoriesNet[Union@Keys@ArXivTopCategories[n],m,dimL,drop,rounds]
+ArXivFeaturesCategoriesNet[n_Integer,m_Integer:5000,dimL_List:{64,128,32},drop_Real:0.5,rounds_Integer:5,options:OptionsPattern[ArXivFeaturesCategoriesNet]]:=
+	ArXivFeaturesCategoriesNet[Union@Keys@ArXivTopCategories[n],m,dimL,drop,rounds,options]
 
 
-ArXivFeaturesCategoriesNet[n_Integer]:=ArXivFeaturesCategoriesNet[n]=
-		ArXivFeaturesCategoriesNet[n,5000,{64,128,32},0.5,5]
+ArXivFeaturesCategoriesNet[n_Integer,options:OptionsPattern[ArXivFeaturesCategoriesNet]]:=ArXivFeaturesCategoriesNet[n,options]=
+		ArXivFeaturesCategoriesNet[n,5000,{64,128,32},0.5,5,options]
 
 
 (*set*)
 
 
-ArXivFeaturesCategoriesSet[idL_List]:=
-	Block[{ids,lcat,catL,titlesClean,abstractsClean,categories},
+(*since 1.2.0 the cleaned inputs are selected with the same options as the training sets*)
+Options[arXivFeaturesSetInputs]={"Titles"->False,"Abstracts"->True,"Introductions"->False,"Stopwords"->False,"Dollar"->True};
+
+
+arXivFeaturesSetInputs[ids_Association,OptionsPattern[arXivFeaturesSetInputs]]:=
+	Association@{
+		If[OptionValue["Titles"],
+			"InTitles"->Map[arXivTitlesCleanID[#,"Stopwords"->OptionValue["Stopwords"],"Dollar"->OptionValue["Dollar"]]&,ids],Nothing],
+		If[OptionValue["Abstracts"],
+			"InAbstracts"->Map[arXivAbstractsCleanID[#,"Stopwords"->OptionValue["Stopwords"],"Dollar"->OptionValue["Dollar"]]&,ids],Nothing],
+		If[OptionValue["Introductions"],
+			"InIntroductions"->Map[Values@arXivTeXIntroductionListClean[#,"Stopwords"->OptionValue["Stopwords"],"Dollar"->OptionValue["Dollar"]]&,ids],Nothing]}
+
+
+Options[ArXivFeaturesCategoriesSet]=Options[arXivFeaturesSetInputs];
+
+
+ArXivFeaturesCategoriesSet[idL_List,options:OptionsPattern[ArXivFeaturesCategoriesSet]]:=
+	Block[{ids,lcat,catL,inputs,categories},
 		ids=GroupBy[Map[{#,ArXivCategoriesPrimary[#]}&,idL],Last->First]//Sow;
 		lcat=Map[Length,ids];
 		catL=Keys[ids];
-		titlesClean=Association@Map[#->arXivTitlesCleanID[ids[#]]&,catL];
-		abstractsClean=Association@Map[#->arXivAbstractsCleanID[ids[#]]&,catL];
-Merge[KeyValueMap[{AssociationThread[{"InIDs","InTitles","InAbstracts"},#2],"Out"->Table[#1,lcat[#1]]}&,Merge[{ids,titlesClean,abstractsClean},Identity]],Flatten[#,1]&]]
+		inputs=arXivFeaturesSetInputs[ids,options];
+Merge[KeyValueMap[{AssociationThread[Prepend[Keys@inputs,"InIDs"],#2],"Out"->Table[#1,lcat[#1]]}&,Merge[Prepend[Values@inputs,ids],Identity]],Flatten[#,1]&]]
 
 
-ArXivFeaturesCategoriesSet[catL_List,m_Integer]:=
-	ArXivFeaturesCategoriesSet[Flatten@Map[RandomSample[ArXivIDs[#],UpTo@m]&,catL]]
+ArXivFeaturesCategoriesSet[catL_List,m_Integer,options:OptionsPattern[ArXivFeaturesCategoriesSet]]:=
+	ArXivFeaturesCategoriesSet[Flatten@Map[RandomSample[ArXivIDs[#],UpTo@m]&,catL],options]
 
 
-ArXivFeaturesCategoriesSet[n_Integer,m_Integer]:=ArXivFeaturesCategoriesSet[Union@Keys@ArXivTopCategories[n],m]
+ArXivFeaturesCategoriesSet[n_Integer,m_Integer,options:OptionsPattern[ArXivFeaturesCategoriesSet]]:=ArXivFeaturesCategoriesSet[Union@Keys@ArXivTopCategories[n],m,options]
 
 
-ArXivFeaturesCategoriesSet[catL_List,m_Integer,colorL:{_?ColorQ..}]:=
-	Block[{ids,lcat,cats,colorass,titlesClean,abstractsClean,categories},
+ArXivFeaturesCategoriesSet[catL_List,m_Integer,colorL:{_?ColorQ..},options:OptionsPattern[ArXivFeaturesCategoriesSet]]:=
+	Block[{ids,lcat,cats,colorass,inputs,categories},
 		ids=Association@Map[#->RandomSample[ArXivIDs[#],UpTo@m]&,catL]//Sow;
 		lcat=Map[Length,ids];
 		cats=Keys[ids];
 		colorass=AssociationThread[catL,colorL];
-		titlesClean=Association@Map[#->arXivTitlesCleanID[ids[#]]&,cats];
-		abstractsClean=Association@Map[#->arXivAbstractsCleanID[ids[#]]&,cats];
-Merge[KeyValueMap[{AssociationThread[{"InIDs","InTitles","InAbstracts"},#2],"Out"->Table[#1,lcat[#1]],"Color"->Table[colorass[#1],lcat[#1]]}&,Merge[{ids,titlesClean,abstractsClean},Identity]],Flatten[#,1]&]]
+		inputs=arXivFeaturesSetInputs[ids,options];
+Merge[KeyValueMap[{AssociationThread[Prepend[Keys@inputs,"InIDs"],#2],"Out"->Table[#1,lcat[#1]],"Color"->Table[colorass[#1],lcat[#1]]}&,Merge[Prepend[Values@inputs,ids],Identity]],Flatten[#,1]&]]
 
 
 (* ::Subsubsection::Closed:: *)
 (*Features Authors*)
 
 
-ArXivFeaturesAuthorsNet[authorL_List,m_Integer:300,dimL_List:{64,128,32},drop_:0.5,rounds_:5]:=
-ArXivFeaturesAuthorsNet[authorL,m,dimL,drop,rounds]=
+Options[ArXivFeaturesAuthorsNet]=Options[arXivClassifyNet];
+
+
+ArXivFeaturesAuthorsNet[authorL_List,m_Integer:300,dimL_List:{64,128,32},drop_Real:0.5,rounds_Integer:5,options:OptionsPattern[ArXivFeaturesAuthorsNet]]:=
+ArXivFeaturesAuthorsNet[authorL,m,dimL,drop,rounds,options]=
 	Block[{train,test,net,netTrain,netAccuracy,netF1,netConfusion},
-		{train,test}=ArXivClassifyAuthorsTrainTest[authorL,m](*m is not the number of training examples*);
-		net=ArXivClassifyAuthorsNet[authorL,dimL,drop];
+		{train,test}=ArXivClassifyAuthorsTrainTest[authorL,m,Sequence@@FilterRules[{options},Options[ArXivClassifyAuthorsTrainTest]]](*m is not the number of training examples*);
+		net=ArXivClassifyAuthorsNet[authorL,dimL,drop,options];
 		netTrain=
 			NetTrain[net,train,All,ValidationSet->Scaled[0.1],MaxTrainingRounds->rounds]//Sow;
 		{netAccuracy,netF1,netConfusion}=NetMeasurements[netTrain["TrainedNet"],test,{"Accuracy","F1Score","ConfusionMatrixPlot"}];
 		AssociationThread[{"Accuracy","F1Score","ConfusionMatrixPlot"},{netAccuracy,netF1,netConfusion}]//Sow;
-		NetDelete[netTrain["TrainedNet"],{"Soft","Lin2","Ramp2"}]]
+		NetDelete[netTrain["TrainedNet"],{"Soft","Lin2",
+			If[OptionValue["Titles"]&&OptionValue["Abstracts"]&&OptionValue["Introductions"],"Nlin3","Nlin2"]}]]
 
 
-ArXivFeaturesAuthorsNet[authorL_List]:=ArXivFeaturesAuthorsNet[authorL]=
-		ArXivFeaturesAuthorsNet[authorL,300,{64,128,32},0.5,30]
+ArXivFeaturesAuthorsNet[authorL_List,options:OptionsPattern[ArXivFeaturesAuthorsNet]]:=ArXivFeaturesAuthorsNet[authorL,options]=
+		ArXivFeaturesAuthorsNet[authorL,300,{64,128,32},0.5,30,options]
 
 
-ArXivFeaturesAuthorsSet[authorL_List,idL_List,colorL:{_?ColorQ..}]:=
-	Block[{ids,laut,auts,colorass,titlesClean,abstractsClean,categories},
+Options[ArXivFeaturesAuthorsSet]=Options[arXivFeaturesSetInputs];
+
+
+ArXivFeaturesAuthorsSet[authorL_List,idL_List,colorL:{_?ColorQ..},options:OptionsPattern[ArXivFeaturesAuthorsSet]]:=
+	Block[{ids,laut,auts,colorass,inputs,categories},
 		ids=Association@Map[#->Cases[idL,Alternatives@@ArXivAuthorArticles[#]]&,authorL]//Sow;
 		laut=Map[Length,ids];
 		auts=Keys[ids];
 		colorass=AssociationThread[authorL,colorL];
-		titlesClean=Association@Map[#->arXivTitlesCleanID[ids[#]]&,auts];
-		abstractsClean=Association@Map[#->arXivAbstractsCleanID[ids[#]]&,auts];
-Merge[KeyValueMap[{AssociationThread[{"InIDs","InTitles","InAbstracts"},#2],"Out"->Table[#1,laut[#1]],"Color"->Table[colorass[#1],laut[#1]]}&,Merge[{ids,titlesClean,abstractsClean},Identity]],Flatten[#,1]&]]
+		inputs=arXivFeaturesSetInputs[ids,options];
+Merge[KeyValueMap[{AssociationThread[Prepend[Keys@inputs,"InIDs"],#2],"Out"->Table[#1,laut[#1]],"Color"->Table[colorass[#1],laut[#1]]}&,Merge[Prepend[Values@inputs,ids],Identity]],Flatten[#,1]&]]
 
 
-ArXivFeaturesAuthorsSet[authorL_List,m_Integer,colorL:{_?ColorQ..}]:=
-	Block[{ids,lcat,cats,colorass,titlesClean,abstractsClean,categories},
+ArXivFeaturesAuthorsSet[authorL_List,m_Integer,colorL:{_?ColorQ..},options:OptionsPattern[ArXivFeaturesAuthorsSet]]:=
+	Block[{ids,lcat,cats,colorass,inputs,categories},
 		ids=Association@Map[#->RandomSample[ArXivAuthorArticles[#],UpTo@m]&,authorL]//Sow;
 		lcat=Map[Length,ids];
 		cats=Keys[ids];
 		colorass=AssociationThread[authorL,colorL];
-		titlesClean=Association@Map[#->arXivTitlesCleanID[ids[#]]&,cats];
-		abstractsClean=Association@Map[#->arXivAbstractsCleanID[ids[#]]&,cats];
-Merge[KeyValueMap[{AssociationThread[{"InIDs","InTitles","InAbstracts"},#2],"Out"->Table[#1,lcat[#1]],"Color"->Table[colorass[#1],lcat[#1]]}&,Merge[{ids,titlesClean,abstractsClean},Identity]],Flatten[#,1]&]]
+		inputs=arXivFeaturesSetInputs[ids,options];
+Merge[KeyValueMap[{AssociationThread[Prepend[Keys@inputs,"InIDs"],#2],"Out"->Table[#1,lcat[#1]],"Color"->Table[colorass[#1],lcat[#1]]}&,Merge[Prepend[Values@inputs,ids],Identity]],Flatten[#,1]&]]
 
 
 (* ::Subsubsection::Closed:: *)
@@ -859,7 +890,7 @@ Block[{lgTest,lstID,featuresInfo,features,featureNearestF,jCat,legColors,assColo
 	jCat=Length@Union@Lookup[set,"Out"];
 	lgTest=First@Values@Map[Length,set];
 	lstID=Lookup[set,"InIDs"];
-	featuresInfo:=Association@Map[#[[1]]->AssociationThread[{"InTitles","InAbstracts","Out"},#[[2;;4]](*Rest[#]*)]&,Transpose@Values[set]];
+	featuresInfo:=Association@Map[#[[1]]->AssociationThread[Rest@Keys@KeyDrop[set,"Color"],Rest[#]]&,Transpose@Values@KeyDrop[set,"Color"]];
 	features=Map[netF,featuresInfo];
 
 	featureNearestF=
@@ -870,19 +901,25 @@ GroupBy[Normal@DeleteCases[AssociationThread[Tuples[Keys@features,{2}],MapApply[
 ArXivFeaturesCategoriesNearest[netF_NetGraph,set_Association,k_Integer(*neighbours*)]:=arXivFeaturesNearestBlock[netF,set,k]
 
 
-ArXivFeaturesCategoriesNearest[set_Association,k_Integer(*neighbours*)]:=
+Options[ArXivFeaturesCategoriesNearest]=Options[arXivClassifyNet];
+
+
+ArXivFeaturesCategoriesNearest[set_Association,k_Integer(*neighbours*),options:OptionsPattern[ArXivFeaturesCategoriesNearest]]:=
 	Block[{un=Union@Lookup[set,"Out"],netF},
 			netF=If[un==Union@Keys@ArXivTopCategories[Length@un],
-				ArXivFeaturesCategoriesNet[Length@un],
-				ArXivFeaturesCategoriesNet[un]];
+				ArXivFeaturesCategoriesNet[Length@un,options],
+				ArXivFeaturesCategoriesNet[un,options]];
 				arXivFeaturesNearestBlock[netF,set,k]]
 
 
 ArXivFeaturesAuthorsNearest[netF_NetGraph,set_Association,k_Integer(*neighbours*)]:=arXivFeaturesNearestBlock[netF,set,k]
 
 
-ArXivFeaturesAuthorsNearest[set_Association,k_Integer(*neighbours*)]:=
-	Block[{netF=ArXivFeaturesAuthorsNet[DeleteDuplicates@Lookup[set,"Out"]]},
+Options[ArXivFeaturesAuthorsNearest]=Options[arXivClassifyNet];
+
+
+ArXivFeaturesAuthorsNearest[set_Association,k_Integer(*neighbours*),options:OptionsPattern[ArXivFeaturesAuthorsNearest]]:=
+	Block[{netF=ArXivFeaturesAuthorsNet[DeleteDuplicates@Lookup[set,"Out"],options]},
 				arXivFeaturesNearestBlock[netF,set,k]]
 
 
@@ -923,7 +960,7 @@ ArXivClusterLegend[authors:{Entity["ArXivAuthor",_]..},colorL:{_?ColorQ..}]:=
 (*Cluster categories Graph*)
 
 
-Options[ArXivClusterCategoriesGraph]=Join[{"3D"->False},Options[Graph]];
+Options[ArXivClusterCategoriesGraph]=Join[{"3D"->False},Options[arXivClassifyNet],Options[Graph]];
 
 
 Options[arXivClusterGraphBlockID]=Join[{"3D"->False},Options[Graph]];
@@ -947,8 +984,8 @@ Block[{lgTest,listCat,jCat,trueCat,
 															
 	featuresInfo=Association@
 					Map[(*InIDs*)#[[1]]->
-							AssociationThread[{"InTitles","InAbstracts","Out"},#[[2;;4]]]&,
-								Transpose@Values[set]];
+							AssociationThread[Rest@Keys@KeyDrop[set,"Color"],Rest[#]]&,
+								Transpose@Values@KeyDrop[set,"Color"]];
 	features=Map[netF,featuresInfo];
 	
 	featureNearestF[i_]:=
@@ -983,15 +1020,15 @@ ArXivClusterCategoriesGraph[netF_NetGraph,set_Association,k_Integer(*neighbours*
 
 
 ArXivClusterCategoriesGraph[set_Association,k_Integer(*neighbours*),options:OptionsPattern[ArXivClusterCategoriesGraph]]:=
-	Block[{netF=ArXivFeaturesCategoriesNet[Length@Union@Lookup[set,"Out"]]},
-				arXivClusterGraphBlockID[netF,set,k,options]]
+	Block[{netF=ArXivFeaturesCategoriesNet[Length@Union@Lookup[set,"Out"],Sequence@@FilterRules[{options},Options[arXivClassifyNet]]]},
+				arXivClusterGraphBlockID[netF,set,k,Sequence@@FilterRules[{options},Options[arXivClusterGraphBlockID]]]]
 
 
 (* ::Subsubsection::Closed:: *)
 (*Cluster authors graph*)
 
 
-Options[ArXivClusterAuthorsGraph]=Join[{"3D"->False},Options[Graph]];
+Options[ArXivClusterAuthorsGraph]=Join[{"3D"->False},Options[arXivClassifyNet],Options[Graph]];
 
 
 Options[arXivClusterAuthorsGraphBlockID]=Join[{"3D"->False},Options[Graph]];
@@ -1010,8 +1047,8 @@ Block[{listAut,
 															
 	featuresInfo=Association@
 					Map[(*InIDs*)#[[1]]->
-							AssociationThread[{"InTitles","InAbstracts","Out"},#[[2;;4]]]&,
-								Transpose@Values[set]];
+							AssociationThread[Rest@Keys@KeyDrop[set,"Color"],Rest[#]]&,
+								Transpose@Values@KeyDrop[set,"Color"]];
 	features=Map[netF,featuresInfo];
 	
 	featureNearestF[i_]:=
@@ -1046,8 +1083,8 @@ ArXivClusterAuthorsGraph[netF_NetGraph,set_Association,k_Integer(*neighbours*),o
 
 
 ArXivClusterAuthorsGraph[set_Association,k_Integer(*neighbours*),options:OptionsPattern[ArXivClusterAuthorsGraph]]:=
-	Block[{netF=ArXivFeaturesAuthorsNet[DeleteDuplicates@Lookup[set,"Out"]]},
-				arXivClusterAuthorsGraphBlockID[netF,set,k,options]]
+	Block[{netF=ArXivFeaturesAuthorsNet[DeleteDuplicates@Lookup[set,"Out"],Sequence@@FilterRules[{options},Options[arXivClassifyNet]]]},
+				arXivClusterAuthorsGraphBlockID[netF,set,k,Sequence@@FilterRules[{options},Options[arXivClusterAuthorsGraphBlockID]]]]
 
 
 (* ::Subsection::Closed:: *)
