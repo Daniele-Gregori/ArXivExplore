@@ -190,7 +190,7 @@ netTransformerElem[dim_Integer,drop_,enc_NetEncoder,sila_]:=decoderNet[dim,1,1,e
 netTransformerElem[dim_Integer,drop_,voc_List,sila_]:=decoderNet[dim,1,1,NetEncoder[{"Class", voc}],"DropoutLevel"->drop,"SequenceIndicesLayerArgument"->sila]
 
 
-(* ::Subsubsection:: *)
+(* ::Subsubsection::Closed:: *)
 (*Classifier net*)
 
 
@@ -551,7 +551,7 @@ ArXivClassifyAuthorsNet[authorL:{_String..},cat_,dim_Integer,drop_Real,idL___Lis
 (*Training and testing sets (to refactor)*)
 
 
-(* ::Subsubsection:: *)
+(* ::Subsubsection::Closed:: *)
 (*Train & test category*)
 
 
@@ -630,7 +630,7 @@ ArXivClassifyCategoriesTrainTest[cut_Integer,nids_Integer,options:OptionsPattern
 			ArXivClassifyCategoriesTrainTest[Keys@ArXivTopCategories[cut],nids,options]							
 
 
-(* ::Subsubsection:: *)
+(* ::Subsubsection::Closed:: *)
 (*Train & test authors*)
 
 
@@ -750,7 +750,7 @@ ArXivClassifyAuthorsTrainTest[authorL:{_Entity..},nids_Integer,options:OptionsPa
 (*Features*)
 
 
-(* ::Subsubsection:: *)
+(* ::Subsubsection::Closed:: *)
 (*Features Categories*)
 
 
