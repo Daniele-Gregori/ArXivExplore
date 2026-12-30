@@ -8,143 +8,273 @@
 (*Citations*)
 
 
-(* ::Subsubsection::Closed:: *)
+(* ::Subsubsection:: *)
 (*Citations API*)
 
 
-apiCitationsFull[articles_List,field_:"citationCount"]:=Block[{response,posnull,responseclean},(*AssociationThread[articles,*)
-response=URLExecute[
-HTTPRequest[
-  "https://api.semanticscholar.org/graph/v1/paper/batch",
-  <|
-   "Method"->"POST",
-   "Headers"->{"Content-Type"->"application/json"},
-   "Query"->{"fields"->field(*"referenceCount,citationCount,title"*)},
-   "Body"->ExportString[<|"ids"->Map[StringJoin["ARXIV:",#]&,articles]|>,"JSON"]
-  |>],
-"RawJSON"
-];
-responseclean=DeleteCases[Sow@response,Null];
-posnull=Complement[Table[{i},{i,Length[articles]}],Position[response,<|"paperId"->_String,"citationCount"->_Integer|>]];
-If[field=="citationCount",AssociationThread[Delete[articles,posnull],responseclean],response]](*]*)
+(*citation data comes from the Semantic Scholar batch API: a failed request raises
+a message and returns $Failed, instead of propagating raw symbols through the results*)
+ArXivCitations::api = "The Semantic Scholar API request failed for `1` (`2`).";
+ArXivCitations::max = "Only `2` of the articles citing `1` can be retrieved.";
 
 
-apiCitationsIDs[articles_List]:=Block[{response},
-response=URLExecute[
-HTTPRequest[
-  "https://api.semanticscholar.org/graph/v1/paper/batch",
-  <|
-   "Method"->"POST",
-   "Headers"->{"Content-Type"->"application/json"},
-   "Query"->{"fields"->"externalIds"},
-   "Body"->ExportString[<|"ids"->articles|>,"JSON"]
-  |>],
-"RawJSON"
-];
-Map[Lookup[Lookup[#,"externalIds"],"ArXiv"]&,response]]
+semanticScholarRequest[body_Association, fields_String] :=
+	Quiet@Check[
+		URLExecute[
+			HTTPRequest[
+				"https://api.semanticscholar.org/graph/v1/paper/batch",
+				<|
+					"Method" -> "POST",
+					"Headers" -> {"Content-Type" -> "application/json"},
+					"Query" -> {"fields" -> fields},
+					"Body" -> ExportString[body, "JSON"]
+				|>
+			],
+			"RawJSON"
+		],
+		$Failed
+	];
 
 
-(* ::Subsubsection::Closed:: *)
+(*the public API is shared among all its users and most of the time answers
+"Too Many Requests" (code 429): such a request is repeated before giving up*)
+$apiAttempts = 15;
+$apiRetryPause = 2;
+
+
+semanticScholarBatch[body_Association, fields_String] :=
+	Module[{response, attempt = 1},
+		While[
+			response = semanticScholarRequest[body, fields];
+			MatchQ[response, KeyValuePattern["code" -> "429"]] && attempt < $apiAttempts,
+			attempt++; Pause[$apiRetryPause]
+		];
+		response
+	];
+
+
+(*the reason of a failed request, as told by the API*)
+apiError[response_Association] := First[DeleteMissing@Lookup[response, {"error", "message"}], "unexpected answer"];
+apiError[_] := "no answer";
+
+
+apiCitationsFull[articles_List, field_String : "citationCount"] :=
+	With[{response = semanticScholarBatch[<|"ids" -> Map["ARXIV:" <> # &, articles]|>, field]},
+		Which[
+			!ListQ[response],
+				Message[ArXivCitations::api, Short[articles], apiError[response]]; $Failed,
+			field === "citationCount",
+				(*keep only the articles with a valid citation count*)
+				Association@MapThread[
+					If[MatchQ[#2, KeyValuePattern["citationCount" -> _Integer]], #1 -> #2, Nothing] &,
+					{articles, response}
+				],
+			True,
+				response
+		]
+	];
+
+
+(* ::Subsubsection:: *)
+(*ArXivCitationsTotal*)
+
+
+ArXivCitationsTotal[articles_List, field_String : "citationCount"] :=
+	With[{response = apiCitationsFull[articles, field]},
+		If[AssociationQ[response],
+			KeyValueMap[{#1, Lookup[#2, field]} &, response],
+			response
+		]
+	];
+
+
+ArXivCitationsTotal[id_String, field_String : "citationCount"] :=
+	ArXivCitationsTotal[{id}, field];
+
+
+(* ::Subsubsection:: *)
 (*ArXivCitations*)
 
 
-ArXivCitationsTotal[articles_List,field_:"citationCount"]:=
-		KeyValueMap[{#1,Lookup[#2,field]}&,
-			Association@(*EchoFunction["missing data for id: ",Keys@Complement[Normal@apiCitationsFullGlob[articles],#]&]@*)
-							DeleteCases[Normal@apiCitationsFull[articles,field],
-										HoldPattern[_String->_Symbol]]]
+(*arXiv ids of the articles citing one article, from its entry in the API answer*)
+citingIDs[entry_] :=
+	DeleteDuplicates@Cases[
+		Lookup[Replace[entry, Null -> <||>], "citations", {}],
+		KeyValuePattern["externalIds" -> KeyValuePattern["ArXiv" -> id_String]] :> id
+	];
 
 
-ArXivCitationsTotal[id_String,field_:"citationCount"]:=
-		ArXivCitationsTotal[{id},field]
+(*one request takes at most 500 articles and returns at most 9999 citations, counted over
+all its articles together: beyond that, some articles silently come back with none.
+So the citation totals are asked first, and the articles are grouped below both limits*)
+$batchArticles = 500;
+$batchCitations = 9999;
+$groupCitations = 9000;
 
 
-ArXivCitations[id_String]:=ArXivCitations[id]=
-DeleteMissing@apiCitationsIDs[Flatten@Map[Lookup[#,"paperId"]&,Pause[2];Lookup[apiCitationsFull[{id},"citations"],"citations"]]]
+citationGroups[totals_Association] :=
+	Module[{groups = {}, group = {}, sum = 0},
+		KeyValueMap[
+			Function[{id, total},
+				If[group =!= {} && (Length[group] >= $batchArticles || sum + total > $groupCitations),
+					AppendTo[groups, group]; group = {}; sum = 0];
+				AppendTo[group, id]; sum += total
+			],
+			totals
+		];
+		DeleteCases[Append[groups, group], {}]
+	];
 
 
-ArXivCitations[idL_List]:=ArXivCitations[idL]=Association@Map[#->ArXivCitations[#]&,idL]
+citingGroup[group_List, pause_] :=
+	Module[{response},
+		Pause[pause];
+		response = apiCitationsFull[group, "citations.externalIds"];
+		Which[
+			!ListQ[response] || Length[response] =!= Length[group],
+				<||>,
+			(*limit reached in spite of the grouping: ask again, half of the articles at a time*)
+			Length[group] > 1 &&
+				Total[Map[Length[Lookup[Replace[#, Null -> <||>], "citations", {}]] &, response]] >= $batchCitations,
+				Join @@ Map[citingGroup[#, pause] &, Partition[group, UpTo[Ceiling[Length[group]/2]]]],
+			True,
+				AssociationThread[group, Map[citingIDs, response]]
+		]
+	];
 
 
-ArXivCitationsAuthor[author_String,cat___]:=ArXivCitationsAuthor[author,cat]=Block[{part,list1,listc},
-part=Partition[Flatten@Values@ArXivAuthorArticles[author,cat],UpTo[8]];
-list1=Quiet@
-Flatten[Sow@MapIndexed[Monitor[Table[((*Pause[3];*)(i->ArXivCitations[i])),{i,#}],ProgressIndicator[First[#2]/(Length[part])]]&,part],1];
-listc=ReplaceAll[List@@@
-	DeleteCases[list1,HoldPattern[_String->_DeleteMissing]],
-		{s_String,l_List?(MemberQ[#,_Lookup]&)}:>{s,DeleteCases[l,_Lookup]}];
-Flatten[Map[Thread[Table[#[[1]],Length[#[[2]]]]->#[[2]]]&,listc]]]
-ArXivCitationsAuthor[authorL_List,cat___]:=Flatten@Map[ArXivCitationsAuthor[#,cat]&,authorL]
-ArXivCitationsAuthor[authorL_List,catL_List]:=Flatten@MapThread[ArXivCitationsAuthor[#1,#2]&,{authorL,catL}]
+(*association article -> arXiv ids of the articles citing it, with all the articles in
+a few requests; the articles of a failed request are left out*)
+apiCitations[articles_List, pause_] :=
+	Module[{totals},
+		totals = Association@Map[
+			Function[chunk,
+				Pause[pause];
+				With[{response = apiCitationsFull[chunk]},
+					If[AssociationQ[response],
+						(*an article unknown to Semantic Scholar counts as never cited*)
+						AssociationMap[Lookup[Lookup[response, #, <||>], "citationCount", 0] &, chunk],
+						<||>
+					]
+				]
+			],
+			Partition[articles, UpTo[$batchArticles]]
+		];
+		Scan[Message[ArXivCitations::max, #, $batchCitations] &, Keys@Select[totals, # > $batchCitations &]];
+		Join[
+			Map[{} &, Select[totals, # === 0 &]],
+			Association@Map[citingGroup[#, pause] &, citationGroups[Select[totals, # > 0 &]]]
+		]
+	];
 
 
-ArXivCitationsAuthor[author_Entity]:=Block[{part,list1,listc},
-part=Partition[ArXivAuthorArticles[author],UpTo[8]];
-list1=Quiet@
-Flatten[Sow@MapIndexed[Monitor[Table[((*Pause[3];*)(i->ArXivCitations[i])),{i,#}],ProgressIndicator[First[#2]/(Length[part])]]&,part],1];
-listc=ReplaceAll[List@@@
-	DeleteCases[list1,HoldPattern[_String->_DeleteMissing]],
-		{s_String,l_List?(MemberQ[#,_Lookup]&)}:>{s,DeleteCases[l,_Lookup]}];
-Flatten[Map[Thread[Table[#[[1]],Length[#[[2]]]]->#[[2]]]&,listc]]]
+Options[ArXivCitations] = {"RateLimit" -> 2};
 
 
-(* ::Subsubsection::Closed:: *)
+(*citing articles already retrieved. Only successful answers are stored: a failed
+request may be transient (e.g. a throttled API), so the next call has to try again*)
+$citations = <||>;
+
+
+ArXivCitations[idL : {___String}, OptionsPattern[]] :=
+	With[{new = DeleteDuplicates@Select[idL, !KeyExistsQ[$citations, #] &]},
+		If[new =!= {}, AssociateTo[$citations, apiCitations[new, OptionValue["RateLimit"]]]];
+		Association@Map[# -> Lookup[$citations, #, $Failed] &, idL]
+	];
+
+
+ArXivCitations[id_String, opts : OptionsPattern[]] :=
+	First@ArXivCitations[{id}, opts];
+
+
+(* ::Subsubsection:: *)
+(*ArXivCitationsAuthor*)
+
+
+(*flat list of rules article -> citing article; the articles whose request failed,
+after its message, give no rule*)
+citationPairs[articles_List] :=
+	Flatten@KeyValueMap[
+		If[ListQ[#2], Thread[#1 -> #2], {}] &,
+		ArXivCitations[DeleteDuplicates[articles]]
+	];
+
+
+(*not memoized: the citing articles are already stored one article at a time, so that
+calling again costs nothing and completes what a failed request left out*)
+ArXivCitationsAuthor[author_String, cat___] :=
+	citationPairs[Flatten@Values@ArXivAuthorArticles[author, cat]];
+
+ArXivCitationsAuthor[author_Entity] :=
+	citationPairs[ArXivAuthorArticles[author]];
+
+ArXivCitationsAuthor[authorL_List, cat___] := Flatten@Map[ArXivCitationsAuthor[#, cat] &, authorL];
+
+ArXivCitationsAuthor[authorL_List, catL_List] :=
+	Flatten@MapThread[ArXivCitationsAuthor[#1, #2] &, {authorL, catL}];
+
+
+(* ::Subsubsection:: *)
 (*ArXivCitationsGraph*)
 
 
-Options[arXivGraphIterate]=Join[{"3D"->False},Options[Graph]];
+Options[arXivGraphIterate] = Join[{"3D" -> False}, Options[Graph]];
 
 
-arXivGraphIterate[id_List,n_Integer,options:OptionsPattern[arXivGraphIterate]]:=
-Block[{rawGraphF,cleanF,rawGraphN,idN,jdN,vertexes,edges,vertStyle,optionsGraph},
-rawGraphF[arg_]:=Quiet@Map[Thread,Normal@ArXivCitations[arg]];
-cleanF[arg_]:=DeleteCases[DeleteCases[arg,HoldPattern[_String->_?(!MatchQ[#,_String]&)],2],{}];
-rawGraphN[k_]:=Flatten@cleanF[rawGraphF[idN[k-1]]];
-idN[0]=id;
-idN[k_]:=Values[rawGraphN[k]];
-jdN[k_]:=Keys[rawGraphN[k+1]];(*better to use keys because some values are deleted*)
-vertexes=Union[Flatten@Join[Table[idN[k],{k,0,n}],Table[jdN[k],{k,0,n-1}]]](*if many edges are deleted these may be in vast excess*);
-edges=Flatten@Join[Sequence@@Table[rawGraphN[k],{k,1,n}]];
-vertStyle=Echo@Join[Thread[id->Hue[0]],Sequence@@Table[Thread[Complement[DeleteDuplicates@jdN[k],Sequence@@Table[DeleteDuplicates@jdN[l],{l,k-1,0,-1}]]->Hue[1/3*k/3]],{k,1,n-1}]];
+arXivGraphIterate[ids_List, n_Integer, options : OptionsPattern[]] :=
+	Module[{levelEdges, levelIDs, vertices, edges, vertexStyle, graphOptions},
 
-optionsGraph=Sequence@@FilterRules[Join[{VertexStyle->vertStyle},{options}],Options[Graph]];
-If[!OptionValue["3D"],
-Graph[
-vertexes,edges,optionsGraph],
-Graph3D[
-vertexes,edges,optionsGraph]]
-]//QuietEcho
+		(*level k holds the edges from the articles of level k-1 to the articles citing them*)
+		levelIDs[0] = ids;
+		Do[
+			levelEdges[k] = citationPairs[levelIDs[k - 1]];
+			levelIDs[k] = Union@Values[levelEdges[k]],
+			{k, n}];
 
+		edges = DeleteDuplicates@Flatten@Table[levelEdges[k], {k, n}];
+		vertices = Union@Flatten[{ids, Table[levelIDs[k], {k, n}]}];
 
-arXivGraphIterate[id_String,n_Integer,options:OptionsPattern[arXivGraphIterate]]:=
-	arXivGraphIterate[{id},n,options]
+		(*color the seed articles red and each citation level with its own hue*)
+		vertexStyle = Join[
+			Thread[ids -> Hue[0]],
+			Flatten@Table[
+				Thread[Complement[levelIDs[k], ids, Sequence @@ Table[levelIDs[l], {l, k - 1}]] -> Hue[k/(3 n)]],
+				{k, n}]
+		];
 
+		graphOptions = Sequence @@ FilterRules[Join[{VertexStyle -> vertexStyle}, Flatten[{options}]], Options[Graph]];
 
-Options[ArXivCitationsGraph]=Join[{"3D"->False},Options[Graph]];
-
-
-ArXivCitationsGraph[id_,options:OptionsPattern[ArXivCitationsGraph]]:=
-	arXivGraphIterate[id,1,options]
+		If[!OptionValue["3D"],
+			Graph[vertices, edges, graphOptions],
+			Graph3D[vertices, edges, graphOptions]
+		]
+	];
 
 
-ArXivCitationsGraph[id_,n_Integer,options:OptionsPattern[ArXivCitationsGraph]]:=
-	arXivGraphIterate[id,n,options]
+arXivGraphIterate[id_String, n_Integer, options : OptionsPattern[]] :=
+	arXivGraphIterate[{id}, n, options];
 
 
-(* ::Subsubsection::Closed:: *)
+Options[ArXivCitationsGraph] = Options[arXivGraphIterate];
+
+ArXivCitationsGraph[id_, options : OptionsPattern[]] := arXivGraphIterate[id, 1, options];
+ArXivCitationsGraph[id_, n_Integer, options : OptionsPattern[]] := arXivGraphIterate[id, n, options];
+
+
+(* ::Subsubsection:: *)
 (*ArXivAuthorGraph*)
 
 
-Options[ArXivAuthorGraph]=Join[{"3D"->False},Options[Graph]];
+Options[ArXivAuthorGraph] = Options[arXivGraphIterate];
 
+ArXivAuthorGraph[author_Entity, options : OptionsPattern[]] :=
+	ArXivCitationsGraph[ArXivAuthorArticles[author], options];
 
-ArXivAuthorGraph[author_Entity,options:OptionsPattern[ArXivAuthorGraph]]:=
-	ArXivCitationsGraph[ArXivAuthorArticles[author],options](*Graph[ArXivCitationsGraph[ArXivAuthorArticles[author]],options]*)(*//QuietEcho*)
+ArXivAuthorGraph[author_String, cat___, options : OptionsPattern[]] :=
+	ArXivCitationsGraph[Flatten@Values@ArXivAuthorArticles[author, cat], options];
 
+ArXivAuthorGraph[authorL_List, cat___, options : OptionsPattern[]] :=
+	ArXivCitationsGraph[Flatten@Values@ArXivAuthorArticles[authorL, cat], options];
 
-ArXivAuthorGraph[author_String,cat___,options:OptionsPattern[Graph]]:=
-	ArXivCitationsGraph[Flatten@Values@ArXivAuthorArticles[author,cat],options]
-ArXivAuthorGraph[authorL_List,cat___,options:OptionsPattern[Graph]]:=
-	ArXivCitationsGraph[Flatten@Values@ArXivAuthorArticles[authorL,cat],options]
-ArXivAuthorGraph[authorL_List,catL_List,options:OptionsPattern[Graph]]:=
-	ArXivCitationsGraph[Flatten@Values@ArXivAuthorArticles[authorL,catL],options]
+ArXivAuthorGraph[authorL_List, catL_List, options : OptionsPattern[]] :=
+	ArXivCitationsGraph[Flatten@Values@ArXivAuthorArticles[authorL, catL], options];
