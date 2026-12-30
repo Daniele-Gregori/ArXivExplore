@@ -21,7 +21,7 @@ versionPaclet="1.2.0";
 dateDataset="2026-11";
 
 
-developmentVersionQ=True;
+developmentVersionQ=False;
 
 
 (* ::Subsection::Closed:: *)
